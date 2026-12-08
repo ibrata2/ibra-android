@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-08T07:13:55+00:00",
+ "generatedAt": "2026-12-08T07:34:56+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,11 +12,11 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل مستودعاتي على GitHub. أي مستودع عنده إصدار (Release) فيه ملف .apk يظهر بالتطبيق لحاله، والبرامج اللي إصداراتها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف الـ APK نفسه، والشرح من وصف المستودع وملف README، وصور التطبيق من مجلد screenshots أو الصور الموجودة بالـ README.\n• من تنزل نسخة جديدة رقم إصدارها (versionCode) أعلى، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-08T07:12:42Z",
-   "version": "v1.0.2",
-   "releaseName": "IBRA ANDROID v1.0.2",
-   "releaseNotes": "IBRA ANDROID v1.0.2\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
-   "releasedAt": "2026-12-08T07:12:42Z",
+   "pushedAt": "2026-12-08T07:34:10Z",
+   "version": "v1.0.3",
+   "releaseName": "IBRA ANDROID v1.0.3",
+   "releaseNotes": "IBRA ANDROID v1.0.3\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-12-08T07:34:10Z",
    "platforms": [
     "android"
    ],
@@ -37,21 +37,21 @@
    },
    "apks": [
     {
-     "name": "IBRA-ANDROID-v1.0.2-universal.apk",
-     "url": "https://github.com/ibrata2/ibra-android/releases/download/v1.0.2/IBRA-ANDROID-v1.0.2-universal.apk",
-     "size": 2908787,
+     "name": "IBRA-ANDROID-v1.0.3-universal.apk",
+     "url": "https://github.com/ibrata2/ibra-android/releases/download/v1.0.3/IBRA-ANDROID-v1.0.3-universal.apk",
+     "size": 2911601,
      "abi": "universal",
-     "id": 849241581
+     "id": 849316268
     }
    ],
-   "size": 2908787,
+   "size": 2911601,
    "package": "com.ibraprogram.ibraandroid",
-   "versionCode": 2,
-   "versionName": "1.0.2",
+   "versionCode": 3,
+   "versionName": "1.0.3",
    "label": "IBRA ANDROID",
    "minSdk": 21,
    "_apkIcon": "icons/ibra-android.png",
-   "_apkId": 849241581
+   "_apkId": 849316268
   },
   {
    "repo": "ibra-tube",
@@ -61,15 +61,15 @@
    "about": "تطبيق أندرويد لشاشة السيارة — أزرار كبيرة، شاشة عرضية.\n\nالصفحات (من الأعلى)\n\n• 🎬 فيديوهات — الفيديوهات بذاكرة الشاشة، الفلاش USB، الكارت أو الهارد: اختر المكان، افتح المجلد، اضغط على الفيديو. الفيديو التالي يشتغل وحده، وكل فيديو يكمل من وين وقفته.\n• 🎵 صوتيات — نفس الشي للأغاني، ومشغّل يكمل بالخلفية (تكرار، عشوائي) ويشتغل بأزرار الستيرن والبلوتوث.\n• ▶ يوتيوب — تصفّح وشاهد وحمّل.\n• ⬇ المحمّل — الصق رابط أو شاركه للتطبيق وحمّل بالجودة اللي تريدها.\n• 📁 ملفاتي و ⚙ الإعدادات.",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-08T07:07:52Z",
-   "version": "v1.0.19",
-   "releaseName": "IBRA TUBE 1.0.19",
+   "pushedAt": "2026-12-08T07:31:43Z",
+   "version": "v1.0.22",
+   "releaseName": "IBRA TUBE 1.0.22",
    "releaseNotes": "IBRA TUBE — تطبيق شاشة السيارة (أندرويد)\nبرمجة وتطوير ابراهيم الخزرجي\n\nالتحميل: حمّل IBRA-TUBE-arm64.apk لأغلب الشاشات الحديثة، أو IBRA-TUBE-armv7.apk للشاشات القديمة. إذا ما تعرف نوع شاشتك جرّب arm64 أولاً.\n\n• 🎬 فيديوهات — تفتح الفيديو من ذاكرة الشاشة أو الفلاش أو الكارت أو الهارد\n• 🎵 صوتيات — تشغّل الأغاني من الذاكرة أو الفلاش، وتكمل بالخلفية، وتشتغل بأزرار الستيرن\n• ▶ يوتيوب — تصفّح وشاهد وحمّل\n• ⬇ المحمّل — الصق أي رابط وحمّل بالجودة اللي تريدها\n\nموقع البرامج: https://ibraprogram.netlify.app/\nتيليجرام: https://t.me/ibraprogram\nتيك توك: ibraprogram",
-   "releasedAt": "2026-12-08T07:07:53Z",
+   "releasedAt": "2026-12-08T07:31:43Z",
    "platforms": [
     "android"
    ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-tube.png?v=849225991",
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-tube.png?v=849307733",
    "screenshots": [],
    "self": false,
    "_meta": {
@@ -83,27 +83,27 @@
    "apks": [
     {
      "name": "IBRA-TUBE-arm64.apk",
-     "url": "https://github.com/ibrata2/ibra-tube/releases/download/v1.0.19/IBRA-TUBE-arm64.apk",
-     "size": 57638469,
+     "url": "https://github.com/ibrata2/ibra-tube/releases/download/v1.0.22/IBRA-TUBE-arm64.apk",
+     "size": 57644166,
      "abi": "arm64-v8a",
-     "id": 849225991
+     "id": 849307733
     },
     {
      "name": "IBRA-TUBE-armv7.apk",
-     "url": "https://github.com/ibrata2/ibra-tube/releases/download/v1.0.19/IBRA-TUBE-armv7.apk",
-     "size": 50985656,
+     "url": "https://github.com/ibrata2/ibra-tube/releases/download/v1.0.22/IBRA-TUBE-armv7.apk",
+     "size": 50991346,
      "abi": "armeabi-v7a",
-     "id": 849225993
+     "id": 849307734
     }
    ],
-   "size": 57638469,
+   "size": 57644166,
    "package": "com.ibrata2.ibratube",
-   "versionCode": 19,
-   "versionName": "1.0.19",
+   "versionCode": 22,
+   "versionName": "1.0.22",
    "label": "IBRA TUBE",
    "minSdk": 21,
    "_apkIcon": "icons/ibra-tube.png",
-   "_apkId": 849225991
+   "_apkId": 849307733
   },
   {
    "repo": "ibra-adawat",
