@@ -38,6 +38,7 @@ import zipfile
 
 API = "https://api.github.com"
 SELF_REPO = "ibra-android"
+META_VERSION = 2  # bump to re-read every README
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 UA = "ibra-android-catalog"
 
@@ -218,14 +219,16 @@ def clean_markdown(md):
 
 TECH_HEADING = re.compile(
     r"(?im)^#{1,6}\s*.*(build|building|compile|development|developer|contribut|license|requirements|"
-    r"setup|project structure|tech stack|ci\b|github actions|signing|البناء|للمطورين|بنية المشروع|الترخيص|التوقيع).*$")
+    r"setup|project structure|tech stack|ci\b|github actions|signing|download|installation|install|"
+    r"البناء|للمطورين|بنية المشروع|الترخيص|التوقيع|التحميل|التنزيل|التنصيب|طريقة التثبيت).*$")
+CREDIT_LINE = re.compile(r"(?m)^.*(برمجة وتطوير|تصميم وتطوير|t\.me/|tiktok|تيك توك|ibraprogram\.netlify).*\n?", re.I)
 
 
 def readme_about(md, title_hint):
     m = TECH_HEADING.search(md)
     if m and m.start() > 0:
         md = md[:m.start()]
-    text = clean_markdown(md)
+    text = CREDIT_LINE.sub("", clean_markdown(md))
     paras = [p.strip() for p in text.split("\n\n") if p.strip()]
     # drop a first paragraph that is only the title
     if paras and len(paras[0]) < 60 and "\n" not in paras[0] and (
@@ -370,12 +373,12 @@ def main():
         }
 
         # --- descriptive data (cached until the repo is pushed again)
-        if old.get("pushedAt") == r.get("pushed_at") and old.get("_meta"):
+        if old.get("pushedAt") == r.get("pushed_at") and (old.get("_meta") or {}).get("v") == META_VERSION:
             meta = old["_meta"]
         else:
             branch = r.get("default_branch") or "main"
             t = tree_assets(full, branch)
-            meta = {"treeIcon": t["icon"], "shots": t["shots"], "about": "", "override": {}}
+            meta = {"v": META_VERSION, "treeIcon": t["icon"], "shots": t["shots"], "about": "", "override": {}}
             md = request(f"{API}/repos/{full}/readme", accept="application/vnd.github.raw", raw=True)
             if md:
                 md = md.decode("utf-8", "replace")
@@ -441,6 +444,9 @@ def main():
         entry["name"] = ov.get("name") or entry["name"]
         entry["description"] = ov.get("description") or entry["description"]
         entry["about"] = ov.get("about") or entry["about"] or entry["description"]
+        if not entry["description"] and entry["about"]:
+            first = entry["about"].strip().split("\n")[0].lstrip("• ").strip()
+            entry["description"] = first if len(first) <= 140 else first[:137].rsplit(" ", 1)[0] + "…"
         entry["category"] = ov.get("category") or ("ألعاب" if re.search(r"(?i)game|لعبة", (entry["description"] + name)) else "")
         icon_url = resolve(ov.get("icon"), meta.get("raw", ""))
         if not icon_url and entry.get("_apkIcon"):
