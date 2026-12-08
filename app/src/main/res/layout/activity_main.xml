@@ -47,14 +47,6 @@
         </LinearLayout>
 
         <com.google.android.material.button.MaterialButton
-            android:id="@+id/btn_check"
-            style="@style/Ibra.IconButton"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            android:contentDescription="@string/check_now"
-            app:icon="@drawable/ic_refresh" />
-
-        <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_settings"
             style="@style/Ibra.IconButton"
             android:layout_width="48dp"
@@ -142,6 +134,17 @@
                 android:text="@string/tab_other" />
         </com.google.android.material.chip.ChipGroup>
     </HorizontalScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_check_updates"
+        style="@style/Ibra.Action.Tonal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="8dp"
+        android:text="@string/check_now"
+        app:icon="@drawable/ic_refresh"
+        app:iconGravity="textStart" />
 
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/self_banner"

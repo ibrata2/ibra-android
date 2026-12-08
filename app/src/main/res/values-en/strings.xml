@@ -66,7 +66,7 @@
     <string name="lang_system">Device default</string>
     <string name="lang_ar">العربية</string>
     <string name="lang_en">English</string>
-    <string name="check_now">Check for updates now</string>
+    <string name="check_now">Check apps for updates</string>
     <string name="checked_none">No new updates</string>
     <string name="close">Close</string>
     <string name="about">About</string>
@@ -88,4 +88,5 @@
     <string name="cd_back">Back</string>
     <string name="cd_icon">App icon</string>
     <string name="also_on">Also available for: %s (on the IBRA PROGRAM site)</string>
+    <string name="checking">Checking for updates…</string>
 </resources>

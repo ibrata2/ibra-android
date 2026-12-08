@@ -21,6 +21,7 @@ android {
         buildConfigField("String", "CATALOG_URL",
             "\"https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/catalog.json\"")
         buildConfigField("String", "SITE_URL", "\"https://ibraprogram.netlify.app/\"")
+        buildConfigField("String", "SOURCE_OWNER", "\"ibrata2\"")
         buildConfigField("String", "CONTROL_URL", "\"https://ibraprogram.netlify.app/api/android-store\"")
     }
 

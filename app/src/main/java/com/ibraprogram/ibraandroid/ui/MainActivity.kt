@@ -114,7 +114,7 @@ class MainActivity : BaseActivity() {
                 if (state == RecyclerView.SCROLL_STATE_DRAGGING) closeKeyboard()
             }
         })
-        findViewById<MaterialButton>(R.id.btn_check).setOnClickListener { checkNow() }
+        findViewById<MaterialButton>(R.id.btn_check_updates).setOnClickListener { checkNow() }
         search.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
             override fun onTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
@@ -304,17 +304,21 @@ class MainActivity : BaseActivity() {
         }
     }
 
-    /** Checks for new versions now (IBRA ANDROID itself included). */
+    /** "البحث عن تحديثات للتطبيقات": fresh list + a live look at every installed app. */
     private fun checkNow() {
         closeKeyboard()
+        if (checking) return
+        checking = true
+        setChecking(true)
         lifecycleScope.launch {
-            swipe.isRefreshing = true
             offline = runCatching { CatalogRepository.refresh(this@MainActivity) }.isFailure
-            swipe.isRefreshing = false
+            val live = runCatching { CatalogRepository.checkLive(this@MainActivity) }.getOrNull()
             val c = CatalogRepository.catalog.value
             loaded = loaded || c != null
+            checking = false
+            setChecking(false)
             rebuild()
-            if (offline) {
+            if (offline && (live == null || live.failed)) {
                 Toast.makeText(this@MainActivity, R.string.err_network, Toast.LENGTH_SHORT).show()
                 return@launch
             }
@@ -324,8 +328,21 @@ class MainActivity : BaseActivity() {
                 self?.status == AppStatus.UPDATE -> Toast.makeText(this@MainActivity,
                     getString(R.string.self_update_text, self.app.displayVersion), Toast.LENGTH_LONG).show()
                 n == 0 -> Toast.makeText(this@MainActivity, R.string.checked_none, Toast.LENGTH_SHORT).show()
-                else -> chips.check(R.id.chip_updates)
+                else -> {
+                    Toast.makeText(this@MainActivity, getString(R.string.updates_count, n), Toast.LENGTH_SHORT).show()
+                    chips.check(R.id.chip_updates)
+                }
             }
+        }
+    }
+
+    private var checking = false
+
+    private fun setChecking(on: Boolean) {
+        swipe.isRefreshing = on
+        findViewById<MaterialButton>(R.id.btn_check_updates).apply {
+            isEnabled = !on
+            setText(if (on) R.string.checking else R.string.check_now)
         }
     }
 

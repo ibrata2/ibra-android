@@ -76,7 +76,7 @@
     <string name="lang_system">حسب الجهاز</string>
     <string name="lang_ar">العربية</string>
     <string name="lang_en">English</string>
-    <string name="check_now">افحص التحديثات الآن</string>
+    <string name="check_now">البحث عن تحديثات للتطبيقات</string>
     <string name="checked_none">ماكو تحديثات جديدة</string>
     <string name="close">إغلاق</string>
 
@@ -104,4 +104,5 @@
     <string name="cd_back">رجوع</string>
     <string name="cd_icon">أيقونة التطبيق</string>
     <string name="also_on">متوفر أيضاً لـ: %s (من موقع IBRA PROGRAM)</string>
+    <string name="checking">جاري البحث عن تحديثات…</string>
 </resources>
