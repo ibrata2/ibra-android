@@ -30,7 +30,7 @@ class UpdateWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
         val ctx = applicationContext
         val settings = Settings(ctx)
         val catalog = runCatching { CatalogRepository.refresh(ctx) }.getOrElse { return Result.retry() }
-        val updates = catalog.apps.map { Installed.status(ctx, it) }
+        val updates = catalog.all.map { Installed.status(ctx, it) }
             .filter { it.status == AppStatus.UPDATE }
             .map { it.app }
         if (updates.isEmpty()) {

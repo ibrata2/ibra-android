@@ -38,7 +38,30 @@ data class CatalogApp(
 data class Catalog(
     val generatedAt: String,
     val site: String,
+    /** What the store shows (after the choices made in the control panel). */
     val apps: List<CatalogApp>,
+    /** Every app, hidden ones too — used for updating apps already installed. */
+    val all: List<CatalogApp> = apps,
+    val showOther: Boolean = true,
+)
+
+/** One app's settings from the control panel. */
+data class AppControl(
+    val visible: Boolean,
+    val featured: Boolean,
+    val order: Int?,
+    val name: String?,
+    val description: String?,
+    val about: String?,
+    val icon: String?,
+    val category: String?,
+)
+
+data class StoreControl(
+    val configured: Boolean,
+    val autoPublish: Boolean,
+    val showOther: Boolean,
+    val apps: Map<String, AppControl>,
 )
 
 object CatalogParser {
@@ -84,6 +107,63 @@ object CatalogParser {
             )
         }
         return Catalog(root.str("generatedAt"), root.str("site"), apps)
+    }
+
+    fun parseControl(text: String): StoreControl {
+        val root = JSONObject(text)
+        val apps = HashMap<String, AppControl>()
+        root.optJSONObject("apps")?.let { o ->
+            val keys = o.keys()
+            while (keys.hasNext()) {
+                val k = keys.next()
+                val v = o.optJSONObject(k) ?: continue
+                apps[k] = AppControl(
+                    visible = v.optBoolean("visible", true),
+                    featured = v.optBoolean("featured", false),
+                    order = if (v.has("order") && !v.isNull("order")) v.optInt("order") else null,
+                    name = v.str("name").ifBlank { null },
+                    description = v.str("description").ifBlank { null },
+                    about = v.str("about").ifBlank { null },
+                    icon = v.str("icon").takeIf { it.startsWith("https://") },
+                    category = v.str("category").ifBlank { null },
+                )
+            }
+        }
+        return StoreControl(
+            configured = root.str("updatedAt").isNotBlank(),
+            autoPublish = root.optBoolean("autoPublish", false),
+            showOther = root.optBoolean("showOther", true),
+            apps = apps,
+        )
+    }
+
+    /**
+     * Applies the control panel: hides what he turned off, new apps wait for
+     * approval (unless auto-publish is on), renames / re-describes, puts
+     * featured apps first and keeps his order.
+     */
+    fun applyControl(catalog: Catalog, control: StoreControl?): Catalog {
+        if (control == null || !control.configured) return catalog.copy(all = catalog.apps)
+        val all = catalog.apps.map { a ->
+            val c = control.apps[a.repo] ?: return@map a
+            a.copy(
+                name = c.name ?: a.name,
+                description = c.description ?: a.description,
+                about = c.about ?: a.about,
+                icon = c.icon ?: a.icon,
+                category = c.category ?: a.category,
+            )
+        }
+        val index = catalog.apps.withIndex().associate { it.value.repo to it.index }
+        val shown = all.filter { a ->
+            val c = control.apps[a.repo]
+            val on = c?.visible ?: control.autoPublish
+            on && (a.isAndroid || control.showOther)
+        }.sortedWith(
+            compareByDescending<CatalogApp> { control.apps[it.repo]?.featured == true }
+                .thenBy { control.apps[it.repo]?.order ?: (5000 + (index[it.repo] ?: 0)) }
+        )
+        return Catalog(catalog.generatedAt, catalog.site, shown, all, control.showOther)
     }
 
     /** null-safe string (org.json returns "null" for JSON nulls with optString). */

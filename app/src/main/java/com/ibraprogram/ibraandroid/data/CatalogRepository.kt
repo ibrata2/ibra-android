@@ -20,15 +20,36 @@ object CatalogRepository {
     private val lock = Mutex()
 
     private fun cacheFile(ctx: Context) = File(ctx.filesDir, "catalog.json")
+    private fun controlFile(ctx: Context) = File(ctx.filesDir, "control.json")
 
-    fun find(repo: String): CatalogApp? = _catalog.value?.apps?.firstOrNull { it.repo == repo }
+    private fun cachedControl(ctx: Context): StoreControl? = runCatching {
+        CatalogParser.parseControl(controlFile(ctx).readText())
+    }.getOrNull()
+
+    private fun get(url: String): String {
+        val conn = (URL(url).openConnection() as HttpURLConnection).apply {
+            connectTimeout = 15_000
+            readTimeout = 30_000
+            setRequestProperty("User-Agent", "IBRA-ANDROID/${BuildConfig.VERSION_NAME}")
+            setRequestProperty("Cache-Control", "no-cache")
+        }
+        try {
+            if (conn.responseCode != 200) throw IllegalStateException("HTTP ${conn.responseCode}")
+            return conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
+        } finally {
+            conn.disconnect()
+        }
+    }
+
+    fun find(repo: String): CatalogApp? = _catalog.value?.all?.firstOrNull { it.repo == repo }
 
     /** Loads the saved copy (instant, works offline). */
     suspend fun loadCached(ctx: Context): Catalog? = withContext(Dispatchers.IO) {
         if (_catalog.value != null) return@withContext _catalog.value
         val f = cacheFile(ctx)
         if (!f.exists()) return@withContext null
-        runCatching { CatalogParser.parse(f.readText()) }.getOrNull()?.also { _catalog.value = it }
+        runCatching { CatalogParser.applyControl(CatalogParser.parse(f.readText()), cachedControl(ctx)) }
+            .getOrNull()?.also { _catalog.value = it }
     }
 
     /** Fetches the newest catalog from GitHub. Throws on network failure. */
@@ -36,22 +57,15 @@ object CatalogRepository {
         withContext(Dispatchers.IO) {
             // raw.githubusercontent caches for ~5 min; a changing query gets a fresh copy
             val bust = System.currentTimeMillis() / 60_000
-            val conn = (URL("${BuildConfig.CATALOG_URL}?t=$bust").openConnection() as HttpURLConnection).apply {
-                connectTimeout = 15_000
-                readTimeout = 30_000
-                setRequestProperty("User-Agent", "IBRA-ANDROID/${BuildConfig.VERSION_NAME}")
-                setRequestProperty("Cache-Control", "no-cache")
-            }
-            try {
-                if (conn.responseCode != 200) throw IllegalStateException("HTTP ${conn.responseCode}")
-                val text = conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
-                val parsed = CatalogParser.parse(text)
-                cacheFile(ctx).writeText(text)
-                _catalog.value = parsed
-                parsed
-            } finally {
-                conn.disconnect()
-            }
+            val text = get("${BuildConfig.CATALOG_URL}?t=$bust")
+            val parsed = CatalogParser.parse(text)
+            cacheFile(ctx).writeText(text)
+            // the control panel's choices; if the site can't be reached use the last saved copy
+            val control = runCatching {
+                val c = get(BuildConfig.CONTROL_URL)
+                CatalogParser.parseControl(c).also { controlFile(ctx).writeText(c) }
+            }.getOrNull() ?: cachedControl(ctx)
+            CatalogParser.applyControl(parsed, control).also { _catalog.value = it }
         }
     }
 }

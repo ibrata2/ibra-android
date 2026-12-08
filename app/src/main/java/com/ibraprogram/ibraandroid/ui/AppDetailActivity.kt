@@ -102,6 +102,8 @@ class AppDetailActivity : BaseActivity() {
         if (app.isAndroid) {
             info += "${getString(R.string.info_android)}: ${UiKit.androidName(app.minSdk)}"
             app.packageName?.let { info += "${getString(R.string.info_package)}: $it" }
+            val others = app.platforms.filter { it != "android" }
+            if (others.isNotEmpty()) info += getString(R.string.also_on, UiKit.platformNames(this, others))
         } else if (app.platforms.isNotEmpty()) {
             info += getString(R.string.platforms_prefix, UiKit.platformNames(this, app.platforms))
         }

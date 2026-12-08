@@ -48,4 +48,25 @@ class CatalogParserTest {
         assertEquals("u3", CatalogParser.pickApk(withUniversal, listOf("arm64-v8a"))?.url)
         assertNull(CatalogParser.pickApk(emptyList(), listOf("x86")))
     }
+
+    @Test fun controlPanelHidesRenamesAndOrders() {
+        val c = CatalogParser.parse(json)
+        val ctl = CatalogParser.parseControl("""
+            {"autoPublish":false,"showOther":false,"updatedAt":"2026-12-08T07:00:00Z",
+             "apps":{"ibra-qitv":{"visible":true,"name":"قنوات","icon":"javascript:bad"},
+                     "ibra-lens":{"visible":true}}}
+        """.trimIndent())
+        val applied = CatalogParser.applyControl(c, ctl)
+        assertEquals(listOf("ibra-qitv"), applied.apps.map { it.repo }) // PC programs turned off
+        assertEquals("قنوات", applied.apps[0].name)
+        assertNull(applied.apps[0].icon)
+        assertEquals(2, applied.all.size)
+
+        val notConfigured = CatalogParser.applyControl(c, CatalogParser.parseControl("""{"apps":{}}"""))
+        assertEquals(2, notConfigured.apps.size) // nothing chosen yet → show everything
+
+        val waiting = CatalogParser.applyControl(c, CatalogParser.parseControl(
+            """{"autoPublish":false,"updatedAt":"x","apps":{}}"""))
+        assertTrue(waiting.apps.isEmpty()) // new apps wait for approval
+    }
 }

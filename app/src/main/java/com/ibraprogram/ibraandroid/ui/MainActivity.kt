@@ -57,6 +57,7 @@ class MainActivity : BaseActivity() {
     private lateinit var updateAllRow: View
 
     private var rows: List<AppRow> = emptyList()
+    private var selfRow: AppRow? = null
     private var tab = TAB_ALL
     private var query = ""
     private var loaded = false
@@ -118,7 +119,7 @@ class MainActivity : BaseActivity() {
         findViewById<MaterialButton>(R.id.btn_about).setOnClickListener { showAbout() }
         findViewById<MaterialButton>(R.id.update_all_btn).setOnClickListener { updateAll() }
         findViewById<MaterialButton>(R.id.self_btn).setOnClickListener {
-            rows.firstOrNull { it.app.isSelf }?.let { startInstall(it.app) }
+            selfRow?.let { startInstall(it.app) }
         }
 
         handleTabExtra(intent)
@@ -182,6 +183,10 @@ class MainActivity : BaseActivity() {
             rows = withContext(Dispatchers.Default) {
                 catalog.apps.map { Installed.status(this@MainActivity, it) }
             }
+            selfRow = catalog.all.firstOrNull { it.isSelf }?.let { Installed.status(this@MainActivity, it) }
+            val chipOther = findViewById<Chip>(R.id.chip_other)
+            chipOther.visibility = if (catalog.showOther && rows.any { it.status == AppStatus.OTHER }) View.VISIBLE else View.GONE
+            if (chipOther.visibility != View.VISIBLE && tab == TAB_OTHER) chips.check(R.id.chip_all)
             render()
         }
     }
@@ -199,7 +204,7 @@ class MainActivity : BaseActivity() {
         chipUpdates.text = if (updates.isEmpty()) getString(R.string.tab_updates)
         else getString(R.string.tab_updates_n, updates.size)
 
-        val self = rows.firstOrNull { it.app.isSelf && it.status == AppStatus.UPDATE }
+        val self = selfRow?.takeIf { it.status == AppStatus.UPDATE }
         selfBanner.visibility = if (self != null) View.VISIBLE else View.GONE
         if (self != null) {
             findViewById<TextView>(R.id.self_text).text = getString(R.string.self_update_text, self.app.displayVersion)
