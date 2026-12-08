@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-08T07:46:07+00:00",
+ "generatedAt": "2026-12-08T08:48:03+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,11 +12,11 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل مستودعاتي على GitHub. أي مستودع عنده إصدار (Release) فيه ملف .apk يظهر بالتطبيق لحاله، والبرامج اللي إصداراتها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف الـ APK نفسه، والشرح من وصف المستودع وملف README، وصور التطبيق من مجلد screenshots أو الصور الموجودة بالـ README.\n• من تنزل نسخة جديدة رقم إصدارها (versionCode) أعلى، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-08T07:45:04Z",
-   "version": "v1.0.4",
-   "releaseName": "IBRA ANDROID v1.0.4",
-   "releaseNotes": "IBRA ANDROID v1.0.4\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
-   "releasedAt": "2026-12-08T07:45:05Z",
+   "pushedAt": "2026-12-08T08:47:05Z",
+   "version": "v1.0.5",
+   "releaseName": "IBRA ANDROID v1.0.5",
+   "releaseNotes": "IBRA ANDROID v1.0.5\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-12-08T08:47:06Z",
    "platforms": [
     "android"
    ],
@@ -37,21 +37,122 @@
    },
    "apks": [
     {
-     "name": "IBRA-ANDROID-v1.0.4-universal.apk",
-     "url": "https://github.com/ibrata2/ibra-android/releases/download/v1.0.4/IBRA-ANDROID-v1.0.4-universal.apk",
-     "size": 2912890,
+     "name": "IBRA-ANDROID-v1.0.5-universal.apk",
+     "url": "https://github.com/ibrata2/ibra-android/releases/download/v1.0.5/IBRA-ANDROID-v1.0.5-universal.apk",
+     "size": 2917711,
      "abi": "universal",
-     "id": 849351796
+     "id": 849578494
     }
    ],
-   "size": 2912890,
+   "size": 2917711,
    "package": "com.ibraprogram.ibraandroid",
-   "versionCode": 4,
-   "versionName": "1.0.4",
+   "versionCode": 5,
+   "versionName": "1.0.5",
    "label": "IBRA ANDROID",
    "minSdk": 21,
    "_apkIcon": "icons/ibra-android.png",
-   "_apkId": 849351796
+   "_apkId": 849578494
+  },
+  {
+   "repo": "ibra-apk-share",
+   "kind": "android",
+   "name": "Ibra APK Share",
+   "description": "تطبيق أندرويد لمشاركة وحفظ التطبيقات المثبتة على جهازك كملفات APK.",
+   "about": "تطبيق أندرويد لمشاركة وحفظ التطبيقات المثبتة على جهازك كملفات APK.\n\nالمميزات\n• عرض كل التطبيقات المثبتة مع الأيقونة والإصدار والحجم\n• خيار إظهار تطبيقات النظام\n• إرسال APK عبر البلوتوث مباشرة (تطبيق واحد أو عدة تطبيقات)\n• حفظ APK في Download/Ibra APK Share\n• مشاركة عبر أي تطبيق آخر\n• دعم التطبيقات المقسّمة (Split APKs) بحفظها كملف .apks\n• وضع ZIP للأجهزة التي ترفض استقبال APK بالبلوتوث\n• بحث وترتيب (الاسم / الحجم / الأحدث) وتحديد متعدد\n• يعمل على أندرويد 5.0 فما فوق — بدون إعلانات وبدون أي مكتبات خارجية",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-08T08:46:57Z",
+   "version": "v1.1.0",
+   "releaseName": "Ibra APK Share v1.1.0",
+   "releaseNotes": "Ibra APK Share v1.1.0\n• عرض التطبيقات المثبتة مع خيار تطبيقات النظام\n• إرسال APK عبر البلوتوث\n• حفظ APK في Download/Ibra APK Share\nبرمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-12-08T08:42:56Z",
+   "platforms": [
+    "android"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-apk-share.png?v=849564032",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/art/icon-1024.png"
+   ],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/art/icon-1024.png"
+    ],
+    "about": "تطبيق أندرويد لمشاركة وحفظ التطبيقات المثبتة على جهازك كملفات APK.\n\nالمميزات\n• عرض كل التطبيقات المثبتة مع الأيقونة والإصدار والحجم\n• خيار إظهار تطبيقات النظام\n• إرسال APK عبر البلوتوث مباشرة (تطبيق واحد أو عدة تطبيقات)\n• حفظ APK في Download/Ibra APK Share\n• مشاركة عبر أي تطبيق آخر\n• دعم التطبيقات المقسّمة (Split APKs) بحفظها كملف .apks\n• وضع ZIP للأجهزة التي ترفض استقبال APK بالبلوتوث\n• بحث وترتيب (الاسم / الحجم / الأحدث) وتحديد متعدد\n• يعمل على أندرويد 5.0 فما فوق — بدون إعلانات وبدون أي مكتبات خارجية",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/"
+   },
+   "apks": [
+    {
+     "name": "Ibra-APK-Share-v1.1.0.apk",
+     "url": "https://github.com/ibrata2/ibra-apk-share/releases/download/v1.1.0/Ibra-APK-Share-v1.1.0.apk",
+     "size": 535363,
+     "abi": "universal",
+     "id": 849564032
+    }
+   ],
+   "size": 535363,
+   "package": "com.ibraprogram.apkshare",
+   "versionCode": 2,
+   "versionName": "1.1.0",
+   "label": "Ibra APK Share",
+   "minSdk": 21,
+   "_apkIcon": "icons/ibra-apk-share.png",
+   "_apkId": 849564032
+  },
+  {
+   "repo": "ibra-tube",
+   "kind": "android",
+   "name": "IBRA TUBE",
+   "description": "تطبيق أندرويد لشاشة السيارة — أزرار كبيرة، شاشة عرضية.",
+   "about": "تطبيق أندرويد لشاشة السيارة — أزرار كبيرة، شاشة عرضية.\n\nالصفحات (من الأعلى)\n\n• 🎬 فيديوهات — الفيديوهات بذاكرة الشاشة، الفلاش USB، الكارت أو الهارد: اختر المكان، افتح المجلد، اضغط على الفيديو. الفيديو التالي يشتغل وحده، وكل فيديو يكمل من وين وقفته.\n• 🎵 صوتيات — نفس الشي للأغاني، ومشغّل يكمل بالخلفية (تكرار، عشوائي) ويشتغل بأزرار الستيرن والبلوتوث.\n• ▶ يوتيوب — تصفّح وشاهد وحمّل.\n• ⬇ المحمّل — الصق رابط أو شاركه للتطبيق وحمّل بالجودة اللي تريدها.\n• 📁 ملفاتي و ⚙ الإعدادات.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-08T08:11:32Z",
+   "version": "v1.0.26",
+   "releaseName": "IBRA TUBE 1.0.26",
+   "releaseNotes": "IBRA TUBE — تطبيق شاشة السيارة (أندرويد)\nبرمجة وتطوير ابراهيم الخزرجي\n\nالتحميل: حمّل IBRA-TUBE-arm64.apk لأغلب الشاشات الحديثة، أو IBRA-TUBE-armv7.apk للشاشات القديمة. إذا ما تعرف نوع شاشتك جرّب arm64 أولاً.\n\n• 🎬 فيديوهات — تفتح الفيديو من ذاكرة الشاشة أو الفلاش أو الكارت أو الهارد\n• 🎵 صوتيات — تشغّل الأغاني من الذاكرة أو الفلاش، وتكمل بالخلفية، وتشتغل بأزرار الستيرن\n• ▶ يوتيوب — تصفّح وشاهد وحمّل\n• ⬇ المحمّل — الصق أي رابط وحمّل بالجودة اللي تريدها\n\nموقع البرامج: https://ibraprogram.netlify.app/\nتيليجرام: https://t.me/ibraprogram\nتيك توك: ibraprogram",
+   "releasedAt": "2026-12-08T08:09:35Z",
+   "platforms": [
+    "android"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-tube.png?v=849443925",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-tube/dev/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [],
+    "about": "تطبيق أندرويد لشاشة السيارة — أزرار كبيرة، شاشة عرضية.\n\nالصفحات (من الأعلى)\n\n• 🎬 فيديوهات — الفيديوهات بذاكرة الشاشة، الفلاش USB، الكارت أو الهارد: اختر المكان، افتح المجلد، اضغط على الفيديو. الفيديو التالي يشتغل وحده، وكل فيديو يكمل من وين وقفته.\n• 🎵 صوتيات — نفس الشي للأغاني، ومشغّل يكمل بالخلفية (تكرار، عشوائي) ويشتغل بأزرار الستيرن والبلوتوث.\n• ▶ يوتيوب — تصفّح وشاهد وحمّل.\n• ⬇ المحمّل — الصق رابط أو شاركه للتطبيق وحمّل بالجودة اللي تريدها.\n• 📁 ملفاتي و ⚙ الإعدادات.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-tube/dev/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-TUBE-arm64.apk",
+     "url": "https://github.com/ibrata2/ibra-tube/releases/download/v1.0.26/IBRA-TUBE-arm64.apk",
+     "size": 57650677,
+     "abi": "arm64-v8a",
+     "id": 849443925
+    },
+    {
+     "name": "IBRA-TUBE-armv7.apk",
+     "url": "https://github.com/ibrata2/ibra-tube/releases/download/v1.0.26/IBRA-TUBE-armv7.apk",
+     "size": 50997854,
+     "abi": "armeabi-v7a",
+     "id": 849443923
+    }
+   ],
+   "size": 57650677,
+   "package": "com.ibrata2.ibratube",
+   "versionCode": 26,
+   "versionName": "1.0.26",
+   "label": "IBRA TUBE",
+   "minSdk": 21,
+   "_apkIcon": "icons/ibra-tube.png",
+   "_apkId": 849443925
   },
   {
    "repo": "ibra-adawat",
@@ -117,58 +218,6 @@
    "minSdk": 29,
    "_apkIcon": "icons/ibra-adawat.png",
    "_apkId": 849346217
-  },
-  {
-   "repo": "ibra-tube",
-   "kind": "android",
-   "name": "IBRA TUBE",
-   "description": "تطبيق أندرويد لشاشة السيارة — أزرار كبيرة، شاشة عرضية.",
-   "about": "تطبيق أندرويد لشاشة السيارة — أزرار كبيرة، شاشة عرضية.\n\nالصفحات (من الأعلى)\n\n• 🎬 فيديوهات — الفيديوهات بذاكرة الشاشة، الفلاش USB، الكارت أو الهارد: اختر المكان، افتح المجلد، اضغط على الفيديو. الفيديو التالي يشتغل وحده، وكل فيديو يكمل من وين وقفته.\n• 🎵 صوتيات — نفس الشي للأغاني، ومشغّل يكمل بالخلفية (تكرار، عشوائي) ويشتغل بأزرار الستيرن والبلوتوث.\n• ▶ يوتيوب — تصفّح وشاهد وحمّل.\n• ⬇ المحمّل — الصق رابط أو شاركه للتطبيق وحمّل بالجودة اللي تريدها.\n• 📁 ملفاتي و ⚙ الإعدادات.",
-   "category": "",
-   "homepage": "",
-   "pushedAt": "2026-12-08T07:43:55Z",
-   "version": "v1.0.22",
-   "releaseName": "IBRA TUBE 1.0.22",
-   "releaseNotes": "IBRA TUBE — تطبيق شاشة السيارة (أندرويد)\nبرمجة وتطوير ابراهيم الخزرجي\n\nالتحميل: حمّل IBRA-TUBE-arm64.apk لأغلب الشاشات الحديثة، أو IBRA-TUBE-armv7.apk للشاشات القديمة. إذا ما تعرف نوع شاشتك جرّب arm64 أولاً.\n\n• 🎬 فيديوهات — تفتح الفيديو من ذاكرة الشاشة أو الفلاش أو الكارت أو الهارد\n• 🎵 صوتيات — تشغّل الأغاني من الذاكرة أو الفلاش، وتكمل بالخلفية، وتشتغل بأزرار الستيرن\n• ▶ يوتيوب — تصفّح وشاهد وحمّل\n• ⬇ المحمّل — الصق أي رابط وحمّل بالجودة اللي تريدها\n\nموقع البرامج: https://ibraprogram.netlify.app/\nتيليجرام: https://t.me/ibraprogram\nتيك توك: ibraprogram",
-   "releasedAt": "2026-12-08T07:31:43Z",
-   "platforms": [
-    "android"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-tube.png?v=849307733",
-   "screenshots": [],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-tube/dev/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "shots": [],
-    "about": "تطبيق أندرويد لشاشة السيارة — أزرار كبيرة، شاشة عرضية.\n\nالصفحات (من الأعلى)\n\n• 🎬 فيديوهات — الفيديوهات بذاكرة الشاشة، الفلاش USB، الكارت أو الهارد: اختر المكان، افتح المجلد، اضغط على الفيديو. الفيديو التالي يشتغل وحده، وكل فيديو يكمل من وين وقفته.\n• 🎵 صوتيات — نفس الشي للأغاني، ومشغّل يكمل بالخلفية (تكرار، عشوائي) ويشتغل بأزرار الستيرن والبلوتوث.\n• ▶ يوتيوب — تصفّح وشاهد وحمّل.\n• ⬇ المحمّل — الصق رابط أو شاركه للتطبيق وحمّل بالجودة اللي تريدها.\n• 📁 ملفاتي و ⚙ الإعدادات.",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-tube/dev/"
-   },
-   "apks": [
-    {
-     "name": "IBRA-TUBE-arm64.apk",
-     "url": "https://github.com/ibrata2/ibra-tube/releases/download/v1.0.22/IBRA-TUBE-arm64.apk",
-     "size": 57644166,
-     "abi": "arm64-v8a",
-     "id": 849307733
-    },
-    {
-     "name": "IBRA-TUBE-armv7.apk",
-     "url": "https://github.com/ibrata2/ibra-tube/releases/download/v1.0.22/IBRA-TUBE-armv7.apk",
-     "size": 50991346,
-     "abi": "armeabi-v7a",
-     "id": 849307734
-    }
-   ],
-   "size": 57644166,
-   "package": "com.ibrata2.ibratube",
-   "versionCode": 22,
-   "versionName": "1.0.22",
-   "label": "IBRA TUBE",
-   "minSdk": 21,
-   "_apkIcon": "icons/ibra-tube.png",
-   "_apkId": 849307733
   },
   {
    "repo": "ibdm-pro",
@@ -1131,55 +1180,6 @@
    "minSdk": 24,
    "_apkIcon": "icons/ibra-booking.png",
    "_apkId": 775272816
-  },
-  {
-   "repo": "ibra-apk-share",
-   "kind": "android",
-   "name": "Ibra APK Share",
-   "description": "تطبيق أندرويد لمشاركة وحفظ التطبيقات المثبتة على جهازك كملفات APK.",
-   "about": "تطبيق أندرويد لمشاركة وحفظ التطبيقات المثبتة على جهازك كملفات APK.\n\nالمميزات\n• عرض كل التطبيقات المثبتة مع الأيقونة والإصدار والحجم\n• خيار إظهار تطبيقات النظام\n• إرسال APK عبر البلوتوث مباشرة (تطبيق واحد أو عدة تطبيقات)\n• حفظ APK في Download/Ibra APK Share\n• مشاركة عبر أي تطبيق آخر\n• دعم التطبيقات المقسّمة (Split APKs) بحفظها كملف .apks\n• وضع ZIP للأجهزة التي ترفض استقبال APK بالبلوتوث\n• بحث وترتيب (الاسم / الحجم / الأحدث) وتحديد متعدد\n• يعمل على أندرويد 5.0 فما فوق — بدون إعلانات وبدون أي مكتبات خارجية",
-   "category": "",
-   "homepage": "",
-   "pushedAt": "2026-11-19T07:38:48Z",
-   "version": "v1.0.0",
-   "releaseName": "Ibra APK Share v1.0.0",
-   "releaseNotes": "Ibra APK Share v1.0.0\n• عرض التطبيقات المثبتة مع خيار تطبيقات النظام\n• إرسال APK عبر البلوتوث\n• حفظ APK في Download/Ibra APK Share\nبرمجة وتطوير ابراهيم الخزرجي",
-   "releasedAt": "2026-11-19T07:38:49Z",
-   "platforms": [
-    "android"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-apk-share.png?v=766725278",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/art/icon-1024.png"
-   ],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "shots": [
-     "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/art/icon-1024.png"
-    ],
-    "about": "تطبيق أندرويد لمشاركة وحفظ التطبيقات المثبتة على جهازك كملفات APK.\n\nالمميزات\n• عرض كل التطبيقات المثبتة مع الأيقونة والإصدار والحجم\n• خيار إظهار تطبيقات النظام\n• إرسال APK عبر البلوتوث مباشرة (تطبيق واحد أو عدة تطبيقات)\n• حفظ APK في Download/Ibra APK Share\n• مشاركة عبر أي تطبيق آخر\n• دعم التطبيقات المقسّمة (Split APKs) بحفظها كملف .apks\n• وضع ZIP للأجهزة التي ترفض استقبال APK بالبلوتوث\n• بحث وترتيب (الاسم / الحجم / الأحدث) وتحديد متعدد\n• يعمل على أندرويد 5.0 فما فوق — بدون إعلانات وبدون أي مكتبات خارجية",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/"
-   },
-   "apks": [
-    {
-     "name": "Ibra-APK-Share-v1.0.0.apk",
-     "url": "https://github.com/ibrata2/ibra-apk-share/releases/download/v1.0.0/Ibra-APK-Share-v1.0.0.apk",
-     "size": 481254,
-     "abi": "universal",
-     "id": 766725278
-    }
-   ],
-   "size": 481254,
-   "package": "com.ibraprogram.apkshare",
-   "versionCode": 1,
-   "versionName": "1.0.0",
-   "label": "Ibra APK Share",
-   "minSdk": 21,
-   "_apkIcon": "icons/ibra-apk-share.png",
-   "_apkId": 766725278
   },
   {
    "repo": "ibra-player-kha",
