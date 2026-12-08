@@ -1,0 +1,68 @@
+name: Update apps catalog
+
+# Every hour (and right after each IBRA ANDROID build) scan all ibrata2
+# repositories and publish catalog.json on the "catalog" branch.
+# The app reads that one file, so any new program with an APK release
+# shows up in the app by itself — nothing to do by hand.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Build IBRA ANDROID"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: src
+
+      - name: Check out catalog branch
+        run: |
+          set -e
+          url="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$url" catalog >/dev/null 2>&1; then
+            git clone --depth 1 --branch catalog "$url" catalog
+          else
+            mkdir catalog && cd catalog && git init -q -b catalog && git remote add origin "$url"
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build catalog
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          pip install -q pyaxmlparser
+          python src/scripts/build_catalog.py --owner "${{ github.repository_owner }}" --out catalog
+          python - <<'EOF'
+          import json
+          c = json.load(open("catalog/catalog.json", encoding="utf-8"))
+          rows = [f"| {a['name']} | {a['kind']} | {a.get('versionName') or a['version']} | {a.get('package','')} |" for a in c["apps"]]
+          open("summary.md", "w", encoding="utf-8").write(
+              "### IBRA ANDROID catalog\n\n| App | Type | Version | Package |\n|---|---|---|---|\n" + "\n".join(rows) + "\n")
+          EOF
+          cat summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish
+        working-directory: catalog
+        run: |
+          git config user.name "IBRA PROGRAM bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -q -m "Update catalog $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q origin HEAD:catalog

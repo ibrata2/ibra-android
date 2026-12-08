@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ibra_red_soft">#33E60012</color>
+    <color name="ibra_bg">#0E0E10</color>
+    <color name="ibra_surface">#1A1A1E</color>
+    <color name="ibra_glass">#CC1A1A1E</color>
+    <color name="ibra_stroke">#2EFFFFFF</color>
+    <color name="ibra_text">#F3F3F5</color>
+    <color name="ibra_muted">#A3A3AB</color>
+    <color name="ibra_green">#3DDC84</color>
+</resources>

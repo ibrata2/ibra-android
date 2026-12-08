@@ -1,0 +1,67 @@
+name: Build IBRA ANDROID
+
+on:
+  push:
+    branches: [ main ]
+    paths-ignore: [ "README.md", "scripts/**", ".github/workflows/catalog.yml" ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.14.3"
+
+      - name: Unit tests
+        run: gradle testReleaseUnitTest --no-daemon --stacktrace
+
+      - name: Build APK
+        env:
+          IBRA_BUILD_NUMBER: ${{ github.run_number }}
+        run: gradle assembleRelease --no-daemon --stacktrace
+
+      - name: Collect APK
+        run: |
+          VER="1.0.${{ github.run_number }}"
+          echo "VER=$VER" >> "$GITHUB_ENV"
+          mkdir -p out
+          cp app/build/outputs/apk/release/app-release.apk "out/IBRA-ANDROID-v${VER}-universal.apk"
+          (cd out && sha256sum * | tee SHA256SUMS.txt)
+          echo "### IBRA ANDROID v${VER}" >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IBRA-ANDROID-v${{ env.VER }}
+          path: out/*
+
+      - name: Publish GitHub release
+        if: github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ env.VER }}
+          target_commitish: ${{ github.sha }}
+          name: IBRA ANDROID v${{ env.VER }}
+          make_latest: true
+          files: out/*
+          body: |
+            IBRA ANDROID v${{ env.VER }}
+            متجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.
+            نسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.
+            برمجة وتطوير ابراهيم الخزرجي

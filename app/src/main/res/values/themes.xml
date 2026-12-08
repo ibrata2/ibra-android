@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Ibra" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ibra_red</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryContainer">@color/ibra_red_soft</item>
+        <item name="colorOnPrimaryContainer">@color/ibra_red</item>
+        <item name="colorSecondary">@color/ibra_red</item>
+        <item name="colorSecondaryContainer">@color/ibra_red_soft</item>
+        <item name="colorOnSecondaryContainer">@color/ibra_red</item>
+        <item name="colorAccent">@color/ibra_red</item>
+        <item name="android:colorBackground">@color/ibra_bg</item>
+        <item name="colorSurface">@color/ibra_surface</item>
+        <item name="colorOnBackground">@color/ibra_text</item>
+        <item name="colorOnSurface">@color/ibra_text</item>
+        <item name="colorOnSurfaceVariant">@color/ibra_muted</item>
+        <item name="android:windowBackground">@color/ibra_bg</item>
+        <item name="android:statusBarColor">@color/ibra_bg</item>
+        <item name="android:navigationBarColor">@color/ibra_bg</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">@bool/light_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/light_bars</item>
+    </style>
+
+    <style name="Theme.Ibra.Viewer" parent="Theme.Ibra">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+    </style>
+
+    <style name="Ibra.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/ibra_text</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Ibra.Section" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/ibra_text</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Ibra.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/ibra_muted</item>
+        <item name="android:lineSpacingMultiplier">1.25</item>
+    </style>
+
+    <style name="Ibra.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/ibra_glass</item>
+        <item name="cardCornerRadius">18dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/ibra_stroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Ibra.Action" parent="Widget.Material3.Button">
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+    <style name="Ibra.Action.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+    <style name="Ibra.Action.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Ibra.IconButton" parent="Widget.Material3.Button.IconButton">
+        <item name="iconTint">@color/ibra_text</item>
+        <item name="iconSize">24dp</item>
+    </style>
+    <style name="Ibra.IconShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">22%</item>
+    </style>
+    <style name="Ibra.ShotShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+</resources>

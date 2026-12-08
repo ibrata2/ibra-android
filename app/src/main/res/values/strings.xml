@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">IBRA ANDROID</string>
+    <string name="subtitle">كل تطبيقات IBRA PROGRAM بمكان واحد</string>
+    <string name="search_hint">ابحث عن تطبيق…</string>
+
+    <string name="tab_all">الكل</string>
+    <string name="tab_updates">التحديثات</string>
+    <string name="tab_updates_n">التحديثات (%d)</string>
+    <string name="tab_installed">المثبتة</string>
+    <string name="tab_games">الألعاب</string>
+    <string name="tab_other">برامج الحاسبة والآيفون</string>
+
+    <string name="act_install">تثبيت</string>
+    <string name="act_update">تحديث</string>
+    <string name="act_open">فتح</string>
+    <string name="act_view">عرض</string>
+    <string name="act_incompatible">غير متوافق</string>
+    <string name="act_cancel">إلغاء</string>
+    <string name="act_retry">إعادة</string>
+    <string name="act_uninstall">حذف</string>
+    <string name="act_update_all">تحديث الكل</string>
+    <string name="act_open_site">فتح في موقع IBRA PROGRAM</string>
+    <string name="installing">جاري التثبيت…</string>
+    <string name="downloading">جاري التحميل %d%%</string>
+    <string name="waiting">بالانتظار…</string>
+
+    <string name="self_update_title">نسخة جديدة من IBRA ANDROID</string>
+    <string name="self_update_text">الإصدار %s جاهز للتحديث</string>
+    <string name="updates_count">%d تطبيق يحتاج تحديث</string>
+
+    <string name="meta_installed">مثبّت %s</string>
+    <string name="meta_android_min">يحتاج أندرويد %s أو أحدث</string>
+    <string name="platforms_prefix">متوفر لـ: %s</string>
+    <string name="platform_android">أندرويد</string>
+    <string name="platform_windows">ويندوز</string>
+    <string name="platform_ios">آيفون</string>
+    <string name="platform_mac">ماك</string>
+    <string name="platform_linux">لينكس</string>
+
+    <string name="sec_screens">صور التطبيق</string>
+    <string name="sec_about">شرح عن التطبيق</string>
+    <string name="sec_news">ما الجديد بهذه النسخة</string>
+    <string name="sec_info">معلومات</string>
+    <string name="info_version">الإصدار</string>
+    <string name="info_size">الحجم</string>
+    <string name="info_date">تاريخ النشر</string>
+    <string name="info_android">أقل نسخة أندرويد</string>
+    <string name="info_package">اسم الحزمة</string>
+    <string name="no_about">لا يوجد شرح بعد.</string>
+
+    <string name="empty_list">ماكو تطبيقات هنا</string>
+    <string name="empty_updates">كل تطبيقاتك محدّثة ✓</string>
+    <string name="loading">جاري تحميل التطبيقات…</string>
+    <string name="err_network">ماكو اتصال بالإنترنت — اسحب للأسفل للمحاولة مرة ثانية</string>
+    <string name="offline_note">معروض من آخر نسخة محفوظة</string>
+
+    <string name="perm_install_title">السماح بتثبيت التطبيقات</string>
+    <string name="perm_install_text">حتى يقدر IBRA ANDROID يثبت ويحدّث تطبيقاتك، فعّل خيار «السماح من هذا المصدر» بالصفحة اللي راح تنفتح، وارجع للتطبيق.</string>
+    <string name="perm_go">افتح الإعدادات</string>
+
+    <string name="err_install">ما تم التثبيت</string>
+    <string name="err_signature">النسخة المثبتة موقّعة بمفتاح مختلف. احذف النسخة القديمة من الجهاز وبعدين ثبّت الجديدة.</string>
+    <string name="err_storage">المساحة بالجهاز ما تكفي</string>
+    <string name="err_invalid">ملف التطبيق تالف، جرّب مرة ثانية</string>
+    <string name="err_blocked">الجهاز منع التثبيت (حماية النظام)</string>
+    <string name="err_open">ما ينفتح هذا التطبيق من هنا</string>
+    <string name="uninstall_confirm">حذف %s من الجهاز؟</string>
+
+    <string name="settings">الإعدادات</string>
+    <string name="set_auto">تحديث تلقائي</string>
+    <string name="set_auto_sub">ينزّل النسخ الجديدة ويثبتها لحاله (أندرويد 12 وأحدث)</string>
+    <string name="set_wifi">التحديث على الواي فاي فقط</string>
+    <string name="set_notify">إشعار عند وجود تحديث</string>
+    <string name="set_lang">اللغة</string>
+    <string name="lang_system">حسب الجهاز</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_en">English</string>
+    <string name="check_now">افحص التحديثات الآن</string>
+    <string name="checked_none">ماكو تحديثات جديدة</string>
+    <string name="close">إغلاق</string>
+
+    <string name="about">حول</string>
+    <string name="about_dev">برمجة وتطوير ابراهيم الخزرجي</string>
+    <string name="about_desc">متجر تطبيقات IBRA PROGRAM: كل تطبيقاتي بمكان واحد، مع الاسم والصورة والشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. يشتغل على الموبايل والتابلت والتلفزيون وشاشة السيارة.</string>
+    <string name="about_version">الإصدار %s</string>
+    <string name="about_site">موقع تطبيقاتي</string>
+    <string name="about_telegram">تليكرام</string>
+    <string name="about_tiktok">تيك توك</string>
+
+    <string name="ch_updates">التحديثات</string>
+    <string name="ch_installs">التثبيت</string>
+    <plurals name="updates_title">
+        <item quantity="zero">ماكو تحديثات</item>
+        <item quantity="one">تحديث جديد متوفر</item>
+        <item quantity="two">تحديثين جديدة متوفرة</item>
+        <item quantity="few">%d تحديثات جديدة متوفرة</item>
+        <item quantity="many">%d تحديث جديد متوفر</item>
+        <item quantity="other">%d تحديث جديد متوفر</item>
+    </plurals>
+    <string name="notif_ready_title">%s جاهز للتثبيت</string>
+    <string name="notif_ready_text">اضغط حتى تكمل التحديث</string>
+    <string name="notif_done_title">تم تحديث %s ✓</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_icon">أيقونة التطبيق</string>
+</resources>
