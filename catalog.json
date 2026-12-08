@@ -1,0 +1,1887 @@
+{
+ "schema": 1,
+ "owner": "ibrata2",
+ "site": "https://ibraprogram.netlify.app/",
+ "generatedAt": "2026-12-08T07:09:35+00:00",
+ "apps": [
+  {
+   "repo": "ibra-android",
+   "kind": "android",
+   "name": "IBRA ANDROID",
+   "description": "",
+   "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/ — تليكرام https://t.me/ibraprogram — تيك توك ibraprogram\n\nشلون يشتغل\n• كل ساعة يفحص كل مستودعاتي على GitHub. أي مستودع عنده إصدار (Release) فيه ملف .apk يظهر بالتطبيق لحاله، والبرامج اللي إصداراتها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف الـ APK نفسه، والشرح من وصف المستودع وملف README، وصور التطبيق من مجلد screenshots أو الصور الموجودة بالـ README.\n• من تنزل نسخة جديدة رقم إصدارها (versionCode) أعلى، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-08T07:08:04Z",
+   "version": "v1.0.1",
+   "releaseName": "IBRA ANDROID v1.0.1",
+   "releaseNotes": "IBRA ANDROID v1.0.1\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-12-08T07:08:05Z",
+   "platforms": [
+    "android"
+   ],
+   "icon": null,
+   "screenshots": [],
+   "self": true,
+   "_meta": {
+    "treeIcon": null,
+    "shots": [],
+    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/ — تليكرام https://t.me/ibraprogram — تيك توك ibraprogram\n\nشلون يشتغل\n• كل ساعة يفحص كل مستودعاتي على GitHub. أي مستودع عنده إصدار (Release) فيه ملف .apk يظهر بالتطبيق لحاله، والبرامج اللي إصداراتها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف الـ APK نفسه، والشرح من وصف المستودع وملف README، وصور التطبيق من مجلد screenshots أو الصور الموجودة بالـ README.\n• من تنزل نسخة جديدة رقم إصدارها (versionCode) أعلى، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-ANDROID-v1.0.1-universal.apk",
+     "url": "https://github.com/ibrata2/ibra-android/releases/download/v1.0.1/IBRA-ANDROID-v1.0.1-universal.apk",
+     "size": 2356554,
+     "abi": "universal",
+     "id": 849226671
+    }
+   ],
+   "size": 2356554,
+   "package": "com.ibraprogram.ibraandroid",
+   "versionCode": 1,
+   "versionName": "1.0.1",
+   "label": "IBRA ANDROID",
+   "minSdk": 21,
+   "_apkIcon": null,
+   "_apkId": 849226671
+  },
+  {
+   "repo": "ibra-tube",
+   "kind": "android",
+   "name": "IBRA TUBE",
+   "description": "",
+   "about": "تطبيق أندرويد لشاشة السيارة — أزرار كبيرة، شاشة عرضية.\n\nبرمجة وتطوير ابراهيم الخزرجي\n\nالصفحات (من الأعلى)\n\n• 🎬 فيديوهات — الفيديوهات بذاكرة الشاشة، الفلاش USB، الكارت أو الهارد: اختر المكان، افتح المجلد، اضغط على الفيديو. الفيديو التالي يشتغل وحده، وكل فيديو يكمل من وين وقفته.\n• 🎵 صوتيات — نفس الشي للأغاني، ومشغّل يكمل بالخلفية (تكرار، عشوائي) ويشتغل بأزرار الستيرن والبلوتوث.\n• ▶ يوتيوب — تصفّح وشاهد وحمّل.\n• ⬇ المحمّل — الصق رابط أو شاركه للتطبيق وحمّل بالجودة اللي تريدها.\n• 📁 ملفاتي و ⚙ الإعدادات.\n\nالتحميل\n\nالنسخ الجاهزة بصفحة الإصدارات: IBRA-TUBE-arm64.apk لأغلب الشاشات، IBRA-TUBE-armv7.apk للشاشات القديمة.\n\nموقع البرامج: https://ibraprogram.netlify.app/ · تيليجرام: https://t.me/ibraprogram · تيك توك: ibraprogram",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-08T07:07:52Z",
+   "version": "v1.0.19",
+   "releaseName": "IBRA TUBE 1.0.19",
+   "releaseNotes": "IBRA TUBE — تطبيق شاشة السيارة (أندرويد)\nبرمجة وتطوير ابراهيم الخزرجي\n\nالتحميل: حمّل IBRA-TUBE-arm64.apk لأغلب الشاشات الحديثة، أو IBRA-TUBE-armv7.apk للشاشات القديمة. إذا ما تعرف نوع شاشتك جرّب arm64 أولاً.\n\n• 🎬 فيديوهات — تفتح الفيديو من ذاكرة الشاشة أو الفلاش أو الكارت أو الهارد\n• 🎵 صوتيات — تشغّل الأغاني من الذاكرة أو الفلاش، وتكمل بالخلفية، وتشتغل بأزرار الستيرن\n• ▶ يوتيوب — تصفّح وشاهد وحمّل\n• ⬇ المحمّل — الصق أي رابط وحمّل بالجودة اللي تريدها\n\nموقع البرامج: https://ibraprogram.netlify.app/\nتيليجرام: https://t.me/ibraprogram\nتيك توك: ibraprogram",
+   "releasedAt": "2026-12-08T07:07:53Z",
+   "platforms": [
+    "android"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-tube.png?v=849225991",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-tube/dev/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [],
+    "about": "تطبيق أندرويد لشاشة السيارة — أزرار كبيرة، شاشة عرضية.\n\nبرمجة وتطوير ابراهيم الخزرجي\n\nالصفحات (من الأعلى)\n\n• 🎬 فيديوهات — الفيديوهات بذاكرة الشاشة، الفلاش USB، الكارت أو الهارد: اختر المكان، افتح المجلد، اضغط على الفيديو. الفيديو التالي يشتغل وحده، وكل فيديو يكمل من وين وقفته.\n• 🎵 صوتيات — نفس الشي للأغاني، ومشغّل يكمل بالخلفية (تكرار، عشوائي) ويشتغل بأزرار الستيرن والبلوتوث.\n• ▶ يوتيوب — تصفّح وشاهد وحمّل.\n• ⬇ المحمّل — الصق رابط أو شاركه للتطبيق وحمّل بالجودة اللي تريدها.\n• 📁 ملفاتي و ⚙ الإعدادات.\n\nالتحميل\n\nالنسخ الجاهزة بصفحة الإصدارات: IBRA-TUBE-arm64.apk لأغلب الشاشات، IBRA-TUBE-armv7.apk للشاشات القديمة.\n\nموقع البرامج: https://ibraprogram.netlify.app/ · تيليجرام: https://t.me/ibraprogram · تيك توك: ibraprogram",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-tube/dev/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-TUBE-arm64.apk",
+     "url": "https://github.com/ibrata2/ibra-tube/releases/download/v1.0.19/IBRA-TUBE-arm64.apk",
+     "size": 57638469,
+     "abi": "arm64-v8a",
+     "id": 849225991
+    },
+    {
+     "name": "IBRA-TUBE-armv7.apk",
+     "url": "https://github.com/ibrata2/ibra-tube/releases/download/v1.0.19/IBRA-TUBE-armv7.apk",
+     "size": 50985656,
+     "abi": "armeabi-v7a",
+     "id": 849225993
+    }
+   ],
+   "size": 57638469,
+   "package": "com.ibrata2.ibratube",
+   "versionCode": 19,
+   "versionName": "1.0.19",
+   "label": "IBRA TUBE",
+   "minSdk": 21,
+   "_apkIcon": "icons/ibra-tube.png",
+   "_apkId": 849225991
+  },
+  {
+   "repo": "ibra-adawat",
+   "kind": "android",
+   "name": "IBMC",
+   "description": "",
+   "about": "IBMC — Ibrahim Multimedia Converter\n\nIB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIBMC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← IBMC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج\n\nالتحميل\n\nمن صفحة الإصدارات (Releases):\n\n• ويندوز: حمّل IBMC-Setup-x64.exe وشغّله. إذا طلع تحذير ويندوز: More info ثم Run anyway.\n• أندرويد: حمّل IBMC-Android.apk وثبّته.\n• آيفون / آيباد: IBMC-iOS-unsigned.ipa غير موقّع — وقّعه بشهادتك (Sideloadly أو AltStore) ثم ثبّته.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-07T22:09:21Z",
+   "version": "v2.0.57",
+   "releaseName": "IBMC — Ibrahim Multimedia Converter 2.0.57",
+   "releaseNotes": "IBMC — Ibrahim Multimedia Converter — نسخة مطوّرة من أدوات (GPL v3).\nويندوز: IBMC-2.0.57.zip (المفضّل للتنزيل والنشر) أو IBMC-Setup-x64.exe · أندرويد: IBMC-Android.apk · آيفون (بدون توقيع): IBMC-iOS-unsigned.ipa",
+   "releasedAt": "2026-12-07T22:09:21Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-adawat.png?v=847593777",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-annotate.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-bleep.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-compress.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-edit.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-frame.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-metadata.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-qr.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-welcome1.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-annotate.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-bleep.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-compress.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-edit.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-frame.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-metadata.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-qr.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-welcome1.png"
+    ],
+    "about": "IBMC — Ibrahim Multimedia Converter\n\nIB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIBMC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← IBMC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج\n\nالتحميل\n\nمن صفحة الإصدارات (Releases):\n\n• ويندوز: حمّل IBMC-Setup-x64.exe وشغّله. إذا طلع تحذير ويندوز: More info ثم Run anyway.\n• أندرويد: حمّل IBMC-Android.apk وثبّته.\n• آيفون / آيباد: IBMC-iOS-unsigned.ipa غير موقّع — وقّعه بشهادتك (Sideloadly أو AltStore) ثم ثبّته.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/"
+   },
+   "apks": [
+    {
+     "name": "IBMC-Android.apk",
+     "url": "https://github.com/ibrata2/ibra-adawat/releases/download/v2.0.57/IBMC-Android.apk",
+     "size": 65268260,
+     "abi": "universal",
+     "id": 847593777
+    }
+   ],
+   "size": 65268260,
+   "package": "com.ibrata2.ibmc",
+   "versionCode": 57,
+   "versionName": "2.0.57",
+   "label": "IBMC",
+   "minSdk": 29,
+   "_apkIcon": "icons/ibra-adawat.png",
+   "_apkId": 847593777
+  },
+  {
+   "repo": "ibdm-pro",
+   "kind": "android",
+   "name": "IBRA DM",
+   "description": "",
+   "about": "مدير تحميل لـ Windows يحمّل كل أنواع الملفات: برامج، ملفات مضغوطة، مستندات، صور، صوت وفيديو — بسرعة على عدة اتصالات.\n\nبرمجة و تطوير ابراهيم الخزرجي\n\nالتحميل\nآخر إصدار: IBRA-Download-Manager-Setup.exe\n(إذا طلع تحذير Windows: More info ← Run anyway)\n\nالمميزات\n• يحمّل أي ملف: برامج (exe، msi، apk)، ملفات مضغوطة (zip، rar، 7z)، مستندات (pdf، docx…)، صور، صوت، فيديو، ISO — من أي رابط.\n• التقاط التحميلات من أي موقع: إضافة للمتصفح (Chrome / Edge) توقف تحميل المتصفح وترسل الملف للبرنامج.\n• نافذة «معلومات الملف» قبل التحميل: الاسم، الحجم، النوع، هل يدعم التحميل المجزأ، والمساحة المتوفرة — وتختار وين ينحفظ.\n• تحميل سريع بعدة اتصالات (حتى 32 اتصال لكل ملف) مع إيقاف واستئناف حتى بعد إطفاء الجهاز.\n• ومن مواقع الفيديو: يعرض كل الجودات المتوفرة مع حجم كل جودة (4K، 1080p، 720p…) — ويوتيوب، انستغرام، فيسبوك، تيك توك وآلاف المواقع.\n• صوت فقط: MP3 أو M4A بالجودة الأصلية.\n• مجلد خاص للبرنامج التنزيلات\\IBRA Download Manager وبداخله مجلد لكل نوع: Video، Audio، Compressed، Programs، Documents، Images، Torrent، Other — وتقدر تغيّر الأنواع والمجلدات.\n• تتحكم بالملفات التي يلتقطها: قائمة الامتدادات، الحد الأدنى للحجم، ومواقع يتركها للمتصفح.\n• زر «تحميل هذا الفيديو» يظهر فوق أي فيديو بالصفحة، وقائمة زر يمين «تحميل بواسطة IBRA Download Manager».\n• حد أقصى للسرعة، عدد التحميلات بنفس الوقت، تشغيل مع Windows، إشعار عند الاكتمال.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-07T20:21:10Z",
+   "version": "v1.0.116",
+   "releaseName": "IBRA Download Manager 1.0.116",
+   "releaseNotes": "IBRA Download Manager 1.0.116\nمدير تحميل — برمجة و تطوير ابراهيم الخزرجي\n\nالتثبيت: حمّل IBRA-Download-Manager-1.0.116.zip، فكّه وشغّل ملف التثبيت اللي بداخله (وبيه ملف تعليمات التثبيت). أو حمّل ملف التثبيت مباشرة IBRA-Download-Manager-Setup-1.0.116.exe. إذا طلع تحذير Windows: More info ← Run anyway.\n\nإضافة المتصفح: موجودة داخل البرنامج (زر «الإضافة» بالأعلى يشرح الخطوات)، أو حمّل IBRA-Download-Manager-Extension.zip وفكّه ثم من chrome://extensions فعّل Developer mode ← Load unpacked.\nبعد كل تحديث اضغط ⟳ على بطاقة الإضافة.\n\nأندرويد: حمّل IBRA-Download-Manager-Android-arm64.apk (أغلب الهواتف)، أو ‑armv7.apk للهواتف القديمة، وثبّته.\nشاشة السيارة (أندرويد): IBRA-Download-Manager-Android-Car-arm64.apk، أو ‑Car-armv7.apk للشاشات القديمة — واجهة عرضية تناسب شاشة السيارة، وتتنصب ويا تطبيق الموبايل.\nماك: IBRA-Download-Manager-1.0.116-mac-arm64.dmg لأجهزة Apple (M1، M2، M3، M4…)، أو ‑mac-x64.dmg لأجهزة Intel. افتحه واسحب البرنامج على Applications، وأول مرة: إعدادات النظام ← الخصوصية والأمان ← «فتح على أي حال». إضافة Safari تنزل ويا البرنامج.\nآيفون: IBRA-Download-Manager-iPhone-unsigned.ipa غير موقّع — وقّعه وثبّته بأداة مثل Sideloadly أو AltStore.",
+   "releasedAt": "2026-12-07T20:12:03Z",
+   "platforms": [
+    "android",
+    "ios",
+    "mac",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibdm-pro.png?v=847224175",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibdm-pro/main/mobile/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [],
+    "about": "مدير تحميل لـ Windows يحمّل كل أنواع الملفات: برامج، ملفات مضغوطة، مستندات، صور، صوت وفيديو — بسرعة على عدة اتصالات.\n\nبرمجة و تطوير ابراهيم الخزرجي\n\nالتحميل\nآخر إصدار: IBRA-Download-Manager-Setup.exe\n(إذا طلع تحذير Windows: More info ← Run anyway)\n\nالمميزات\n• يحمّل أي ملف: برامج (exe، msi، apk)، ملفات مضغوطة (zip، rar، 7z)، مستندات (pdf، docx…)، صور، صوت، فيديو، ISO — من أي رابط.\n• التقاط التحميلات من أي موقع: إضافة للمتصفح (Chrome / Edge) توقف تحميل المتصفح وترسل الملف للبرنامج.\n• نافذة «معلومات الملف» قبل التحميل: الاسم، الحجم، النوع، هل يدعم التحميل المجزأ، والمساحة المتوفرة — وتختار وين ينحفظ.\n• تحميل سريع بعدة اتصالات (حتى 32 اتصال لكل ملف) مع إيقاف واستئناف حتى بعد إطفاء الجهاز.\n• ومن مواقع الفيديو: يعرض كل الجودات المتوفرة مع حجم كل جودة (4K، 1080p، 720p…) — ويوتيوب، انستغرام، فيسبوك، تيك توك وآلاف المواقع.\n• صوت فقط: MP3 أو M4A بالجودة الأصلية.\n• مجلد خاص للبرنامج التنزيلات\\IBRA Download Manager وبداخله مجلد لكل نوع: Video، Audio، Compressed، Programs، Documents، Images، Torrent، Other — وتقدر تغيّر الأنواع والمجلدات.\n• تتحكم بالملفات التي يلتقطها: قائمة الامتدادات، الحد الأدنى للحجم، ومواقع يتركها للمتصفح.\n• زر «تحميل هذا الفيديو» يظهر فوق أي فيديو بالصفحة، وقائمة زر يمين «تحميل بواسطة IBRA Download Manager».\n• حد أقصى للسرعة، عدد التحميلات بنفس الوقت، تشغيل مع Windows، إشعار عند الاكتمال.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibdm-pro/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-Download-Manager-Android-arm64.apk",
+     "url": "https://github.com/ibrata2/ibdm-pro/releases/download/v1.0.116/IBRA-Download-Manager-Android-arm64.apk",
+     "size": 61861584,
+     "abi": "arm64-v8a",
+     "id": 847224175
+    },
+    {
+     "name": "IBRA-Download-Manager-Android-armv7.apk",
+     "url": "https://github.com/ibrata2/ibdm-pro/releases/download/v1.0.116/IBRA-Download-Manager-Android-armv7.apk",
+     "size": 55208768,
+     "abi": "armeabi-v7a",
+     "id": 847224176
+    },
+    {
+     "name": "IBRA-Download-Manager-Android-Car-arm64.apk",
+     "url": "https://github.com/ibrata2/ibdm-pro/releases/download/v1.0.116/IBRA-Download-Manager-Android-Car-arm64.apk",
+     "size": 61861596,
+     "abi": "arm64-v8a",
+     "id": 847224178
+    },
+    {
+     "name": "IBRA-Download-Manager-Android-Car-armv7.apk",
+     "url": "https://github.com/ibrata2/ibdm-pro/releases/download/v1.0.116/IBRA-Download-Manager-Android-Car-armv7.apk",
+     "size": 55208780,
+     "abi": "armeabi-v7a",
+     "id": 847224180
+    }
+   ],
+   "size": 61861584,
+   "package": "com.ibrata2.ibradm",
+   "versionCode": 116,
+   "versionName": "1.0.116",
+   "label": "IBRA DM",
+   "minSdk": 29,
+   "_apkIcon": "icons/ibdm-pro.png",
+   "_apkId": 847224175
+  },
+  {
+   "repo": "ibra-carlink",
+   "kind": "android",
+   "name": "IBRA CARLINK سيارة",
+   "description": "",
+   "about": "اعرض شاشة موبايلك على شاشة السيارة — مثل Screen Mirroring، وكل شي تفتحه بالتلفون يطلع على شاشة السيارة.\n\nشلون يشتغل\n• نفس التطبيق (APK واحد) ينزّل على شاشة السيارة (أندرويد) وعلى التلفون (أندرويد).\n• شاشة السيارة: اختار «هذي شاشة السيارة» — تطلع عنوانها وتنتظر.\n• التلفون: شغّل الهوتسبوت واربط شاشة السيارة عليه (أو الاثنين على نفس الواي فاي)، افتح التطبيق واختار «هذا تلفوني»، واختار الشاشة من القائمة أو اكتب عنوانها.\n• التحكم باللمس من شاشة السيارة: فعّل IBRA CARLINK من إعدادات «إمكانية الوصول» بالتلفون. وتشتغل أزرار رجوع / رئيسية / التطبيقات الأخيرة من الشريط الجانبي.\n• الصوت: يطلع من سماعات السيارة عن طريق ربط البلوتوث العادي.\n• الصورة تتعدل تلقائياً على مقاس الشاشة (مثل 1024×600) وتتبدل وية تدوير التلفون.\n\nالآيفون\nالآيفون يرتبط بميزة Screen Mirroring (AirPlay) — دعم استقباله على شاشة السيارة بالتحديث الجاي.\n\nالتقنية\n• البث: MediaProjection + ترميز H.264 (MediaCodec) عبر TCP على المنفذ 8787.\n• الاكتشاف التلقائي: NSD / mDNS (_ibracarlink._tcp).\n• التحكم: AccessibilityService (dispatchGesture) — لا يقرأ محتوى الشاشة.\n\nبرمجة وتطوير ابراهيم الخزرجي\nموقع التطبيقات: https://ibraprogram.netlify.app/\nتليكرام: https://t.me/ibraprogram · تيك توك: ibraprogram",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-07T19:10:42Z",
+   "version": "v1.3.1",
+   "releaseName": "IBRA CARLINK v1.3.1",
+   "releaseNotes": "IBRA CARLINK — اعرض شاشة موبايلك على شاشة السيارة أو التلفزيون.\n\n🚗 IBRA-CARLINK-CAR.apk — نسخة خاصة بشاشة السيارة (أندرويد)\n📺 IBRA-CARLINK-TV.apk — نسخة خاصة بالتلفزيون أندرويد و TV Box\n📱 IBRA-CARLINK-PHONE.apk — نسخة خاصة بالموبايل (أندرويد)\n\nنزّل نسخة الشاشة على السيارة أو التلفزيون، ونسخة الموبايل على تلفونك.\nتحديث تلقائي داخل التطبيق.\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-12-07T18:58:41Z",
+   "platforms": [
+    "android"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-carlink.png?v=846964711",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/screenshots/car-1-main.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/screenshots/car-2-about.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/screenshots/phone-1-main.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/screenshots/phone-2-about.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/screenshots/tv-1-main.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/screenshots/tv-2-about.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/app/src/car/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/screenshots/car-1-main.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/screenshots/car-2-about.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/screenshots/phone-1-main.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/screenshots/phone-2-about.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/screenshots/tv-1-main.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/screenshots/tv-2-about.png"
+    ],
+    "about": "اعرض شاشة موبايلك على شاشة السيارة — مثل Screen Mirroring، وكل شي تفتحه بالتلفون يطلع على شاشة السيارة.\n\nشلون يشتغل\n• نفس التطبيق (APK واحد) ينزّل على شاشة السيارة (أندرويد) وعلى التلفون (أندرويد).\n• شاشة السيارة: اختار «هذي شاشة السيارة» — تطلع عنوانها وتنتظر.\n• التلفون: شغّل الهوتسبوت واربط شاشة السيارة عليه (أو الاثنين على نفس الواي فاي)، افتح التطبيق واختار «هذا تلفوني»، واختار الشاشة من القائمة أو اكتب عنوانها.\n• التحكم باللمس من شاشة السيارة: فعّل IBRA CARLINK من إعدادات «إمكانية الوصول» بالتلفون. وتشتغل أزرار رجوع / رئيسية / التطبيقات الأخيرة من الشريط الجانبي.\n• الصوت: يطلع من سماعات السيارة عن طريق ربط البلوتوث العادي.\n• الصورة تتعدل تلقائياً على مقاس الشاشة (مثل 1024×600) وتتبدل وية تدوير التلفون.\n\nالآيفون\nالآيفون يرتبط بميزة Screen Mirroring (AirPlay) — دعم استقباله على شاشة السيارة بالتحديث الجاي.\n\nالتقنية\n• البث: MediaProjection + ترميز H.264 (MediaCodec) عبر TCP على المنفذ 8787.\n• الاكتشاف التلقائي: NSD / mDNS (_ibracarlink._tcp).\n• التحكم: AccessibilityService (dispatchGesture) — لا يقرأ محتوى الشاشة.\n\nبرمجة وتطوير ابراهيم الخزرجي\nموقع التطبيقات: https://ibraprogram.netlify.app/\nتليكرام: https://t.me/ibraprogram · تيك توك: ibraprogram",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-carlink/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-CARLINK-CAR.apk",
+     "url": "https://github.com/ibrata2/ibra-carlink/releases/download/v1.3.1/IBRA-CARLINK-CAR.apk",
+     "size": 38467082,
+     "abi": "universal",
+     "id": 846964711
+    },
+    {
+     "name": "IBRA-CARLINK-PHONE.apk",
+     "url": "https://github.com/ibrata2/ibra-carlink/releases/download/v1.3.1/IBRA-CARLINK-PHONE.apk",
+     "size": 2333119,
+     "abi": "universal",
+     "id": 846964710
+    },
+    {
+     "name": "IBRA-CARLINK-TV.apk",
+     "url": "https://github.com/ibrata2/ibra-carlink/releases/download/v1.3.1/IBRA-CARLINK-TV.apk",
+     "size": 38583746,
+     "abi": "universal",
+     "id": 846964709
+    }
+   ],
+   "size": 38467082,
+   "package": "com.ibraprogram.carlink",
+   "versionCode": 9,
+   "versionName": "1.3.1",
+   "label": "IBRA CARLINK سيارة",
+   "minSdk": 24,
+   "_apkIcon": "icons/ibra-carlink.png",
+   "_apkId": 846964711
+  },
+  {
+   "repo": "ibra-jamii",
+   "kind": "android",
+   "name": "ابرا جامعي",
+   "description": "",
+   "about": "مساعد الطالب الجامعي — ويندوز · أندرويد · آيفون\n\nالمميزات\n\n• تحليل أي ملف كتابي: PDF (حتى الممسوح ضوئياً)، Word، Excel، Access، PowerPoint، صور، TXT، RTF، ODT\n• أزرار التحليل: تلخيص · ترجمة · إعادة صياغة · شرح مفصل · شرح مبسط · أسئلة مراجعة\n• عمل تقارير: صفحة غلاف تلقائية (الجامعة، الكلية، القسم، الطالب، المشرف، العام الدراسي)، عدد صفحات، مع مصادر أو بدون\n• عمل بحث: فصلي، تخرج، ورقة علمية، مراجعة أدبيات — ملخص، كلمات مفتاحية، فهرس، مقدمة منهجية، مباحث، نتائج وتوصيات ومصادر (APA / MLA / Harvard / Chicago / IEEE)\n• اللغة: عربي، إنكليزي، أو الاثنين معاً\n• الترجمة: من وإلى أكثر من 100 لغة، نص أو ملف كامل\n• التحميل: Word (.docx)، PDF، TXT، Markdown، HTML\n• المستودع: كل ما تنشئه يُحفظ تلقائياً مع بحث وتصفية ونسخ احتياطي\n\nالتشغيل\n\nيحتاج التطبيق مفتاح Google Gemini المجاني من aistudio.google.com/apikey — يُدخل مرة واحدة من صفحة الإعدادات.\nيدعم أيضاً OpenRouter وGroq وOpenAI وأي مزوّد متوافق.\n\nالتحميل\n\nمن صفحة الإصدارات:\n• ويندوز: IBRA-Jamii-Setup-*.exe\n• أندرويد: IBRA-Jamii-*.apk\n• آيفون: IBRA-Jamii-*.ipa (يُوقّع على الجهاز)\n\nبرمجة وتطوير ابراهيم الخزرجي · موقع تطبيقاتي · تيليكرام · تيك توك",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-06T08:10:38Z",
+   "version": "v1.3.2-build12",
+   "releaseName": "ابرا جامعي 1.3.2 (بناء 12)",
+   "releaseNotes": "ابرا جامعي — IBRA Jamii 1.3.2\nمساعد الطالب الجامعي: تحليل الملفات، التلخيص، الترجمة، الشرح، إعادة الصياغة، عمل التقارير والبحوث.\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-12-06T08:10:39Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-jamii.png?v=840066339",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-jamii/main/www/img/logo.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-jamii/main/assets/icon.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-jamii/main/www/img/logo.png"
+    ],
+    "about": "مساعد الطالب الجامعي — ويندوز · أندرويد · آيفون\n\nالمميزات\n\n• تحليل أي ملف كتابي: PDF (حتى الممسوح ضوئياً)، Word، Excel، Access، PowerPoint، صور، TXT، RTF، ODT\n• أزرار التحليل: تلخيص · ترجمة · إعادة صياغة · شرح مفصل · شرح مبسط · أسئلة مراجعة\n• عمل تقارير: صفحة غلاف تلقائية (الجامعة، الكلية، القسم، الطالب، المشرف، العام الدراسي)، عدد صفحات، مع مصادر أو بدون\n• عمل بحث: فصلي، تخرج، ورقة علمية، مراجعة أدبيات — ملخص، كلمات مفتاحية، فهرس، مقدمة منهجية، مباحث، نتائج وتوصيات ومصادر (APA / MLA / Harvard / Chicago / IEEE)\n• اللغة: عربي، إنكليزي، أو الاثنين معاً\n• الترجمة: من وإلى أكثر من 100 لغة، نص أو ملف كامل\n• التحميل: Word (.docx)، PDF، TXT، Markdown، HTML\n• المستودع: كل ما تنشئه يُحفظ تلقائياً مع بحث وتصفية ونسخ احتياطي\n\nالتشغيل\n\nيحتاج التطبيق مفتاح Google Gemini المجاني من aistudio.google.com/apikey — يُدخل مرة واحدة من صفحة الإعدادات.\nيدعم أيضاً OpenRouter وGroq وOpenAI وأي مزوّد متوافق.\n\nالتحميل\n\nمن صفحة الإصدارات:\n• ويندوز: IBRA-Jamii-Setup-*.exe\n• أندرويد: IBRA-Jamii-*.apk\n• آيفون: IBRA-Jamii-*.ipa (يُوقّع على الجهاز)\n\nبرمجة وتطوير ابراهيم الخزرجي · موقع تطبيقاتي · تيليكرام · تيك توك",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-jamii/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-Jamii-1.3.2.apk",
+     "url": "https://github.com/ibrata2/ibra-jamii/releases/download/v1.3.2-build12/IBRA-Jamii-1.3.2.apk",
+     "size": 15718169,
+     "abi": "universal",
+     "id": 840066339
+    }
+   ],
+   "size": 15718169,
+   "package": "com.ibraprogram.jamii",
+   "versionCode": 1,
+   "versionName": "1.0",
+   "label": "ابرا جامعي",
+   "minSdk": 26,
+   "_apkIcon": "icons/ibra-jamii.png",
+   "_apkId": 840066339
+  },
+  {
+   "repo": "ibra-tank",
+   "kind": "android",
+   "name": "IBRA TANK",
+   "description": "",
+   "about": "لعبة دبابة ثلاثية الأبعاد (3D) بحركة جانبية ثنائية الأبعاد، بمراحل ومهام لا تنتهي.\n\nتصميم وتطوير إبراهيم الخزرجي · تليكرام t.me/ibraprogram · تيك توك @ibraprogram\n\n🎮 فكرة اللعبة\n\nدبابة ثلاثية الأبعاد مرسومة بالكامل بالكود (Three.js) تتحرك يمين ويسار على أرض حقيقية فيها تلال ومنحدرات. تقضي على الجنود والآليات، تجمع معدات من الحطام، وتطوّر دبابتك مع كل قتال. الدبابة ما تموت — إذا تضررت بالكامل تتصلح تلقائياً وتكمّل.\n\n🇮🇶 مناطق العراق\nأنت دبابة الجيش العراقي ترفع العلم العراقي وتحرّر مدن ومحافظات العراق. 15 منطقة مصمّمة يدوياً:\n\nبعدها تتولّد مناطق جديدة بلا نهاية من أكثر من 100 مدينة وقضاء وناحية من كل محافظات العراق (أحياء بغداد، هيت، حديثة، الفاو، القرنة، العمارة، الكوت، تلعفر، شقلاوة، العمادية…) مع أسماء مثل «سوق …»، «بساتين …»، «بادية …»، «طريق … – …»، «أهوار …».\n\nتفاصيل عراقية: بيوت طابوق بشبابيك حديد، خزانات ماء وستلايتات على السطوح، سبالت، شناشيل، محلات بلافتات عراقية (كباب، صمون حجري، عطارية، مولدة الحي…)، أسلاك المولدات المتشابكة، تكسيات برتقالية، كيّات، كتل كونكريتية، سيطرة الجيش العراقي ببداية كل مرحلة، لوحات طرق خضراء بالمسافات بين المدن، وأعلام عراقية ترفرف.\n\nالأوقات: فجر · نهار · ظهر · غروب · ليل.\n\n🎬 المرحلة الخاصة — «من تمل من هاي اللعبة… تعال هنا»\nزر خاص بالقائمة الرئيسية يفتح مرحلة سينمائية:\n1. تقاتل بالدبابة لحد العلم العراقي، تتوقف الدبابة وينزل المقاتل.\n2. يمشي للعمارة، يصعد بالمصعد الزجاجي للسطح، يطلع من باب السطح ويركب الهليكوبتر.\n3. تقاتل بالهليكوبتر (رشاش يوجّه نفسه + صواريخ موجّهة) لحد مهبط الطائرات.\n4. ينزل المقاتل ويصرخ، وتطلع رسالة فوق راسه: تابع صفحة المبرمج على تليجرام واكتب اقتراحاتك. الرسالة تبقى لحد ما تضغط مطوّلاً 5 ثواني.\n5. يرجع للدبابة، بعدي",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-05T08:17:18Z",
+   "version": "v1.18.1",
+   "releaseName": "IBRA TANK v1.18.1",
+   "releaseNotes": "🖥 ويندوز: حمّل الملف المضغوط IBRA-TANK-1.18.1.zip، فك الضغط وشغّل ملف التنصيب (داخله ترحيب وتعليمات التنصيب). التحديث: نصّب النسخة الجديدة فوق القديمة.\n📱 أندرويد: حمّل ملف android.apk وثبّته (التحديثات الجاية تنزل من داخل اللعبة).\n🍎 آيفون: ملف ios-unsigned.ipa بدون توقيع — يتوقّع ببرنامج التوقيع ثم يتثبت.",
+   "releasedAt": "2026-12-05T08:17:18Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-tank.png?v=835856051",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-tank/main/build/icon.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-tank/main/build/icon.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-tank/main/build/icon.png"
+    ],
+    "about": "لعبة دبابة ثلاثية الأبعاد (3D) بحركة جانبية ثنائية الأبعاد، بمراحل ومهام لا تنتهي.\n\nتصميم وتطوير إبراهيم الخزرجي · تليكرام t.me/ibraprogram · تيك توك @ibraprogram\n\n🎮 فكرة اللعبة\n\nدبابة ثلاثية الأبعاد مرسومة بالكامل بالكود (Three.js) تتحرك يمين ويسار على أرض حقيقية فيها تلال ومنحدرات. تقضي على الجنود والآليات، تجمع معدات من الحطام، وتطوّر دبابتك مع كل قتال. الدبابة ما تموت — إذا تضررت بالكامل تتصلح تلقائياً وتكمّل.\n\n🇮🇶 مناطق العراق\nأنت دبابة الجيش العراقي ترفع العلم العراقي وتحرّر مدن ومحافظات العراق. 15 منطقة مصمّمة يدوياً:\n\nبعدها تتولّد مناطق جديدة بلا نهاية من أكثر من 100 مدينة وقضاء وناحية من كل محافظات العراق (أحياء بغداد، هيت، حديثة، الفاو، القرنة، العمارة، الكوت، تلعفر، شقلاوة، العمادية…) مع أسماء مثل «سوق …»، «بساتين …»، «بادية …»، «طريق … – …»، «أهوار …».\n\nتفاصيل عراقية: بيوت طابوق بشبابيك حديد، خزانات ماء وستلايتات على السطوح، سبالت، شناشيل، محلات بلافتات عراقية (كباب، صمون حجري، عطارية، مولدة الحي…)، أسلاك المولدات المتشابكة، تكسيات برتقالية، كيّات، كتل كونكريتية، سيطرة الجيش العراقي ببداية كل مرحلة، لوحات طرق خضراء بالمسافات بين المدن، وأعلام عراقية ترفرف.\n\nالأوقات: فجر · نهار · ظهر · غروب · ليل.\n\n🎬 المرحلة الخاصة — «من تمل من هاي اللعبة… تعال هنا»\nزر خاص بالقائمة الرئيسية يفتح مرحلة سينمائية:\n1. تقاتل بالدبابة لحد العلم العراقي، تتوقف الدبابة وينزل المقاتل.\n2. يمشي للعمارة، يصعد بالمصعد الزجاجي للسطح، يطلع من باب السطح ويركب الهليكوبتر.\n3. تقاتل بالهليكوبتر (رشاش يوجّه نفسه + صواريخ موجّهة) لحد مهبط الطائرات.\n4. ينزل المقاتل ويصرخ، وتطلع رسالة فوق راسه: تابع صفحة المبرمج على تليجرام واكتب اقتراحاتك. الرسالة تبقى لحد ما تضغط مطوّلاً 5 ثواني.\n5. يرجع للدبابة، بعدي",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-tank/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-TANK-1.18.1-android.apk",
+     "url": "https://github.com/ibrata2/ibra-tank/releases/download/v1.18.1/IBRA-TANK-1.18.1-android.apk",
+     "size": 56210452,
+     "abi": "universal",
+     "id": 835856051
+    }
+   ],
+   "size": 56210452,
+   "package": "com.ibraprogram.ibratank",
+   "versionCode": 11801,
+   "versionName": "1.18.1",
+   "label": "IBRA TANK",
+   "minSdk": 22,
+   "_apkIcon": "icons/ibra-tank.png",
+   "_apkId": 835856051
+  },
+  {
+   "repo": "IBRA-STUDIO",
+   "kind": "android",
+   "name": "IBRA STUDIO",
+   "description": "",
+   "about": "محرر فيديو مجاني بدون علامة مائية وبدون حساب وبدون إنترنت، ويضم أدوات IBMC كلها بنفس التطبيق.\nويندوز · أندرويد · آيفون.\n\nشنو بيه\n\nالمحرر\n• تايم لاين بمسارات متعددة: فيديو، صور، نص، ملصقات، صوت، مؤثرات\n• قص، تقسيم، تكرار، تجميد لقطة، مغناطيس، تراجع وإعادة، اختصارات كيبورد\n• تحريك وتكبير وتدوير مباشر على المعاينة، وكي فريم للموضع والحجم والدوران والشفافية\n• نصوص بالعربي: خطوط، حدود، ظل، توهج، خلفية، وحركات دخول وخروج (منها آلة كاتبة)\n• 15 فلتر، تعديل ألوان كامل، أقنعة، قص الكادر، أنماط دمج\n• 15 انتقال و12 مؤثر (تشويش، اهتزاز، فيلم قديم، حبيبات، وميض...)\n• سرعة من 0.1x إلى 10x، مستوى صوت، دخول وخروج تدريجي، تسجيل تعليق صوتي\n• استيراد وتصدير ترجمة SRT\n• تصدير MP4 لحد 4K و60 فريم، وحفظ لقطة كصورة\n• المشاريع تنحفظ تلقائياً على الجهاز\n\nأدوات IBMC: تحويل وضغط الفيديو والصوت والصور، الكلام إلى نص، إزالة الخلفية، والباقي.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-05T08:17:05Z",
+   "version": "v1.0.9",
+   "releaseName": "IBRA STUDIO 1.0.9",
+   "releaseNotes": "IBRA STUDIO — محرر فيديو مجاني بدون علامة مائية، ويه أدوات IBMC كلها بنفس التطبيق.\nويندوز: IBRA-STUDIO-v1.0.9.zip (ملف التنصيب ويه الترحيب وتعليمات التنصيب) · أندرويد: IBRA-STUDIO-Android.apk · آيفون (بدون توقيع): IBRA-STUDIO-iOS-unsigned.ipa\nتريد تطبيق؟ اطلبه من https://ibraprogram.netlify.app/requests",
+   "releasedAt": "2026-12-05T08:17:05Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/IBRA-STUDIO.png?v=835855257",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/IBRA-STUDIO/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [],
+    "about": "محرر فيديو مجاني بدون علامة مائية وبدون حساب وبدون إنترنت، ويضم أدوات IBMC كلها بنفس التطبيق.\nويندوز · أندرويد · آيفون.\n\nشنو بيه\n\nالمحرر\n• تايم لاين بمسارات متعددة: فيديو، صور، نص، ملصقات، صوت، مؤثرات\n• قص، تقسيم، تكرار، تجميد لقطة، مغناطيس، تراجع وإعادة، اختصارات كيبورد\n• تحريك وتكبير وتدوير مباشر على المعاينة، وكي فريم للموضع والحجم والدوران والشفافية\n• نصوص بالعربي: خطوط، حدود، ظل، توهج، خلفية، وحركات دخول وخروج (منها آلة كاتبة)\n• 15 فلتر، تعديل ألوان كامل، أقنعة، قص الكادر، أنماط دمج\n• 15 انتقال و12 مؤثر (تشويش، اهتزاز، فيلم قديم، حبيبات، وميض...)\n• سرعة من 0.1x إلى 10x، مستوى صوت، دخول وخروج تدريجي، تسجيل تعليق صوتي\n• استيراد وتصدير ترجمة SRT\n• تصدير MP4 لحد 4K و60 فريم، وحفظ لقطة كصورة\n• المشاريع تنحفظ تلقائياً على الجهاز\n\nأدوات IBMC: تحويل وضغط الفيديو والصوت والصور، الكلام إلى نص، إزالة الخلفية، والباقي.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/IBRA-STUDIO/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-STUDIO-Android.apk",
+     "url": "https://github.com/ibrata2/IBRA-STUDIO/releases/download/v1.0.9/IBRA-STUDIO-Android.apk",
+     "size": 65367799,
+     "abi": "universal",
+     "id": 835855257
+    }
+   ],
+   "size": 65367799,
+   "package": "com.ibrata2.ibrastudio",
+   "versionCode": 9,
+   "versionName": "1.0.9",
+   "label": "IBRA STUDIO",
+   "minSdk": 29,
+   "_apkIcon": "icons/IBRA-STUDIO.png",
+   "_apkId": 835855257
+  },
+  {
+   "repo": "ibra-fawateh",
+   "kind": "android",
+   "name": "فواتح ومناسبات",
+   "description": "",
+   "about": "فواتح ومناسبات IBRA\nدليل الواجب · دفتر الفضلتطبيق مجاني يدلّك على أي فاتحة أو مناسبة، ويحفظ أسماء أهل الفضل حتى ترد الجميل — للحاسبة والأندرويد والآيفون\n\n💡 فكرة التطبيق\n\nفي مجتمعنا العراقي، الفاتحة مو بس مناسبة عزاء؛ هي وقفة ناس. يجيك القريب والجار والصديق وزميل الشغل، وكل واحد يقدّم شي: مبلغ مالي يخفف المصاريف عن أهل المتوفى، ذبيحة، طعام، خدمة بالجامع أو الحسينية، أو حتى حضوره ووقفته ثلاث أيام.\n\nوبعد الفاتحة تبقى مشكلة يعرفها الكل: الأسماء تضيع. الدفتر الورقي يتلف أو ينفقد، الذاكرة تخون، وبعد سنة أو سنتين يصير عند واحد من هذولاك الناس فاتحة أو مناسبة، وما تتذكر هل وقف وياك؟ شكد قدّم؟ منو هو بالضبط — \"ابن عم فلان لو صديق أبو علي؟\".\n\nسجل الفواتح IBRA يحل هذي المشكلة: تسجّل كل شخص وقف وياك — اسمه، رقم موبايله، المبلغ أو نوع الفضل، وتعريفه (قريب فلان، جار، صديق المرحوم…) — وتبقى المعلومات محفوظة ومرتبة سنين. ولمن يجي وقت ردّ الجميل، تكتب اسمه وتعرف كل شي بثواني، وتسجّل إنك رديت الجميل.\n\n🤝 فائدته للمجتمع\n\n• حفظ الحقوق والوفاء: رد الجميل من أصالة مجتمعنا وقيمه. التطبيق يضمن ما ينسى أحد فضل أحد، ولا يضيع حق أي شخص وقف بوقت الشدة.\n• تقوية صلة الرحم والعلاقات: لمن ترد الجميل بوقته، تبقى العلاقات بين العوائل والجيران والأصدقاء قوية ومتبادلة.\n• إنهاء الإحراج: ما تحتاج تسأل \"إنت منو؟\" أو \"شكد جبت؟\". كل شي مسجل باحترام وخصوصية.\n• التكافل الاجتماعي: الفاتحة نظام تكافل؛ الناس تساند بعضها بالمصاريف. التسجيل المرتب يخلي هذا التكافل مستمر وعادل بين الكل.\n• بديل الدفتر الورقي: بدل الدفتر اللي يتلف أو يضيع أو خطه ما ينقرا، سجل إلكتروني مرتب مع بحث ونسخة احتياطية.\n• راحة لأهل المتوفى: بأيام الحزن الناس ما عندها بال للحسابات. واحد من الأهل يسجّل بسرعة من موبايله، وبعدين يطبعون السجل كامل بالمجم",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-05T08:14:44Z",
+   "version": "v1.7.2",
+   "releaseName": "فواتح ومناسبات IBRA v1.7.2",
+   "releaseNotes": "فواتح ومناسبات IBRA — دليل الفواتح والمناسبات، ودفتر الفضل.\n• 🪟 الحاسبة: الملف المضغوط Windows.zip (التنصيب + تعليمات)، أو portable يشتغل بدون تنصيب\n• 🤖 أندرويد: ملف APK\n• 🍎 آيفون: ملف IPA غير موقّع — وقّعه بشهادتك وثبّته\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-12-05T08:14:45Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-fawateh.png?v=835848617",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-fawateh/main/resources/icon.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-fawateh/main/resources/android/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-fawateh/main/resources/icon.png"
+    ],
+    "about": "فواتح ومناسبات IBRA\nدليل الواجب · دفتر الفضلتطبيق مجاني يدلّك على أي فاتحة أو مناسبة، ويحفظ أسماء أهل الفضل حتى ترد الجميل — للحاسبة والأندرويد والآيفون\n\n💡 فكرة التطبيق\n\nفي مجتمعنا العراقي، الفاتحة مو بس مناسبة عزاء؛ هي وقفة ناس. يجيك القريب والجار والصديق وزميل الشغل، وكل واحد يقدّم شي: مبلغ مالي يخفف المصاريف عن أهل المتوفى، ذبيحة، طعام، خدمة بالجامع أو الحسينية، أو حتى حضوره ووقفته ثلاث أيام.\n\nوبعد الفاتحة تبقى مشكلة يعرفها الكل: الأسماء تضيع. الدفتر الورقي يتلف أو ينفقد، الذاكرة تخون، وبعد سنة أو سنتين يصير عند واحد من هذولاك الناس فاتحة أو مناسبة، وما تتذكر هل وقف وياك؟ شكد قدّم؟ منو هو بالضبط — \"ابن عم فلان لو صديق أبو علي؟\".\n\nسجل الفواتح IBRA يحل هذي المشكلة: تسجّل كل شخص وقف وياك — اسمه، رقم موبايله، المبلغ أو نوع الفضل، وتعريفه (قريب فلان، جار، صديق المرحوم…) — وتبقى المعلومات محفوظة ومرتبة سنين. ولمن يجي وقت ردّ الجميل، تكتب اسمه وتعرف كل شي بثواني، وتسجّل إنك رديت الجميل.\n\n🤝 فائدته للمجتمع\n\n• حفظ الحقوق والوفاء: رد الجميل من أصالة مجتمعنا وقيمه. التطبيق يضمن ما ينسى أحد فضل أحد، ولا يضيع حق أي شخص وقف بوقت الشدة.\n• تقوية صلة الرحم والعلاقات: لمن ترد الجميل بوقته، تبقى العلاقات بين العوائل والجيران والأصدقاء قوية ومتبادلة.\n• إنهاء الإحراج: ما تحتاج تسأل \"إنت منو؟\" أو \"شكد جبت؟\". كل شي مسجل باحترام وخصوصية.\n• التكافل الاجتماعي: الفاتحة نظام تكافل؛ الناس تساند بعضها بالمصاريف. التسجيل المرتب يخلي هذا التكافل مستمر وعادل بين الكل.\n• بديل الدفتر الورقي: بدل الدفتر اللي يتلف أو يضيع أو خطه ما ينقرا، سجل إلكتروني مرتب مع بحث ونسخة احتياطية.\n• راحة لأهل المتوفى: بأيام الحزن الناس ما عندها بال للحسابات. واحد من الأهل يسجّل بسرعة من موبايله، وبعدين يطبعون السجل كامل بالمجم",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-fawateh/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-Fawateh-1.7.2.apk",
+     "url": "https://github.com/ibrata2/ibra-fawateh/releases/download/v1.7.2/IBRA-Fawateh-1.7.2.apk",
+     "size": 4265256,
+     "abi": "universal",
+     "id": 835848617
+    }
+   ],
+   "size": 4265256,
+   "package": "com.ibraprogram.fawateh",
+   "versionCode": 1,
+   "versionName": "1.0",
+   "label": "فواتح ومناسبات",
+   "minSdk": 24,
+   "_apkIcon": "icons/ibra-fawateh.png",
+   "_apkId": 835848617
+  },
+  {
+   "repo": "ibra-rescue",
+   "kind": "android",
+   "name": "IBRA RESCUE",
+   "description": "",
+   "about": "لعبة إنقاذ بالهليكوبتر والحبل — بكسل آرت، مهمات بمدن العالم، تعليقات مضحكة بالعراقي والإنكليزي\n\n🎮 فكرة اللعبة\nتطير بهليكوبتر يتدلى منها حبل حقيقي (فيزياء). تقرّب الحبل من الناس العالقين فوق السطوح، فيركضون ويقفزون عليه — وكل واحد يلزم رجول اللي فوگه فتصير سلسلة ناس متدلية. توصّلهم للقارب أو المهبط (اللي بالأسفل ينزل أول).\n• إذا واحد فلت… يطيح هو وكل اللي ماسكين برجوله 😂\n• الحيوانات ما تمسك الحبل — واحد من المعلّقين يشيلها بإيد وحدة: «راح أوگع… والله راح أوگع!»\n• الحبل يقطع حبال الغسيل على السطوح: «هدومي!! هاي دشداشة أبوي!!»\n• اختار طيارتك قبل كل مهمة (المقفلة تنفتح لما تخلص مهمة بيها)\n• إذا هزّيت الحبل هواية أو ضربت بالحيطان → يطيحون! (بس بخير 😄 يسبحون أو يگعدون دايخين وترجع تاخذهم)\n• إذا ضربت الطيارة ببناية → *\"اليوم الأول بالشغل… آسف\"*\n• كل شخص يحچي: \"لا تفلتني!\"، \"ثقيل هواية جوه!\"، \"منو حط هالبناية هنا؟!\"، \"شكراً عمي!\"…\n• راديو البرج يعلّق على كل شي: *\"البرج: اليوم بلا حوادث رجاءً\"*\n\n🗺️ 210 مهمة — 21 فصل\n• الفصل 1: 10 مهمات مصنوعة باليد (بغداد، الأهوار، طوكيو، روتردام، دبي، القاهرة، الجبال، مومباي).\n• الفصول 2 → 20: كل فصل بمدينة (الموصل، كيوتو، البصرة، أبوظبي، أمستردام، الإسكندرية، جبال كردستان، كولكاتا، كربلاء، أوساكا، نيويورك، هامبورغ، الأقصر، بانكوك، الهيمالايا، الجبايش، شنغهاي، ريو، الكرادة) — والمهمة العاشرة بكل فصل ⭐ مهمة كبيرة.\n\nأنواع المهمات\n\nالطيارات (6)\n\n• الفصل 21 «موسم الأعاصير» 🌪️: الإعصار يشيل الناس من السطوح، وبعض المراحل بيها إعصارين.\n\n🆕 بنسخة 1.4.0\n• 💥 البنايات تتفلّش إذا ضربتها الطيارة (والمنارة تنكسر)\n• 🛬 هبوط هادئ على السطح/القارب: الناس يصعدون للطيارة أو ينزلون\n• 🔠 كتابة أكبر بالموبايل + خيار حجم الكتابة\n• 🔊 أصوات حقيقية: ارفع ملفات mp3 بمجلد app/so",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-05T08:13:52Z",
+   "version": "v1.7.1",
+   "releaseName": "IBRA RESCUE v1.7.1 — حبل النجاة",
+   "releaseNotes": "IBRA RESCUE — حبل النجاة 🚁\n\n🆕 الجديد بهذا الإصدار (1.7.1)\n• 📦 نسخة ويندوز صارت تنزل بملف مضغوط IBRA-RESCUE-1.7.1.zip فيه المثبّت + ملف ترحيب + تعليمات التنصيب\n\n🎨 من الإصدار 1.7.0\n• 🎨 شكل أوضح: الناس والطيارة صار إلهم حد غامق ويبينون فوگ البنايات\n• 🔍 بكسلات حادة ومتساوية على كل الشاشات (بالموبايل هم)\n• 🌃 بالليل الشبابيك تضوي، والطيارة إلها ضوء وظل على السطوح\n• 🌫️ عمق وضباب: البنايات البعيدة تبهت مثل الحقيقة\n• 🧍 حركة الناس صارت أنعم: مشي وركض، قفزة تتمدد، وگعة تنضغط، والمعلّق يتمرجح\n• 💥 الضربات إلها إحساس: توقف لحظي، شرار، واهتزاز يتناسب ويه قوة الضربة\n• ♿ إذا جهازك مفعّل «تقليل الحركة»، الاهتزاز والوميض يخفّون\n\n📥 التحميل\n\nبرمجة وتطوير إبراهيم الخزرجي · الموقع: ibraprogram.netlify.app · Telegram: t.me/ibraprogram · TikTok: @ibraprogram",
+   "releasedAt": "2026-12-05T08:13:53Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-rescue.png?v=835845733",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-rescue/main/build/icon.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-rescue/main/app/icon.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-rescue/main/build/icon.png"
+    ],
+    "about": "لعبة إنقاذ بالهليكوبتر والحبل — بكسل آرت، مهمات بمدن العالم، تعليقات مضحكة بالعراقي والإنكليزي\n\n🎮 فكرة اللعبة\nتطير بهليكوبتر يتدلى منها حبل حقيقي (فيزياء). تقرّب الحبل من الناس العالقين فوق السطوح، فيركضون ويقفزون عليه — وكل واحد يلزم رجول اللي فوگه فتصير سلسلة ناس متدلية. توصّلهم للقارب أو المهبط (اللي بالأسفل ينزل أول).\n• إذا واحد فلت… يطيح هو وكل اللي ماسكين برجوله 😂\n• الحيوانات ما تمسك الحبل — واحد من المعلّقين يشيلها بإيد وحدة: «راح أوگع… والله راح أوگع!»\n• الحبل يقطع حبال الغسيل على السطوح: «هدومي!! هاي دشداشة أبوي!!»\n• اختار طيارتك قبل كل مهمة (المقفلة تنفتح لما تخلص مهمة بيها)\n• إذا هزّيت الحبل هواية أو ضربت بالحيطان → يطيحون! (بس بخير 😄 يسبحون أو يگعدون دايخين وترجع تاخذهم)\n• إذا ضربت الطيارة ببناية → *\"اليوم الأول بالشغل… آسف\"*\n• كل شخص يحچي: \"لا تفلتني!\"، \"ثقيل هواية جوه!\"، \"منو حط هالبناية هنا؟!\"، \"شكراً عمي!\"…\n• راديو البرج يعلّق على كل شي: *\"البرج: اليوم بلا حوادث رجاءً\"*\n\n🗺️ 210 مهمة — 21 فصل\n• الفصل 1: 10 مهمات مصنوعة باليد (بغداد، الأهوار، طوكيو، روتردام، دبي، القاهرة، الجبال، مومباي).\n• الفصول 2 → 20: كل فصل بمدينة (الموصل، كيوتو، البصرة، أبوظبي، أمستردام، الإسكندرية، جبال كردستان، كولكاتا، كربلاء، أوساكا، نيويورك، هامبورغ، الأقصر، بانكوك، الهيمالايا، الجبايش، شنغهاي، ريو، الكرادة) — والمهمة العاشرة بكل فصل ⭐ مهمة كبيرة.\n\nأنواع المهمات\n\nالطيارات (6)\n\n• الفصل 21 «موسم الأعاصير» 🌪️: الإعصار يشيل الناس من السطوح، وبعض المراحل بيها إعصارين.\n\n🆕 بنسخة 1.4.0\n• 💥 البنايات تتفلّش إذا ضربتها الطيارة (والمنارة تنكسر)\n• 🛬 هبوط هادئ على السطح/القارب: الناس يصعدون للطيارة أو ينزلون\n• 🔠 كتابة أكبر بالموبايل + خيار حجم الكتابة\n• 🔊 أصوات حقيقية: ارفع ملفات mp3 بمجلد app/so",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-rescue/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-RESCUE-1.7.1-android.apk",
+     "url": "https://github.com/ibrata2/ibra-rescue/releases/download/v1.7.1/IBRA-RESCUE-1.7.1-android.apk",
+     "size": 11681626,
+     "abi": "universal",
+     "id": 835845733
+    }
+   ],
+   "size": 11681626,
+   "package": "com.ibraprogram.ibrarescue",
+   "versionCode": 10701,
+   "versionName": "1.7.1",
+   "label": "IBRA RESCUE",
+   "minSdk": 22,
+   "_apkIcon": "icons/ibra-rescue.png",
+   "_apkId": 835845733
+  },
+  {
+   "repo": "ibra-zombie",
+   "kind": "android",
+   "name": "IBRA ZOMBIE",
+   "description": "",
+   "about": "IBRA ZOMBIE\nصحيت لكيت الدنيا زومبي\n\nلعبة بقاء بكسل فكاهية تدور أحداثها ببغداد — من فوق، بالأسهم أو WASD والماوس.\n\nبرمجة وتطوير ابراهيم الخزرجي\n\n> الإصدار 1.1 صار آيزومترك ثري دي: ظل شمس يتحرك ويه الوقت، ليل بأعمدة إنارة، ومشهد تايم لابس بالبداية. اللقطات الجوه من نسخة البكسل الأولى (1.0).\n\nالقصة\n\nواحد كاعد يكتب بدفتره ويتخيّل: يكعد الصبح ببغداد الجديدة ويلكى الدنيا كلها صايرة زومبي.\nالزومبيات بطيئة، خطرة، وتضحّك: شرطي مرور بعده يصفّر، بايع يصيح \"باكلة\"، وأبو المولدة يدفع مولدته.\nتطلع من البيت ببوري حديد، تدوّر أكل وماي، تتعرف على ناس — الي يبقى وياك والي يعوفك — تاخذ سيارة وتطوّرها، وتمشي من محلة لمحلة لحد ما تعرف شنو صار.\n\nكل يوم ينكتب بالدفتر: اليوم الأول، الثاني، الثالث... والقصة إلها ثلاث نهايات.\n\nالمميزات\n\n• عالم بغدادي بالبكسل: بيوت طابوق بسطوح عليها خزانات وصحون، أسلاك مولدات، صبّات كونكريتية، سوق، مول الكرادة، شناشيل المتنبي، الجسر والمعسكر.\n• بقاء: صحة، أكل، ماي، طاقة. ليل ونهار، والليل أخطر.\n• أسلحة واقعية تتطور: بوري ← عتلة ← ساطور ← مجرفة ← مسدس ← رشاشة. صوت الطلق يجمّع الزومبي.\n• رفاق وثقة: أبو جاسم، نور، مرتضى، بسبوسة البزّونة وغيرهم. تأكّلهم يبقون، تهملهم يعوفوك.\n• سيارات: بايسكل، ستوتة، كيا حمل، سايبا، جكسارة مدرّعة — وتدريع وخزان وهورن ومكان ركاب.\n• ملجأ يتطور: شبابيك، خزان ماي، حديقة، مولدة.\n• حفظ يدوي (F5) وحفظ تلقائي بالأماكن الآمنة ومن تنام، واسم لكل لاعب.\n• عربي وإنكليزي.\n• فحص التحديث عند التشغيل.\n\nالتحكم\n\nالتنصيب\n\nنزّل IBRA-ZOMBIE-Setup-x.x.x.exe من صفحة الإصدارات وشغّله. (ويندوز 10/11، 64 بت)",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-05T08:11:42Z",
+   "version": "v1.13.1",
+   "releaseName": "IBRA ZOMBIE 1.13.1",
+   "releaseNotes": "صحيت لكيت الدنيا زومبي — النسخة 1.13.1\nللويندوز حمّل IBRA-ZOMBIE-v1.13.1.zip، فك الضغط، واقرأ ملف تعليمات التنصيب.\n\nv1.13.1: Windows download also ships as IBRA-ZOMBIE-v.zip with Arabic welcome/developer info and install instructions (app-request link); bare Setup exe kept for the in-game updater\n\nCo-Authored-By: Claude Opus 5.5\nClaude-Session: https://claude.ai/code/session_017vfXGoKWaJAdpeQUS4VhW1",
+   "releasedAt": "2026-12-05T08:11:42Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-zombie.png?v=835847366",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/01-title.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/02-notebook.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/03-first-morning.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/04-abu-hassan.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/05-rooftops.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/06-fight.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/07-abu-jasim.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/08-driving-kia.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/build/icon.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/01-title.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/02-notebook.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/03-first-morning.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/04-abu-hassan.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/05-rooftops.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/06-fight.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/07-abu-jasim.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/docs/screenshots/08-driving-kia.png"
+    ],
+    "about": "IBRA ZOMBIE\nصحيت لكيت الدنيا زومبي\n\nلعبة بقاء بكسل فكاهية تدور أحداثها ببغداد — من فوق، بالأسهم أو WASD والماوس.\n\nبرمجة وتطوير ابراهيم الخزرجي\n\n> الإصدار 1.1 صار آيزومترك ثري دي: ظل شمس يتحرك ويه الوقت، ليل بأعمدة إنارة، ومشهد تايم لابس بالبداية. اللقطات الجوه من نسخة البكسل الأولى (1.0).\n\nالقصة\n\nواحد كاعد يكتب بدفتره ويتخيّل: يكعد الصبح ببغداد الجديدة ويلكى الدنيا كلها صايرة زومبي.\nالزومبيات بطيئة، خطرة، وتضحّك: شرطي مرور بعده يصفّر، بايع يصيح \"باكلة\"، وأبو المولدة يدفع مولدته.\nتطلع من البيت ببوري حديد، تدوّر أكل وماي، تتعرف على ناس — الي يبقى وياك والي يعوفك — تاخذ سيارة وتطوّرها، وتمشي من محلة لمحلة لحد ما تعرف شنو صار.\n\nكل يوم ينكتب بالدفتر: اليوم الأول، الثاني، الثالث... والقصة إلها ثلاث نهايات.\n\nالمميزات\n\n• عالم بغدادي بالبكسل: بيوت طابوق بسطوح عليها خزانات وصحون، أسلاك مولدات، صبّات كونكريتية، سوق، مول الكرادة، شناشيل المتنبي، الجسر والمعسكر.\n• بقاء: صحة، أكل، ماي، طاقة. ليل ونهار، والليل أخطر.\n• أسلحة واقعية تتطور: بوري ← عتلة ← ساطور ← مجرفة ← مسدس ← رشاشة. صوت الطلق يجمّع الزومبي.\n• رفاق وثقة: أبو جاسم، نور، مرتضى، بسبوسة البزّونة وغيرهم. تأكّلهم يبقون، تهملهم يعوفوك.\n• سيارات: بايسكل، ستوتة، كيا حمل، سايبا، جكسارة مدرّعة — وتدريع وخزان وهورن ومكان ركاب.\n• ملجأ يتطور: شبابيك، خزان ماي، حديقة، مولدة.\n• حفظ يدوي (F5) وحفظ تلقائي بالأماكن الآمنة ومن تنام، واسم لكل لاعب.\n• عربي وإنكليزي.\n• فحص التحديث عند التشغيل.\n\nالتحكم\n\nالتنصيب\n\nنزّل IBRA-ZOMBIE-Setup-x.x.x.exe من صفحة الإصدارات وشغّله. (ويندوز 10/11، 64 بت)",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-zombie/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-ZOMBIE-1.13.1.apk",
+     "url": "https://github.com/ibrata2/ibra-zombie/releases/download/v1.13.1/IBRA-ZOMBIE-1.13.1.apk",
+     "size": 49023213,
+     "abi": "universal",
+     "id": 835847366
+    }
+   ],
+   "size": 49023213,
+   "package": "com.ibraprogram.ibrazombie",
+   "versionCode": 1,
+   "versionName": "1.0",
+   "label": "IBRA ZOMBIE",
+   "minSdk": 22,
+   "_apkIcon": "icons/ibra-zombie.png",
+   "_apkId": 835847366
+  },
+  {
+   "repo": "ibra-drive",
+   "kind": "android",
+   "name": "IBRA DRIVE",
+   "description": "",
+   "about": "لعبة سيارات 3D بمحرك Godot 4.3 على طرق العراق: قصة لكل سيارة، توصيل حمولات بالشاحنات بين المحافظات، استكشاف حر بـ120 مكان، ومدرسة سياقة.\n\nبرمجة وتطوير إبراهيم الخزرجي • تطبيقاتي: ibraprogram.netlify.app • تليكرام: t.me/ibraprogram • تيك توك: ibraprogram\n\nالأوضاع (v2.0)\n• وضع القصة: 8 قصص (طريق المحافظات، دليل البادية، خيرات البساتين، مشاوير العائلة، ملك الكثبان، رالي الرافدين، إغاثة الشمال، وحش الأهوار) و32 فصل.\n• أركيد — توصيل بين المحافظات: لوحة طلبات، 18 محافظة، خريطة العراق، سمعة، عقود متتالية، رؤوس تريلات ومقطورة أو ثنتين، تطوير وتزيين.\n• أركيد — الاستكشاف الحر: الوضع الأصلي بـ120 مكان.\n• مدرسة السياقة: 9 دروس (سيارة، شاحنة، مقطورتين، دفع رباعي) وامتحان وإجازة سوق.\n\nعلى الطريق\n\nالتنزيل\nروح لصفحة Releases ونزّل:\n• IBRA_DRIVE_Setup_x.x.x.exe: ملف تنصيب يحط اللعبة بالبرامج ويسوي اختصار على سطح المكتب.\n• IBRA_DRIVE.exe: نسخة محمولة تشتغل مباشرة بدون تنصيب.\n\nشنو بيها\n• 7 سيارات: بيك أب، باگي، سيدان، جيب، رالي، شاحنة، مونستر تراك.\n• 6 تطويرات لكل سيارة: المحرك، التايرات، العوارض، خزان الوقود، النيترو، المغناطيس. كل تطوير بيه 5 مستويات.\n• 12 لون صبغ.\n• 120 مكان من 20 بيئة: صحراء، ساحل، مزارع، شوارع مدينة، غابة، ثلوج، أهوار، وديان صخرية، سافانا، مروج الربيع، غابة الخريف، أرض بركانية (حمم)، سبخة ملحية، جبال، غابة استوائية، واحة، جزيرة، قرية ريفية، تندرا، أطراف المدينة.\n• الفصول الأربعة: الصيف، الشتاء (ثلج على الأرض)، الربيع (ورد وشقائق النعمان)، الخريف (أوراق تطيح).\n• جو يتغير وانت تلعب: صافي، غائم، مطر، عاصفة رعدية، ثلج، ضباب، عاصفة ترابية.\n• ليل ونهار: كل ساعة باللعبة = 30 ثانية. بالليل تطلع النجوم والقمر، وأضواء السيارة وإنارة الشوارع تشتغل وحدها.\n• أغراض تجمعها: خردة، فلوس،",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-05T08:10:54Z",
+   "version": "v2.8.1",
+   "releaseName": "IBRA DRIVE v2.8.1",
+   "releaseNotes": "IBRA DRIVE v2.8.1 — تنزيل آمن بملف مضغوط\n\nبرمجة وتطوير إبراهيم الخزرجي • تطبيقاتي: ibraprogram.netlify.app • تليكرام: t.me/ibraprogram • تيك توك: ibraprogram\n\nالتنزيل\n• IBRA_DRIVE_2.8.1.zip (ننصح بيه): ملف مضغوط بيه ملف التنصيب + ملف ترحيب ومعلومات المطور + طريقة التنصيب خطوة بخطوة.\n• IBRA_DRIVE_Setup_2.8.1.exe: ملف التنصيب للويندوز.\n• IBRA_DRIVE.exe: نسخة محمولة للويندوز.\n• IBRA_DRIVE_2.8.1.apk: أندرويد (64-bit).\n• IBRA_DRIVE_2.8.1_unsigned.ipa: آيفون وآيباد، بدون توقيع (توقّعها بنفسك قبل التنصيب).\n\nجديد 2.8.1\n• ملف تنصيب داخل ZIP: تنزّل ملف مضغوط باسم اللعبة والإصدار، بداخله ملف التنصيب وملف ترحيب ومعلومات المطور وملف بطريقة التنصيب (وشلون تتجاوز شاشة ويندوز الزرقة)، ورابط طلب التطبيقات.\n• ملف التنصيب الأصلي باقي بنفس اسمه حتى التحديث التلقائي يشتغل مثل قبل.\n\nجديد 2.8.0\n• أعمدة إنارة على طول الطرق السريعة (يمين ويسار بالتناوب) وتضوي الطريق بالليل — خفيفة على الأداء.\n• خطوط الطريق عاكسة وتبين من بعيد بالليل.\n• أضواء السيارة صارت أقوى وأبعد وتضوي الطريق كدامك فعلاً.\n\nجديد 2.7.0\n• معالم كل محافظة: برج بغداد ونصب الحرية، بوابة عشتار بالحلة، زقورة أور بالناصرية، ملوية سامراء بتكريت، منارة الحدباء بالموصل، قلعة أربيل، وجسر دلال بدهوك — ويه لوحة باسم كل معلم.\n• بنايات عراقية حقيقية بالمدن: بيوت بغدادية، شناشيل، عمارات دكاكين، عمارات مكاتب، وبيوت ريفية بالقرى.\n• تكسي بغداد البرتقالي، الكيا الباص، والدفع الرباعي واقفين بالشوارع.\n• السيطرات: جنود عراقيين بخمس أشكال، صبات كونكريتية، أكياس رمل، ومدرعات وشاحنات عسكرية واقفة.\n• حقول نفط بالجنوب والشمال، مولدة أهلية بكل مدينة، وأشجار يوكالبتوس وصخور حقيقية.\n\nجديد 2.6.0\n• أيقونة جديدة للعبة على الويندوز (البرنامج وملف التنصيب والاختصارات) والأندرويد والآيفون.\n\nجديد 2.5.0\n• خامات حقيقية: إسفلت بحبيبات وتشققات وآثار تايرات، أرض بتفاصيل وبروز، وبنايات بلياسة وأوساخ تحت الشبابيك وقرب الأرض.\n• إضاءة أحسن: إضاءة محيطة من السما، ألوان ACES، ضباب واطي يعطي عمق، والليل صار أوضح بدون ما يفقد جوه.\n• الموبايل أخف وأنعم: تنعيم الحواف (FXAA)، دقة ذكية مع FSR، وظلال أخف — رسم أقل بحوالي الثلث.\n• الأرض البعيدة صارت أخف على كل الأجهزة.\n• نظام شخصيات متحركة جاهز: وقوف، مشي، ركض، تلويح، وارتعاب لما تمر سيارة سريعة — يشتغل أول ما تنضاف ملفات الشخصيات المتحركة.\n\nجديد 2.4.0\n• قاطرة الرافدين بتصميم جديد كامل الألوان: كابينة حمرة بالأضواء والزجاج والشاصي والخزانات، بتفاصيل أكثر بكثير.\n\nجديد 2.3.0\n• قاطرة الرافدين بمجسم جديد (كابينة أوروبية)، تنصبغ بأي لون من التزيين.\n• مقطورة الصندوق بمجسم جديد ويه لوحة نقليات الرافدين.\n• عجلات شاحنات حقيقية بجنط وبراغي، تدور ويه السرعة، على القاطرات والمقطورات.\n• زر «الشكل» بالتزيين: يرجعك للشكل الكلاسيكي مالت القاطرة ويه الكروم والأعلام والأضواء.\n• كاميرا المطاردة صارت ترجع ورا المقطورات بدل ما تدخل جوه المقطورة.\n\nجديد 2.2.0\n• مجسمات ثلاثية الأبعاد مصممة بدل الأشكال البسيطة: السيدان الفضية والجيب الأصفر.\n• أربع سيارات جديدة: تاكسي سايبا، كيا حمل، الكهربائية الزرقة، والجكسارة المدرعة بست عجلات.\n• بالكراج: زر «الشكل» يبدل بين المجسم الاحترافي والشكل الكلاسيكي اللي ينصبغ.\n• المدن صارت عايشة: سيارات واكفة كدام المحلات (تاكسيات، كيات، ستوتات، بايسكلات) وناس بالشارع.\n• جنود بالسيطرات، عمال بالمحطات والمط",
+   "releasedAt": "2026-12-05T08:10:54Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-drive.png?v=835837206",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-drive/main/icon.png",
+    "shots": [],
+    "about": "لعبة سيارات 3D بمحرك Godot 4.3 على طرق العراق: قصة لكل سيارة، توصيل حمولات بالشاحنات بين المحافظات، استكشاف حر بـ120 مكان، ومدرسة سياقة.\n\nبرمجة وتطوير إبراهيم الخزرجي • تطبيقاتي: ibraprogram.netlify.app • تليكرام: t.me/ibraprogram • تيك توك: ibraprogram\n\nالأوضاع (v2.0)\n• وضع القصة: 8 قصص (طريق المحافظات، دليل البادية، خيرات البساتين، مشاوير العائلة، ملك الكثبان، رالي الرافدين، إغاثة الشمال، وحش الأهوار) و32 فصل.\n• أركيد — توصيل بين المحافظات: لوحة طلبات، 18 محافظة، خريطة العراق، سمعة، عقود متتالية، رؤوس تريلات ومقطورة أو ثنتين، تطوير وتزيين.\n• أركيد — الاستكشاف الحر: الوضع الأصلي بـ120 مكان.\n• مدرسة السياقة: 9 دروس (سيارة، شاحنة، مقطورتين، دفع رباعي) وامتحان وإجازة سوق.\n\nعلى الطريق\n\nالتنزيل\nروح لصفحة Releases ونزّل:\n• IBRA_DRIVE_Setup_x.x.x.exe: ملف تنصيب يحط اللعبة بالبرامج ويسوي اختصار على سطح المكتب.\n• IBRA_DRIVE.exe: نسخة محمولة تشتغل مباشرة بدون تنصيب.\n\nشنو بيها\n• 7 سيارات: بيك أب، باگي، سيدان، جيب، رالي، شاحنة، مونستر تراك.\n• 6 تطويرات لكل سيارة: المحرك، التايرات، العوارض، خزان الوقود، النيترو، المغناطيس. كل تطوير بيه 5 مستويات.\n• 12 لون صبغ.\n• 120 مكان من 20 بيئة: صحراء، ساحل، مزارع، شوارع مدينة، غابة، ثلوج، أهوار، وديان صخرية، سافانا، مروج الربيع، غابة الخريف، أرض بركانية (حمم)، سبخة ملحية، جبال، غابة استوائية، واحة، جزيرة، قرية ريفية، تندرا، أطراف المدينة.\n• الفصول الأربعة: الصيف، الشتاء (ثلج على الأرض)، الربيع (ورد وشقائق النعمان)، الخريف (أوراق تطيح).\n• جو يتغير وانت تلعب: صافي، غائم، مطر، عاصفة رعدية، ثلج، ضباب، عاصفة ترابية.\n• ليل ونهار: كل ساعة باللعبة = 30 ثانية. بالليل تطلع النجوم والقمر، وأضواء السيارة وإنارة الشوارع تشتغل وحدها.\n• أغراض تجمعها: خردة، فلوس،",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-drive/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA_DRIVE_2.8.1.apk",
+     "url": "https://github.com/ibrata2/ibra-drive/releases/download/v2.8.1/IBRA_DRIVE_2.8.1.apk",
+     "size": 136656081,
+     "abi": "universal",
+     "id": 835837206
+    }
+   ],
+   "size": 136656081,
+   "package": "com.ibraprogram.ibradrive",
+   "versionCode": 29,
+   "versionName": "2.8.1",
+   "label": "IBRA DRIVE",
+   "minSdk": 21,
+   "_apkIcon": "icons/ibra-drive.png",
+   "_apkId": 835837206
+  },
+  {
+   "repo": "ibra-sigils",
+   "kind": "android",
+   "name": "رموز الأسماء",
+   "description": "",
+   "about": "يحوّل الأسماء إلى رموز من خطوط ودوائر ومثلثات، ويصمم خطوط عربية بالماوس ويصدّرها TTF.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-04T12:16:18Z",
+   "version": "v1.2.0",
+   "releaseName": "IBRA SIGILS 1.2.0",
+   "releaseNotes": "رموز الأسماء · IBRA SIGILS Lite\n\nبرنامج يحوّل أي اسم إلى رمز من خطوط ودوائر ومثلثات، للوشم والتصاميم.\n\n• 14 نمط: هندسي، مدوّر، معيّنات، مثلثات، متموّج، مسماري، أقراص، أعمدة، شيفرة الحظيرة وغيرها\n• صانع خطوط: ترسم كل حرف بالماوس أو من أشكال جاهزة، وتصدّره خط ويندوز TTF\n• حفظ صورة PNG وستنسل SVG للوشم\n• خفيف ويشتغل على الأجهزة الضعيفة\n\nويندوز: نزّل IBRA-SIGILS-Lite-Setup وشغّله، أو النسخة المحمولة ZIP.\nكالكسي / أندرويد: نزّل IBRA-SIGILS-Android.apk ونصّبه (اسمح بالتثبيت من مصادر غير معروفة).\nآيفون: نزّل IBRA-SIGILS-iPhone.ipa ووقّعه وثبّته بتطبيق التوقيع.\n\nبرمجة وتطوير ابراهيم الخزرجي\nموقع تطبيقاتي: https://ibraprogram.netlify.app/\nتليكرام: https://t.me/ibraprogram · تيك توك: ibraprogram",
+   "releasedAt": "2026-12-04T12:15:33Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-sigils.png?v=832032064",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-sigils/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [],
+    "about": "يحوّل الأسماء إلى رموز من خطوط ودوائر ومثلثات، ويصمم خطوط عربية بالماوس ويصدّرها TTF.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-sigils/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-SIGILS-Android-1.2.0.apk",
+     "url": "https://github.com/ibrata2/ibra-sigils/releases/download/v1.2.0/IBRA-SIGILS-Android-1.2.0.apk",
+     "size": 1833571,
+     "abi": "universal",
+     "id": 832032064
+    }
+   ],
+   "size": 1833571,
+   "package": "com.ibraprogram.sigils",
+   "versionCode": 10200,
+   "versionName": "1.2.0",
+   "label": "رموز الأسماء",
+   "minSdk": 23,
+   "_apkIcon": "icons/ibra-sigils.png",
+   "_apkId": 832032064
+  },
+  {
+   "repo": "ibra-qitv",
+   "kind": "android",
+   "name": "IBRA QITV",
+   "description": "",
+   "about": "تطبيق أندرويد واحد للموبايل والتابلت والتلفزيون وشاشات السيارات — IBRA PROGRAM\n\nبالعربي\n\nIBRA QITV يعرض موقع wolfin.app/tv داخل واجهة أصلية بهوية IBRA PROGRAM (أحمر وأسود)، بدون شريط متصفح.\n\n• APK واحد لكل الأجهزة: يكتشف تلقائياً موبايل / تابلت / تلفزيون / شاشة سيارة / حاسبة وماوس، ويمكن اختيار النمط يدوياً.\n• كل طرق التحكم معاً: لمس، ماوس (أزرار الرجوع والتقدّم)، كيبورد (الأسهم، Enter، Esc، F5، F11)، ريموت التلفزيون (D-pad، OK، رجوع، أزرار التشغيل) ومقبض الدوران في السيارات.\n• قائمة تحكم قابلة للطي: الرئيسية، رجوع، تقدّم، تحديث، ملء الشاشة، الإعدادات، خروج. على التلفزيون: اضغط مطولاً على زر الرجوع أو زر Menu.\n• فيديو بملء الشاشة مع خيارات: ملاءمة تلقائية، ملاءمة الشاشة، النسبة الأصلية، تكبير لملء الشاشة (قص فقط، بدون تمطيط)، ملء الشاشة.\n• حجم الواجهة من 75% إلى 200%، ويتكيّف مع تغيير حجم النافذة بدون إعادة تحميل الصفحة.\n• شاشات خطأ واضحة: لا إنترنت، الموقع متوقف، 403، 404، 502، انتهاء المهلة، شهادة SSL، تحذير أمني.\n• أمان: HTTPS فقط، رفض الشهادات غير الصالحة، Safe Browsing، منع التنزيلات والنوافذ المنبثقة والملفات المحلية، بدون أي صلاحيات حساسة.\n\nالتثبيت\nنزّل IBRA-QITV-v1.0.0-universal.apk من صفحة الإصدارات وثبّته. على التلفزيون: انقله بفلاشة أو بتطبيق مثل Downloader.\n\nEnglish\n\nIBRA QITV is a modern Android and Android TV entertainment WebView application developed by IBRA PROGRAM, featuring Arabic and English support, fullscreen playback, and remote-control navigation.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-26T16:51:21Z",
+   "version": "v1.0.0",
+   "releaseName": "IBRA QITV v1.0.0",
+   "releaseNotes": "IBRA QITV v1.0.0 — Android / Android TV / car screens\n• واجهة عربية وإنجليزية، كشف تلقائي لنوع الجهاز\n• دعم ريموت التلفزيون والماوس والكيبورد واللمس\n• شاشات خطأ واضحة، حماية الاتصال، منع التنزيلات والنوافذ المنبثقة\nUniversal APK يعمل على كل الأجهزة. التوقيع: temporary CI key (no release key configured)\nبرمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-11-26T16:51:22Z",
+   "platforms": [
+    "android"
+   ],
+   "icon": null,
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-qitv/main/art/icon-512.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-qitv/main/art/tv-banner.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": null,
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-qitv/main/art/icon-512.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-qitv/main/art/tv-banner.png"
+    ],
+    "about": "تطبيق أندرويد واحد للموبايل والتابلت والتلفزيون وشاشات السيارات — IBRA PROGRAM\n\nبالعربي\n\nIBRA QITV يعرض موقع wolfin.app/tv داخل واجهة أصلية بهوية IBRA PROGRAM (أحمر وأسود)، بدون شريط متصفح.\n\n• APK واحد لكل الأجهزة: يكتشف تلقائياً موبايل / تابلت / تلفزيون / شاشة سيارة / حاسبة وماوس، ويمكن اختيار النمط يدوياً.\n• كل طرق التحكم معاً: لمس، ماوس (أزرار الرجوع والتقدّم)، كيبورد (الأسهم، Enter، Esc، F5، F11)، ريموت التلفزيون (D-pad، OK، رجوع، أزرار التشغيل) ومقبض الدوران في السيارات.\n• قائمة تحكم قابلة للطي: الرئيسية، رجوع، تقدّم، تحديث، ملء الشاشة، الإعدادات، خروج. على التلفزيون: اضغط مطولاً على زر الرجوع أو زر Menu.\n• فيديو بملء الشاشة مع خيارات: ملاءمة تلقائية، ملاءمة الشاشة، النسبة الأصلية، تكبير لملء الشاشة (قص فقط، بدون تمطيط)، ملء الشاشة.\n• حجم الواجهة من 75% إلى 200%، ويتكيّف مع تغيير حجم النافذة بدون إعادة تحميل الصفحة.\n• شاشات خطأ واضحة: لا إنترنت، الموقع متوقف، 403، 404، 502، انتهاء المهلة، شهادة SSL، تحذير أمني.\n• أمان: HTTPS فقط، رفض الشهادات غير الصالحة، Safe Browsing، منع التنزيلات والنوافذ المنبثقة والملفات المحلية، بدون أي صلاحيات حساسة.\n\nالتثبيت\nنزّل IBRA-QITV-v1.0.0-universal.apk من صفحة الإصدارات وثبّته. على التلفزيون: انقله بفلاشة أو بتطبيق مثل Downloader.\n\nEnglish\n\nIBRA QITV is a modern Android and Android TV entertainment WebView application developed by IBRA PROGRAM, featuring Arabic and English support, fullscreen playback, and remote-control navigation.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-qitv/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-QITV-v1.0.0-universal.apk",
+     "url": "https://github.com/ibrata2/ibra-qitv/releases/download/v1.0.0/IBRA-QITV-v1.0.0-universal.apk",
+     "size": 1863328,
+     "abi": "universal",
+     "id": 796833022
+    },
+    {
+     "name": "IBRA-QITV-v1.0.0-arm64.apk",
+     "url": "https://github.com/ibrata2/ibra-qitv/releases/download/v1.0.0/IBRA-QITV-v1.0.0-arm64.apk",
+     "size": 1863328,
+     "abi": "arm64-v8a",
+     "id": 796833029
+    },
+    {
+     "name": "IBRA-QITV-v1.0.0-armeabi-v7a.apk",
+     "url": "https://github.com/ibrata2/ibra-qitv/releases/download/v1.0.0/IBRA-QITV-v1.0.0-armeabi-v7a.apk",
+     "size": 1863328,
+     "abi": "armeabi-v7a",
+     "id": 796833039
+    },
+    {
+     "name": "IBRA-QITV-v1.0.0-x86_64.apk",
+     "url": "https://github.com/ibrata2/ibra-qitv/releases/download/v1.0.0/IBRA-QITV-v1.0.0-x86_64.apk",
+     "size": 1863328,
+     "abi": "x86_64",
+     "id": 796833023
+    }
+   ],
+   "size": 1863328,
+   "package": "com.ibraprogram.qitv",
+   "versionCode": 1,
+   "versionName": "1.0.0",
+   "label": "IBRA QITV",
+   "minSdk": 26,
+   "_apkIcon": null,
+   "_apkId": 796833022
+  },
+  {
+   "repo": "Ibratv",
+   "kind": "android",
+   "name": "IBRATV للسيارة",
+   "description": "",
+   "about": "مشغّل تلفزيون مباشر بواجهة زجاجية حمراء شفافة — للويندوز والأندرويد (موبايل، سيارة، تلفزيون) والآيفون.\nبرمجة و تطوير ابراهيم الخزرجي — تطبيقاتنا: ibraprogram.netlify.app — تليكرام: t.me/ibraprogram — تيك توك: ibraprogram\n\nالمميزات\n\n• خمس أشكال للواجهة: زجاجي أحمر وأسود، زجاجي أبيض وأحمر، زجاجي أبيض، زجاجي شفاف، وحسب ستايل الجهاز (يتبع الفاتح/الداكن ولون الويندوز) — Acrylic حقيقي على ويندوز 11، ودرجة شفافية قابلة للتعديل.\n• السينما: مواقع الأفلام والمسلسلات تنفتح داخل التطبيق باسم ولوجو كل موقع، مع مانع إعلانات ونوافذ منبثقة مدمج (Ghostery على الويندوز، قائمة حظر مدمجة على الأندرويد والآيفون)، وإضافة/حذف المواقع.\n• 10 طرق لعرض القنوات من زر «طريقة العرض»: بسيط، شبكة لوجوهات، صفوف مثل التلفزيون، ملء الشاشة، كبير وسهل، المشغّل فوق، شريط جانبي، جدول القنوات، كلاسيك، مضغوط.\n• مفضلة وحدة تضيف وتمسح منها، وترتّبها أو تجمّعها حسب البلد أو النوع أو الدقة أو الحرف.\n• إضافة قناة بنفسك برابط m3u8 أو رابط قناة يوتيوب مباشر (مثل الرابعة).\n• ترتيب القنوات حسب الدولة (العراق أولاً ثم الدول العربية ثم العالم بالأعلام) أو النوع (أخبار، أفلام، مسلسلات، رياضة، أطفال…) أو الاسم.\n• عرض دقة كل قناة عند توفرها (4K / FHD / HD / SD) مع فلتر للدقة، واختيار جودة البث أثناء التشغيل.\n• لوجو القناة صغير بجانب اسمها.\n• قوائم جاهزة من IPTV-org: العراق، القنوات العربية، الوطن العربي، الخليج، الشرق الأوسط، كل الدول العربية والجوار، كل قنوات العالم، الإنكليزية، وقوائم حسب النوع — مع إمكانية تثبيت أي قائمة في الشريط العلوي.\n• إضافة رابط M3U خاص أو فتح ملف M3U من الحاسبة.\n• المفضلة وسجل المشاهدة، بحث فوري، وتشغيل آخر قناة عند الفتح.\n• إشعار بوجود قنوات جديدة وتطبيقها بضغطة، وتحديث داخلي للبرنامج (تنزيل وتثبيت م",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-26T15:31:46Z",
+   "version": "v2.7.9",
+   "releaseName": "IBRATV 2.7.9",
+   "releaseNotes": "IBRATV 2.7.9\n• قسم السينما: «ابرا تي في — Qi TV» أفلام ومسلسلات وقنوات مباشرة\n• «ليل البنفسج» و«ليل البنفسج — الجزء الثاني» على Dailymotion بدل قناة No TV\n• شلنا IraqTube\nبرمجة و تطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/ — https://t.me/ibraprogram — تيك توك: ibraprogram",
+   "releasedAt": "2026-11-26T15:28:49Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/Ibratv.png?v=796527752",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/Ibratv/main/logo.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/Ibratv/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/Ibratv/main/logo.png"
+    ],
+    "about": "مشغّل تلفزيون مباشر بواجهة زجاجية حمراء شفافة — للويندوز والأندرويد (موبايل، سيارة، تلفزيون) والآيفون.\nبرمجة و تطوير ابراهيم الخزرجي — تطبيقاتنا: ibraprogram.netlify.app — تليكرام: t.me/ibraprogram — تيك توك: ibraprogram\n\nالمميزات\n\n• خمس أشكال للواجهة: زجاجي أحمر وأسود، زجاجي أبيض وأحمر، زجاجي أبيض، زجاجي شفاف، وحسب ستايل الجهاز (يتبع الفاتح/الداكن ولون الويندوز) — Acrylic حقيقي على ويندوز 11، ودرجة شفافية قابلة للتعديل.\n• السينما: مواقع الأفلام والمسلسلات تنفتح داخل التطبيق باسم ولوجو كل موقع، مع مانع إعلانات ونوافذ منبثقة مدمج (Ghostery على الويندوز، قائمة حظر مدمجة على الأندرويد والآيفون)، وإضافة/حذف المواقع.\n• 10 طرق لعرض القنوات من زر «طريقة العرض»: بسيط، شبكة لوجوهات، صفوف مثل التلفزيون، ملء الشاشة، كبير وسهل، المشغّل فوق، شريط جانبي، جدول القنوات، كلاسيك، مضغوط.\n• مفضلة وحدة تضيف وتمسح منها، وترتّبها أو تجمّعها حسب البلد أو النوع أو الدقة أو الحرف.\n• إضافة قناة بنفسك برابط m3u8 أو رابط قناة يوتيوب مباشر (مثل الرابعة).\n• ترتيب القنوات حسب الدولة (العراق أولاً ثم الدول العربية ثم العالم بالأعلام) أو النوع (أخبار، أفلام، مسلسلات، رياضة، أطفال…) أو الاسم.\n• عرض دقة كل قناة عند توفرها (4K / FHD / HD / SD) مع فلتر للدقة، واختيار جودة البث أثناء التشغيل.\n• لوجو القناة صغير بجانب اسمها.\n• قوائم جاهزة من IPTV-org: العراق، القنوات العربية، الوطن العربي، الخليج، الشرق الأوسط، كل الدول العربية والجوار، كل قنوات العالم، الإنكليزية، وقوائم حسب النوع — مع إمكانية تثبيت أي قائمة في الشريط العلوي.\n• إضافة رابط M3U خاص أو فتح ملف M3U من الحاسبة.\n• المفضلة وسجل المشاهدة، بحث فوري، وتشغيل آخر قناة عند الفتح.\n• إشعار بوجود قنوات جديدة وتطبيقها بضغطة، وتحديث داخلي للبرنامج (تنزيل وتثبيت م",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/Ibratv/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRATV-2.7.9-Android-Car.apk",
+     "url": "https://github.com/ibrata2/Ibratv/releases/download/v2.7.9/IBRATV-2.7.9-Android-Car.apk",
+     "size": 6272128,
+     "abi": "universal",
+     "id": 796527752
+    },
+    {
+     "name": "IBRATV-2.7.9-Android-Mobile.apk",
+     "url": "https://github.com/ibrata2/Ibratv/releases/download/v2.7.9/IBRATV-2.7.9-Android-Mobile.apk",
+     "size": 6272240,
+     "abi": "universal",
+     "id": 796527961
+    },
+    {
+     "name": "IBRATV-2.7.9-Android-TV.apk",
+     "url": "https://github.com/ibrata2/Ibratv/releases/download/v2.7.9/IBRATV-2.7.9-Android-TV.apk",
+     "size": 6272236,
+     "abi": "universal",
+     "id": 796528055
+    }
+   ],
+   "size": 6272128,
+   "package": "com.ibrata2.ibratv.car",
+   "versionCode": 20709,
+   "versionName": "2.7.9",
+   "label": "IBRATV للسيارة",
+   "minSdk": 24,
+   "_apkIcon": "icons/Ibratv.png",
+   "_apkId": 796527752
+  },
+  {
+   "repo": "IBRA-VPN",
+   "kind": "android",
+   "name": "IBRA VPN",
+   "description": "",
+   "about": "تطبيق ويندوز يفتح المواقع والتطبيقات المحجوبة (مثل تليكرام).\nبرمجة وتطوير ابراهيم الخزرجي — تليكرام ibraprogram · تيك توك ibraprogram\n\nالمميزات\n• ثلاث طرق اتصال\n• سيرفراتي: VLESS (Reality / Vision) · VMess · Trojan · Shadowsocks · Hysteria2 · TUIC · SOCKS5 · HTTP، وروابط بروكسي تليكرام tg://socks و t.me/socks، والاشتراكات (Subscription)\n• WARP مجاني: سيرفر Cloudflare المجاني، يتسجل تلقائياً بدون حساب\n• كسر الحجب بدون سيرفر: تقطيع TLS + DNS مشفّر ضد الحجب المعتمد على اسم الموقع\n• وضعين: بروكسي النظام (بدون صلاحيات) أو كل الجهاز (TUN، يحتاج مسؤول) — يشمل تليكرام وكل البرامج\n• توجيه ذكي: المواقع العراقية تروح مباشرة والباقي عبر السيرفر\n• حظر الإعلانات، DNS مشفّر (Cloudflare / Google / Quad9 / AdGuard)\n• فحص سرعة حقيقي لكل السيرفرات، ترتيب، اختيار الأسرع، حذف المعطلة\n• عرض IP والدولة بعد الاتصال، سرعة التنزيل والرفع، مؤقت\n• أيقونة بجانب الساعة، تشغيل مع الويندوز، اتصال تلقائي\n• عربي / English، ثيمات: ذهبي، أحمر، فاتح، حسب النظام\n• تحديث تلقائي من داخل التطبيق\n• روابط MTProto (tg://proxy) تنفتح مباشرة داخل تليكرام",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-08T02:05:23Z",
+   "version": "v1.0.9",
+   "releaseName": "IBRA VPN 1.0.9",
+   "releaseNotes": "",
+   "releasedAt": "2026-11-24T17:39:00Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/IBRA-VPN.png?v=788229232",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/IBRA-VPN/main/android/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [],
+    "about": "تطبيق ويندوز يفتح المواقع والتطبيقات المحجوبة (مثل تليكرام).\nبرمجة وتطوير ابراهيم الخزرجي — تليكرام ibraprogram · تيك توك ibraprogram\n\nالمميزات\n• ثلاث طرق اتصال\n• سيرفراتي: VLESS (Reality / Vision) · VMess · Trojan · Shadowsocks · Hysteria2 · TUIC · SOCKS5 · HTTP، وروابط بروكسي تليكرام tg://socks و t.me/socks، والاشتراكات (Subscription)\n• WARP مجاني: سيرفر Cloudflare المجاني، يتسجل تلقائياً بدون حساب\n• كسر الحجب بدون سيرفر: تقطيع TLS + DNS مشفّر ضد الحجب المعتمد على اسم الموقع\n• وضعين: بروكسي النظام (بدون صلاحيات) أو كل الجهاز (TUN، يحتاج مسؤول) — يشمل تليكرام وكل البرامج\n• توجيه ذكي: المواقع العراقية تروح مباشرة والباقي عبر السيرفر\n• حظر الإعلانات، DNS مشفّر (Cloudflare / Google / Quad9 / AdGuard)\n• فحص سرعة حقيقي لكل السيرفرات، ترتيب، اختيار الأسرع، حذف المعطلة\n• عرض IP والدولة بعد الاتصال، سرعة التنزيل والرفع، مؤقت\n• أيقونة بجانب الساعة، تشغيل مع الويندوز، اتصال تلقائي\n• عربي / English، ثيمات: ذهبي، أحمر، فاتح، حسب النظام\n• تحديث تلقائي من داخل التطبيق\n• روابط MTProto (tg://proxy) تنفتح مباشرة داخل تليكرام",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/IBRA-VPN/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-VPN-Android-1.0.9_universal.apk",
+     "url": "https://github.com/ibrata2/IBRA-VPN/releases/download/v1.0.9/IBRA-VPN-Android-1.0.9_universal.apk",
+     "size": 72722545,
+     "abi": "universal",
+     "id": 788229232
+    },
+    {
+     "name": "IBRA-VPN-Android-1.0.9_arm64-v8a.apk",
+     "url": "https://github.com/ibrata2/IBRA-VPN/releases/download/v1.0.9/IBRA-VPN-Android-1.0.9_arm64-v8a.apk",
+     "size": 33065148,
+     "abi": "arm64-v8a",
+     "id": 788229237
+    },
+    {
+     "name": "IBRA-VPN-Android-1.0.9_armeabi-v7a.apk",
+     "url": "https://github.com/ibrata2/IBRA-VPN/releases/download/v1.0.9/IBRA-VPN-Android-1.0.9_armeabi-v7a.apk",
+     "size": 33609822,
+     "abi": "armeabi-v7a",
+     "id": 788229233
+    },
+    {
+     "name": "IBRA-VPN-Android-1.0.9_x86.apk",
+     "url": "https://github.com/ibrata2/IBRA-VPN/releases/download/v1.0.9/IBRA-VPN-Android-1.0.9_x86.apk",
+     "size": 34646286,
+     "abi": "x86",
+     "id": 788229224
+    },
+    {
+     "name": "IBRA-VPN-Android-1.0.9_x86_64.apk",
+     "url": "https://github.com/ibrata2/IBRA-VPN/releases/download/v1.0.9/IBRA-VPN-Android-1.0.9_x86_64.apk",
+     "size": 34122287,
+     "abi": "x86_64",
+     "id": 788229235
+    }
+   ],
+   "size": 72722545,
+   "package": "com.ibraprogram.ibravpn",
+   "versionCode": 4010009,
+   "versionName": "1.0.9",
+   "label": "IBRA VPN",
+   "minSdk": 24,
+   "_apkIcon": "icons/IBRA-VPN.png",
+   "_apkId": 788229232
+  },
+  {
+   "repo": "ibra-player",
+   "kind": "android",
+   "name": "iBRA PLAYER",
+   "description": "",
+   "about": "برمجة و تطوير ابراهيم الخزرجي — Telegram\n\nA bilingual (Arabic / English) media player for Windows 10/11 (64-bit) with a customizable glass interface, plus an Android prototype.\n\nWindows desktop player (apps/windows)",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-23T18:28:58Z",
+   "version": "v1.0.10",
+   "releaseName": "iBRA PLAYER 1.0.10",
+   "releaseNotes": "iBRA PLAYER 1.0.10\nبرمجة و تطوير ابراهيم الخزرجي — https://t.me/ibraprogram\n\nويندوز / Windows 10-11 (64-bit)\n• iBRA PLAYER Setup 1.0.10.exe — التنصيب (لا يحتاج صلاحيات المسؤول)\n• iBRA PLAYER Portable 1.0.10.zip — نسخة محمولة\n\nأندرويد — شاشة السيارة / الموبايل / التابلت\n• iBRA PLAYER Android 1.0.10.apk — Android 6.0+، كل القياسات (1024×600، 1280×720، 1920×720، عمودي)، لمس + أزرار الدركسون\n\nEvery Windows build is played through an automated real-media test (H.264, HEVC, AV1, VP9, MPEG, WMV, 4K HDR, MP3, FLAC, DTS, TrueHD, Arabic subtitles…) and a normal start-up check before it is published.",
+   "releasedAt": "2026-11-23T18:28:59Z",
+   "platforms": [
+    "android",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-player.png?v=784074605",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-player/main/apps/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [],
+    "about": "برمجة و تطوير ابراهيم الخزرجي — Telegram\n\nA bilingual (Arabic / English) media player for Windows 10/11 (64-bit) with a customizable glass interface, plus an Android prototype.\n\nWindows desktop player (apps/windows)",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-player/main/"
+   },
+   "apks": [
+    {
+     "name": "iBRA.PLAYER.Android.1.0.10.apk",
+     "url": "https://github.com/ibrata2/ibra-player/releases/download/v1.0.10/iBRA.PLAYER.Android.1.0.10.apk",
+     "size": 8355546,
+     "abi": "universal",
+     "id": 784074605
+    }
+   ],
+   "size": 8355546,
+   "package": "com.ibrata2.player",
+   "versionCode": 19,
+   "versionName": "1.0.10",
+   "label": "iBRA PLAYER",
+   "minSdk": 23,
+   "_apkIcon": "icons/ibra-player.png",
+   "_apkId": 784074605
+  },
+  {
+   "repo": "ibra-castle-ar",
+   "kind": "android",
+   "name": "IBRA CASTLE",
+   "description": "",
+   "about": "IBRA CASTLE AR 🏰\nلعبة دفاع عن القلعة بالواقع المعزز للموبايل (Android + iPhone) — Unity + AR Foundation.\n\nضع قلعتك على الطاولة أو الأرض، ابنِ جدران وأبراج سهام وفخاخ مسامير، والمس الجنود حتى تضربهم قبل ما يوصلون للقلعة.\n\nبرمجة وتطوير ابراهيم الخزرجي — ibraprogram.netlify.app · Telegram · TikTok: ibraprogram\n\n⬇️ التحميل\nمن قسم Releases:\n• IBRA-CASTLE-AR.apk — أندرويد (جهاز يدعم ARCore)\n• IBRA-CASTLE-AR.ipa — آيفون (غير موقّع — وقّعه بشهادتك)، iOS 15+\n\nالنسخ بالمستودع\n\nبناء نسخة جديدة\nعدّل الكود ← غيّر الرقم بملف VERSION (مثلاً 1.1) وادفع ← الملفات تنزل بالـ Releases تلقائياً.\n\n> توقيع الأندرويد الثابت (اختياري): حتى تنصّب التحديثات فوق النسخة القديمة بدون حذف، أضف بإعدادات المستودع (Settings ▸ Secrets ▸ Actions) سرّين: ANDROID_KEYSTORE_B64 (ملف jks بصيغة base64) و ANDROID_KEYSTORE_PASSWORD، والـ alias يكون ibracastle.\n\nنسخة Unity (اختيارية)\n\nالمميزات\n• ✋ تحكم بالإيد الحقيقية عن طريق الكاميرا (MediaPipe بالأندرويد، Vision بالآيفون): ☝️✌️🤟 اختيار، 🤏 كمشة للبناء، 👋 ضربة، 👍 الموجة\n• وضع القلعة على أي سطح مستوي (AR Plane Detection + ARAnchor) مع سلايدر حجم الساحة\n• ذكاء أعداء بـ A\\* على شبكة 13×13: يلفون حول الجدران، وإذا سدّيت كل الطرق يكسرونها\n• 3 دفاعات بالسحب والإفلات: 🧱 جدار — 🏹 برج سهام — 📌 فخ مسامير\n• الضرب باللمس على الجنود\n• 10 موجات متصاعدة + زعيم كل 5 موجات + ذهب على كل قتلة ومكافأة نهاية الموجة\n• واجهة: عداد الموجة، الذهب، الأعداء المتبقين، صحة القلعة، شاشة خسارة/فوز، قسم \"حول\"\n• مُحسّنة للموبايل: Object Pooling، بدون Physics للحركة، 60fps",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-23T09:11:38Z",
+   "version": "v1.1",
+   "releaseName": "IBRA CASTLE AR v1.1",
+   "releaseNotes": "🏰 IBRA CASTLE AR — دافع عن قلعتك بالواقع المعزز\n\n✋ جديد بالإصدار 1.1 — تحكم بإيدك الحقيقية!\nالكاميرا تشوف إيدك فوق الطاولة وتتحكم بيها باللعبة بدون لمس الشاشة:\n• ☝️ إصبع واحد = جدار · ✌️ إصبعين = برج سهام · 🤟 ثلاثة = فخ مسامير\n• 🤏 اكمش (إبهام + سبابة) وحرّك إيدك وافتح أصابعك = تبني بالمكان\n• 👋 اضرب الجندي بحركة سريعة = ضربة أقوى من اللمس\n• 👍 إبهام لفوق = تبدأ الموجة\n• زر ✋ يشغّل ويطفي وضع الإيد، واللمس يبقى شغّال دائماً\n\nطريقة اللعب\n1. وجّه الكاميرا على طاولة أو أرض مستوية لحد ما تظهر المنطقة الذهبية\n2. عدّل حجم الساحة والمس الشاشة حتى تنزل القلعة\n3. اسحب 🧱 جدار أو 🏹 برج سهام أو 📌 فخ مسامير وافلته على الساحة\n4. اضغط «ابدأ الموجة» والمس الجنود حتى تضربهم\n5. صدّ 10 موجات — وانتبه للزعيم بالموجة 5 و 10 👑\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-11-23T09:11:38Z",
+   "platforms": [
+    "android",
+    "ios"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-castle-ar.png?v=782276272",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-castle-ar/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [],
+    "about": "IBRA CASTLE AR 🏰\nلعبة دفاع عن القلعة بالواقع المعزز للموبايل (Android + iPhone) — Unity + AR Foundation.\n\nضع قلعتك على الطاولة أو الأرض، ابنِ جدران وأبراج سهام وفخاخ مسامير، والمس الجنود حتى تضربهم قبل ما يوصلون للقلعة.\n\nبرمجة وتطوير ابراهيم الخزرجي — ibraprogram.netlify.app · Telegram · TikTok: ibraprogram\n\n⬇️ التحميل\nمن قسم Releases:\n• IBRA-CASTLE-AR.apk — أندرويد (جهاز يدعم ARCore)\n• IBRA-CASTLE-AR.ipa — آيفون (غير موقّع — وقّعه بشهادتك)، iOS 15+\n\nالنسخ بالمستودع\n\nبناء نسخة جديدة\nعدّل الكود ← غيّر الرقم بملف VERSION (مثلاً 1.1) وادفع ← الملفات تنزل بالـ Releases تلقائياً.\n\n> توقيع الأندرويد الثابت (اختياري): حتى تنصّب التحديثات فوق النسخة القديمة بدون حذف، أضف بإعدادات المستودع (Settings ▸ Secrets ▸ Actions) سرّين: ANDROID_KEYSTORE_B64 (ملف jks بصيغة base64) و ANDROID_KEYSTORE_PASSWORD، والـ alias يكون ibracastle.\n\nنسخة Unity (اختيارية)\n\nالمميزات\n• ✋ تحكم بالإيد الحقيقية عن طريق الكاميرا (MediaPipe بالأندرويد، Vision بالآيفون): ☝️✌️🤟 اختيار، 🤏 كمشة للبناء، 👋 ضربة، 👍 الموجة\n• وضع القلعة على أي سطح مستوي (AR Plane Detection + ARAnchor) مع سلايدر حجم الساحة\n• ذكاء أعداء بـ A\\* على شبكة 13×13: يلفون حول الجدران، وإذا سدّيت كل الطرق يكسرونها\n• 3 دفاعات بالسحب والإفلات: 🧱 جدار — 🏹 برج سهام — 📌 فخ مسامير\n• الضرب باللمس على الجنود\n• 10 موجات متصاعدة + زعيم كل 5 موجات + ذهب على كل قتلة ومكافأة نهاية الموجة\n• واجهة: عداد الموجة، الذهب، الأعداء المتبقين، صحة القلعة، شاشة خسارة/فوز، قسم \"حول\"\n• مُحسّنة للموبايل: Object Pooling، بدون Physics للحركة، 60fps",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-castle-ar/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-CASTLE-AR.apk",
+     "url": "https://github.com/ibrata2/ibra-castle-ar/releases/download/v1.1/IBRA-CASTLE-AR.apk",
+     "size": 35503323,
+     "abi": "universal",
+     "id": 782276272
+    }
+   ],
+   "size": 35503323,
+   "package": "com.ibraprogram.castlear",
+   "versionCode": 2,
+   "versionName": "1.1",
+   "label": "IBRA CASTLE",
+   "minSdk": 24,
+   "_apkIcon": "icons/ibra-castle-ar.png",
+   "_apkId": 782276272
+  },
+  {
+   "repo": "ibra-booking",
+   "kind": "android",
+   "name": "IBRA BOOKING",
+   "description": "",
+   "about": "مدير حجوزات ومواعيد شخصي لمن يعمل بشكل فردي في الفواتح ومجالس العزاء والمواليد والأفراح والمجالس الدينية.\nيعمل بالكامل دون إنترنت، بواجهة زجاجية عصرية، عربي افتراضياً مع دعم كامل للإنكليزية.\n\nAndroid • iOS — Flutter / Dart — SQLite — Riverpod — Clean Architecture — Material 3\n\nالإصدار 1.0.0 — برمجة وتطوير ابراهيم الخزرجي\n\nثلاث نسخ من نفس المشروع\n\nنسخة المركز: موظفون بألوان وساعات دوام واستراحات وأيام عطل، خدمات بمدة وسعر ومن يقدمها، اختيار الخدمة يضبط المدة والسعر، عرض الأوقات الفارغة للموظف، تعارض لكل موظف وحده مع تحذير خارج الدوام، تقويم يومي بعمود لكل موظف مع السحب بين الموظفين، فلتر موظف في الرئيسية والتقويم، إيرادات كل موظف، تذكير افتراضي قبل 15 دقيقة، واختيار موظف لتنبيهات الجهاز. معرّفها com.ibraprogram.ibra_center وأيقونتها assets/icon/source_center.png (تستخدم أيقونة العامة إن لم توجد). تعمل على جهاز واحد للمركز (الاستقبال)؛ المزامنة بين أجهزة الموظفين تحتاج خادماً.\n\nالنسخة العامة لها معرّف تطبيق مختلف (com.ibraprogram.ibra_bookings) فتُثبت بجانب الأولى، وأنواع مواعيدها الافتراضية: موعد عمل، اجتماع، زيارة عميل، جلسة/خدمة، توصيل/مشوار، مناسبة، شخصي، أخرى — وتسمي الزبائن «العملاء». لأيقونة مختلفة لها ضع assets/icon/source_general.png.\n\n🌸 تطبيق الزبائن «روسم للتجميل» (مربوط بنسخة المركز)\n\nتطبيق ينصبه زبائن المركز: أعمالنا، المنشورات والعروض (روابط انستا/فيس تنعرض داخل التطبيق)، محادثة واحدة ويا المركز يرد عليها أي موظف متوفر ويسجل الحجز منها، هداياي بكود وباركود، عروض القرب وعروض الجيران، ووصّلني بالخرائط وصوت توجيه عراقي. كل إشعار بصوت مميز.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-21T10:56:17Z",
+   "version": "v1.1.8",
+   "releaseName": "IBRA BOOKING v1.1.8 — حجوزات IBRA + الحجوزات IBRA",
+   "releaseNotes": "ثلاث نسخ من التطبيق\n\n🌙 حجوزات IBRA — IBRA-BOOKING-*\nللعاملين في الفواتح ومجالس العزاء والمواليد والأفراح والمجالس الدينية.\n\n💇 مواعيد المركز IBRA — IBRA-Center-*\nلمراكز التجميل والعيادات والصالونات (مثل Setmore): موظفون بساعات دوام، خدمات بمدد وأسعار، أوقات فارغة تلقائية، تقويم بعمود لكل موظف، وتذكير قبل 15 دقيقة.\n\n💼 الحجوزات IBRA — IBRA-Bookings-General-*\nنسخة عامة لأي شخص لديه عمل ومواعيد (عملاء، اجتماعات، زيارات، جلسات). تُثبَّت بجانب النسخ الأخرى.\n\nلكل نسخة:\n• أندرويد: android-universal.apk لكل الأجهزة، أو arm64 للأجهزة الحديثة بحجم أصغر.\n• Google Play: android.aab.\n• آيفون: ios-unsigned.ipa (يحتاج توقيع عبر Sideloadly / AltStore أو حساب مطور)، و ios-xcode-project.zip.\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-11-21T10:56:18Z",
+   "platforms": [
+    "android",
+    "ios"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-booking.png?v=775272816",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-booking/main/assets/images/logo.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-booking/main/apps/rawsam/assets/images/logo.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-booking/main/assets/images/logo.png"
+    ],
+    "about": "مدير حجوزات ومواعيد شخصي لمن يعمل بشكل فردي في الفواتح ومجالس العزاء والمواليد والأفراح والمجالس الدينية.\nيعمل بالكامل دون إنترنت، بواجهة زجاجية عصرية، عربي افتراضياً مع دعم كامل للإنكليزية.\n\nAndroid • iOS — Flutter / Dart — SQLite — Riverpod — Clean Architecture — Material 3\n\nالإصدار 1.0.0 — برمجة وتطوير ابراهيم الخزرجي\n\nثلاث نسخ من نفس المشروع\n\nنسخة المركز: موظفون بألوان وساعات دوام واستراحات وأيام عطل، خدمات بمدة وسعر ومن يقدمها، اختيار الخدمة يضبط المدة والسعر، عرض الأوقات الفارغة للموظف، تعارض لكل موظف وحده مع تحذير خارج الدوام، تقويم يومي بعمود لكل موظف مع السحب بين الموظفين، فلتر موظف في الرئيسية والتقويم، إيرادات كل موظف، تذكير افتراضي قبل 15 دقيقة، واختيار موظف لتنبيهات الجهاز. معرّفها com.ibraprogram.ibra_center وأيقونتها assets/icon/source_center.png (تستخدم أيقونة العامة إن لم توجد). تعمل على جهاز واحد للمركز (الاستقبال)؛ المزامنة بين أجهزة الموظفين تحتاج خادماً.\n\nالنسخة العامة لها معرّف تطبيق مختلف (com.ibraprogram.ibra_bookings) فتُثبت بجانب الأولى، وأنواع مواعيدها الافتراضية: موعد عمل، اجتماع، زيارة عميل، جلسة/خدمة، توصيل/مشوار، مناسبة، شخصي، أخرى — وتسمي الزبائن «العملاء». لأيقونة مختلفة لها ضع assets/icon/source_general.png.\n\n🌸 تطبيق الزبائن «روسم للتجميل» (مربوط بنسخة المركز)\n\nتطبيق ينصبه زبائن المركز: أعمالنا، المنشورات والعروض (روابط انستا/فيس تنعرض داخل التطبيق)، محادثة واحدة ويا المركز يرد عليها أي موظف متوفر ويسجل الحجز منها، هداياي بكود وباركود، عروض القرب وعروض الجيران، ووصّلني بالخرائط وصوت توجيه عراقي. كل إشعار بصوت مميز.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-booking/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-BOOKING-1.1.8-android-arm32.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-BOOKING-1.1.8-android-arm32.apk",
+     "size": 29622535,
+     "abi": "universal",
+     "id": 775272816
+    },
+    {
+     "name": "IBRA-BOOKING-1.1.8-android-universal.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-BOOKING-1.1.8-android-universal.apk",
+     "size": 83069682,
+     "abi": "universal",
+     "id": 775272815
+    },
+    {
+     "name": "IBRA-Bookings-General-1.1.8-android-arm32.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-Bookings-General-1.1.8-android-arm32.apk",
+     "size": 29697795,
+     "abi": "universal",
+     "id": 775272809
+    },
+    {
+     "name": "IBRA-Bookings-General-1.1.8-android-universal.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-Bookings-General-1.1.8-android-universal.apk",
+     "size": 83144946,
+     "abi": "universal",
+     "id": 775272804
+    },
+    {
+     "name": "IBRA-Center-1.1.8-android-arm32.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-Center-1.1.8-android-arm32.apk",
+     "size": 31339491,
+     "abi": "universal",
+     "id": 775272802
+    },
+    {
+     "name": "IBRA-Center-1.1.8-android-universal.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-Center-1.1.8-android-universal.apk",
+     "size": 87866834,
+     "abi": "universal",
+     "id": 775272799
+    },
+    {
+     "name": "IBRA-BOOKING-1.1.8-android-arm64.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-BOOKING-1.1.8-android-arm64.apk",
+     "size": 33277589,
+     "abi": "arm64-v8a",
+     "id": 775272814
+    },
+    {
+     "name": "IBRA-Bookings-General-1.1.8-android-arm64.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-Bookings-General-1.1.8-android-arm64.apk",
+     "size": 33352849,
+     "abi": "arm64-v8a",
+     "id": 775272811
+    },
+    {
+     "name": "IBRA-Center-1.1.8-android-arm64.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-Center-1.1.8-android-arm64.apk",
+     "size": 34863473,
+     "abi": "arm64-v8a",
+     "id": 775272801
+    }
+   ],
+   "size": 29622535,
+   "package": "com.ibraprogram.ibra_booking",
+   "versionCode": 1010,
+   "versionName": "1.1.8",
+   "label": "IBRA BOOKING",
+   "minSdk": 24,
+   "_apkIcon": "icons/ibra-booking.png",
+   "_apkId": 775272816
+  },
+  {
+   "repo": "ibra-apk-share",
+   "kind": "android",
+   "name": "Ibra APK Share",
+   "description": "",
+   "about": "تطبيق أندرويد لمشاركة وحفظ التطبيقات المثبتة على جهازك كملفات APK.\n\nالمميزات\n• عرض كل التطبيقات المثبتة مع الأيقونة والإصدار والحجم\n• خيار إظهار تطبيقات النظام\n• إرسال APK عبر البلوتوث مباشرة (تطبيق واحد أو عدة تطبيقات)\n• حفظ APK في Download/Ibra APK Share\n• مشاركة عبر أي تطبيق آخر\n• دعم التطبيقات المقسّمة (Split APKs) بحفظها كملف .apks\n• وضع ZIP للأجهزة التي ترفض استقبال APK بالبلوتوث\n• بحث وترتيب (الاسم / الحجم / الأحدث) وتحديد متعدد\n• يعمل على أندرويد 5.0 فما فوق — بدون إعلانات وبدون أي مكتبات خارجية",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-19T07:38:48Z",
+   "version": "v1.0.0",
+   "releaseName": "Ibra APK Share v1.0.0",
+   "releaseNotes": "Ibra APK Share v1.0.0\n• عرض التطبيقات المثبتة مع خيار تطبيقات النظام\n• إرسال APK عبر البلوتوث\n• حفظ APK في Download/Ibra APK Share\nبرمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-11-19T07:38:49Z",
+   "platforms": [
+    "android"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-apk-share.png?v=766725278",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/art/icon-1024.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/art/icon-1024.png"
+    ],
+    "about": "تطبيق أندرويد لمشاركة وحفظ التطبيقات المثبتة على جهازك كملفات APK.\n\nالمميزات\n• عرض كل التطبيقات المثبتة مع الأيقونة والإصدار والحجم\n• خيار إظهار تطبيقات النظام\n• إرسال APK عبر البلوتوث مباشرة (تطبيق واحد أو عدة تطبيقات)\n• حفظ APK في Download/Ibra APK Share\n• مشاركة عبر أي تطبيق آخر\n• دعم التطبيقات المقسّمة (Split APKs) بحفظها كملف .apks\n• وضع ZIP للأجهزة التي ترفض استقبال APK بالبلوتوث\n• بحث وترتيب (الاسم / الحجم / الأحدث) وتحديد متعدد\n• يعمل على أندرويد 5.0 فما فوق — بدون إعلانات وبدون أي مكتبات خارجية",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/"
+   },
+   "apks": [
+    {
+     "name": "Ibra-APK-Share-v1.0.0.apk",
+     "url": "https://github.com/ibrata2/ibra-apk-share/releases/download/v1.0.0/Ibra-APK-Share-v1.0.0.apk",
+     "size": 481254,
+     "abi": "universal",
+     "id": 766725278
+    }
+   ],
+   "size": 481254,
+   "package": "com.ibraprogram.apkshare",
+   "versionCode": 1,
+   "versionName": "1.0.0",
+   "label": "Ibra APK Share",
+   "minSdk": 21,
+   "_apkIcon": "icons/ibra-apk-share.png",
+   "_apkId": 766725278
+  },
+  {
+   "repo": "ibra-player-kha",
+   "kind": "android",
+   "name": "Ibra Player Kha",
+   "description": "",
+   "about": "مشغّل صوت وفيديو للموبايل بدون إعلانات، خفيف وبواجهة زجاجية عربي/إنكليزي، وبيه قسم تحميل من يوتيوب: تختار صوت (MP3 320/192/128 أو M4A الأصلي) أو فيديو بالدقة اللي تريدها (من 144p إلى 4K حسب الفيديو).\n\n• أزرار جاهزة تفتح يوتيوب ومواقع الأغاني (YouTube Music، SoundCloud، Audiomack، Bandcamp، Mixcloud) داخل التطبيق، تفتح الأغنية وتضغط «تحميل».\n• أو شارك أي رابط من تطبيق يوتيوب ← Ibra Player Kha والرابط يفتح بقسم التحميل مباشرة.\n• التحميلات تنحفظ بـ Download/Ibra Player Kha وتطلع وحدها بمكتبة الموسيقى والفيديو.\n• أداة التحميل (yt-dlp) تتحدث وحدها مرة باليوم، وبيها زر تحديث يدوي.\n• تحديثات التطبيق من داخل التطبيق.\n\nالتنزيل\nمن صفحة Releases:\n• arm64 ← أغلب الموبايلات الحديثة.\n• armv7 ← الموبايلات القديمة.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-18T12:55:08Z",
+   "version": "v1.0.9",
+   "releaseName": "Ibra Player Kha 1.0.9",
+   "releaseNotes": "Ibra Player Kha 1.0.9 — مشغّل صوت وفيديو بدون إعلانات + تحميل من يوتيوب (صوت أو فيديو بالدقة اللي تريدها).\n\nأي ملف أنزّل؟\n• arm64 ← أغلب الموبايلات الحديثة (من 2017 وطالع).\n• armv7 ← الموبايلات القديمة.\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-11-18T12:49:58Z",
+   "platforms": [
+    "android"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-player-kha.png?v=763407983",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-player-kha/main/assets/icon.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-player-kha/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-player-kha/main/assets/icon.png"
+    ],
+    "about": "مشغّل صوت وفيديو للموبايل بدون إعلانات، خفيف وبواجهة زجاجية عربي/إنكليزي، وبيه قسم تحميل من يوتيوب: تختار صوت (MP3 320/192/128 أو M4A الأصلي) أو فيديو بالدقة اللي تريدها (من 144p إلى 4K حسب الفيديو).\n\n• أزرار جاهزة تفتح يوتيوب ومواقع الأغاني (YouTube Music، SoundCloud، Audiomack، Bandcamp، Mixcloud) داخل التطبيق، تفتح الأغنية وتضغط «تحميل».\n• أو شارك أي رابط من تطبيق يوتيوب ← Ibra Player Kha والرابط يفتح بقسم التحميل مباشرة.\n• التحميلات تنحفظ بـ Download/Ibra Player Kha وتطلع وحدها بمكتبة الموسيقى والفيديو.\n• أداة التحميل (yt-dlp) تتحدث وحدها مرة باليوم، وبيها زر تحديث يدوي.\n• تحديثات التطبيق من داخل التطبيق.\n\nالتنزيل\nمن صفحة Releases:\n• arm64 ← أغلب الموبايلات الحديثة.\n• armv7 ← الموبايلات القديمة.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-player-kha/main/"
+   },
+   "apks": [
+    {
+     "name": "Ibra.Player.Kha.1.0.9.arm64.apk",
+     "url": "https://github.com/ibrata2/ibra-player-kha/releases/download/v1.0.9/Ibra.Player.Kha.1.0.9.arm64.apk",
+     "size": 61571089,
+     "abi": "arm64-v8a",
+     "id": 763407983
+    },
+    {
+     "name": "Ibra.Player.Kha.1.0.9.armv7.apk",
+     "url": "https://github.com/ibrata2/ibra-player-kha/releases/download/v1.0.9/Ibra.Player.Kha.1.0.9.armv7.apk",
+     "size": 54906327,
+     "abi": "armeabi-v7a",
+     "id": 763407982
+    }
+   ],
+   "size": 61571089,
+   "package": "com.ibrata2.playerkha",
+   "versionCode": 10,
+   "versionName": "1.0.9",
+   "label": "Ibra Player Kha",
+   "minSdk": 24,
+   "_apkIcon": "icons/ibra-player-kha.png",
+   "_apkId": 763407983
+  },
+  {
+   "repo": "ibra-dl",
+   "kind": "android",
+   "name": "IBRA DL",
+   "description": "",
+   "about": "تطبيق أندرويد لـ البحث والاستماع والتحميل من يوتيوب — بدون إعلانات.\n\n• بحث عن أي أغنية أو فنان، واستماع مباشر\n• تحميل MP3 (320/192/128) أو M4A أو فيديو MP4\n• تشغيل أغاني الجهاز والتنزيلات\n• قوائم تشغيل + المفضلة + سمعتها مؤخراً\n• التشغيل يستمر بالخلفية حتى لو طلعت من التطبيق، مع أزرار التكرار والعشوائي بالإشعار\n• تكرار الأغنية نفسها / تكرار القائمة / مؤقت إيقاف\n• مشاركة رابط يوتيوب إلى التطبيق للتحميل مباشرة\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-18T12:47:36Z",
+   "version": "v1.2.2",
+   "releaseName": "IBRA DL 1.2.2",
+   "releaseNotes": "IBRA DL 1.2.2 — بحث واستماع وتحميل أغاني من يوتيوب، قوائم تشغيل، تشغيل بالخلفية وتكرار الأغنية. بدون إعلانات.\n\nأي ملف أنزّل؟\n• arm64 ← أغلب الموبايلات الحديثة (من 2017 وطالع).\n• armv7 ← الموبايلات القديمة.\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-11-18T12:47:36Z",
+   "platforms": [
+    "android"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-dl.png?v=763382346",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-dl/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [],
+    "about": "تطبيق أندرويد لـ البحث والاستماع والتحميل من يوتيوب — بدون إعلانات.\n\n• بحث عن أي أغنية أو فنان، واستماع مباشر\n• تحميل MP3 (320/192/128) أو M4A أو فيديو MP4\n• تشغيل أغاني الجهاز والتنزيلات\n• قوائم تشغيل + المفضلة + سمعتها مؤخراً\n• التشغيل يستمر بالخلفية حتى لو طلعت من التطبيق، مع أزرار التكرار والعشوائي بالإشعار\n• تكرار الأغنية نفسها / تكرار القائمة / مؤقت إيقاف\n• مشاركة رابط يوتيوب إلى التطبيق للتحميل مباشرة\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-dl/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA.DL.1.2.2.arm64.apk",
+     "url": "https://github.com/ibrata2/ibra-dl/releases/download/v1.2.2/IBRA.DL.1.2.2.arm64.apk",
+     "size": 60190248,
+     "abi": "arm64-v8a",
+     "id": 763382346
+    },
+    {
+     "name": "IBRA.DL.1.2.2.armv7.apk",
+     "url": "https://github.com/ibrata2/ibra-dl/releases/download/v1.2.2/IBRA.DL.1.2.2.armv7.apk",
+     "size": 53537436,
+     "abi": "armeabi-v7a",
+     "id": 763382348
+    }
+   ],
+   "size": 60190248,
+   "package": "com.ibrata2.ibradl",
+   "versionCode": 8,
+   "versionName": "1.2.2",
+   "label": "IBRA DL",
+   "minSdk": 24,
+   "_apkIcon": "icons/ibra-dl.png",
+   "_apkId": 763382346
+  },
+  {
+   "repo": "ibra-world-tour",
+   "kind": "android",
+   "name": "IBRA World Tour",
+   "description": "",
+   "about": "",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-18T16:47:11Z",
+   "version": "mobile-latest",
+   "releaseName": "IBRA World Tour",
+   "releaseNotes": "Windows installer, Android APK and unsigned iPhone IPA.",
+   "releasedAt": "2026-11-12T22:19:00Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-world-tour.png?v=764221395",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-world-tour/main/mobile/icons/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [],
+    "about": "",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-world-tour/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-World-Tour.apk",
+     "url": "https://github.com/ibrata2/ibra-world-tour/releases/download/mobile-latest/IBRA-World-Tour.apk",
+     "size": 20791289,
+     "abi": "universal",
+     "id": 764221395
+    }
+   ],
+   "size": 20791289,
+   "package": "com.ibraprogram.worldtour",
+   "versionCode": 1,
+   "versionName": "1.0",
+   "label": "IBRA World Tour",
+   "minSdk": 22,
+   "_apkIcon": "icons/ibra-world-tour.png",
+   "_apkId": 764221395
+  },
+  {
+   "repo": "ibra-tv-tuner",
+   "kind": "android",
+   "name": "IBRA TV HOME Installer",
+   "description": "",
+   "about": "تخصيص واجهة التلفزيون الذكي والـTV Box وإدارة التطبيقات الزائدة من الحاسبة عبر الشبكة المحلية.\nCustomise smart-TV and TV-box home screens and manage bloat from your Windows PC over the local network.\n\n> الحالة / Status: v0.1.0 — first build. Core logic is covered by automated tests; nothing has been run on a real TV yet (see docs/TESTING.md).\n\nبالعربي\n\nشنو يسوي\n• الأجهزة: إضافة جهاز بالـIP والمنفذ، أو Wireless debugging (منفذ اقتران + رمز، ومنفذ اتصال منفصل)، أو USB، أو اكتشاف بالشبكة. الشاشة والبوكس جهازين مستقلين، وكل تعديل يبيّن اسم الجهاز المستهدف.\n• المظهر: معاينة داخل البرنامج (خلفية، مفضلة، ترتيب البلاطات، أعمدة، ألوان)، ثم: تثبيت واجهة IBRA ← إرسال الشكل ← فتحها للتجربة ← تعيينها رئيسية.\n• واجهة IBRA TV HOME على التلفزيون (1920×1080، تتكيف مع 720p و4K): تصميم زجاجي (Glassmorphism) عربي RTL أو إنجليزي، شريط جانبي (الرئيسية، بحث، تلفزيون، كل التطبيقات، إعدادات)، ثلاث بطاقات علوية:\n• الساعة والطقس: ساعة كبيرة، التاريخ الميلادي (بأسماء الأشهر العراقية) والهجري (أم القرى + تصحيح يدوي)، الحرارة والحالة، المدينة (قائمة مدن عراقية، بحث عن أي مدينة، أو موقع الجهاز)، توقعات 7 أيام.\n• مركز الترفيه: قائمة منسدلة — المسلسلات الجديدة، الأفلام الجديدة، الأكثر مشاهدة، الأنمي، البرامج التلفزيونية، المفضلة، متابعة المشاهدة، مباريات اليوم. بوستر كبير + شريط بوسترات، تفاصيل وزر «شغّل عبر» يفتح تطبيق مثبّت عندك فقط (لا روابط غير مرخصة).\n• مواقيت الصلاة الجعفرية: تُحسب على التلفزيون بدون إنترنت (جعفري – ليوة قم، أو جيوفيزياء طهران؛ المغرب بزاوية 4° مو الغروب)، الصلاة القادمة والوقت المتبقي، عرض الظهرين والعشاءين، ضبط الدقائق، تنبيه أو أذان (ملف adhan.mp3 تضيفه أنت).\n• تطبيقاتي المفضلة: ت",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-08T11:09:56Z",
+   "version": "v0.1.0",
+   "releaseName": "IBRA TV Tuner + IBRA HOME v0.1.0",
+   "releaseNotes": "IBRA TV Tuner + IBRA HOME v0.1.0 (تجريبي / pre-release)\n\nPortable: download IbraTvTuner-win-x64-portable.zip, unzip, run IbraTvTuner.exe (Windows 10/11 x64, no install, no admin).\nThe launcher and self-test APKs are inside the EXE; they are attached here too.\n\nالتحديث التلقائي / Automatic updates\n• التلفزيون (IBRA TV HOME): يفحص مرتين باليوم؛ «تلقائي» ينزّل التحديث ويسألك «تحديث الآن» (أندرويد يطلب تأكيد). من الإعدادات ← التحديثات.\n• الموبايل (المثبّت): يطلع كارت «تحديث جديد» أعلى الشاشة، وتحديث المثبّت يجيب معه أحدث واجهة للتلفزيون. ويبيّن نسخة الواجهة الموجودة على التلفزيون.\n• الحاسبة: يفحص عند التشغيل؛ يسألك، ينزّل، يتأكد من البصمة (SHA-256)، يتسكر ويرجع يفتح بالنسخة الجديدة. زر «تحقق من التحديثات» وخيار «تحديث تلقائي» بالشريط الجانبي.\n• كل التحديثات من صفحة الإصدارات هذه فقط (update.json)، ويتحقق التطبيق من البصمة ومفتاح التوقيع قبل التثبيت.\n\nالستايلات / Styles (IBRA TV HOME)\n• 12 ستايل جاهز: IBRA الزجاجي، سينما الليل، ذهبي فاخر، بسيط وواضح (للكبار)، مترو ملوّن، نيون ألعاب، أبيض هادئ، محيط، زمردي، غروب، وردي ناعم، ورقي فاتح.\n• أو ركّب ستايلك: التخطيط (كلاسيكي / سينمائي بخلفية الفلم كاملة / بسيط بساعة كبيرة)، الحواف (دائرية / ناعمة / حادة / كبسولة)، المربعات (زجاج / صلبة / نيون / بدون خلفية)، التحديد (تكبير / توهج / إطار / رفع)، الأيقونات (بانر / دائرية / مربعة / ملوّنة بلون التطبيق)، الخط (النظام / Cairo / Tajawal / Almarai / Reem Kufi)، و12 لون.\n\nالجديد / What's in it\n• إضافة جهاز: IP + منفذ، Wireless debugging (منفذ اقتران منفصل عن منفذ الاتصال)، USB، اكتشاف بالشبكة.\n• جرد التطبيقات مع تصنيف محمية / قابلة للمراجعة / غير معروفة + توصيات لـ427 موديل (من CleanYourTV، MIT).\n• تعطيل افتراضي قابل للإرجاع، مراجعة قبل التنفيذ، تحقق بعد كل خطوة، سجل محلي واسترجاع.\n• واجهة IBRA للتلفزيون (Android 5+) مع معاينة بالبرنامج، ورجوع للشكل القديم بزر واحد.\n• قياس وقت فتح الواجهة/التطبيق قبل وبعد.\n• واجهة عربية RTL وإنجليزية.\n• IBRA HOME على التلفزيون: بطاقات الطقس ومباريات اليوم والحلقات الجديدة، وصف تطبيقات عراقية.\n• ibra-home-installer.apk — مثبّت من الموبايل: يثبّت IBRA HOME على التلفزيون عبر الواي فاي (ADB منفذ 5555) بدون حاسبة، يحفظ الواجهة الأصلية ويرجّعها بزر.\n\nTested / ما تم اختباره\n• ✅ 27 automated core tests on Linux and Windows runners (fake in-memory TV).\n• ✅ Phone installer end-to-end against a fake TV adbd (RSA prompt once, byte-exact push, set Home, Google-TV-style fallback, restore + remove).\n• ✅ APKs build, sign and verify; EXE builds with the icon at 16/32/256 px.\n• ❌ Not yet tested on an emulator or a real TV/box. All Android TV features show as *Untested* in the app until a hardware run is recorded in docs/TESTING.md.\n\nLimits / القيود\n• Samsung Tizen, LG webOS, VIDAA, Roku: not supported (no ADB).\n• Phone installer: ADB over network (port 5555) only; Android 11+ *Wireless debugging* pairing (TLS) is not supported yet — use the Windows app for those.\n• Fire TV: Home cannot be replaced (Fire OS restriction); inventory/disable only.\n• ADB is not bundled (Google licence); the app finds it or downloads Google's official Platform-Tools after y",
+   "releasedAt": "2026-11-07T10:34:32Z",
+   "platforms": [
+    "android",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-tv-tuner.png?v=723680888",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-tv-tuner/main/assets/icon/ibra-tv-tuner-1024.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-tv-tuner/main/android/installer/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-tv-tuner/main/assets/icon/ibra-tv-tuner-1024.png"
+    ],
+    "about": "تخصيص واجهة التلفزيون الذكي والـTV Box وإدارة التطبيقات الزائدة من الحاسبة عبر الشبكة المحلية.\nCustomise smart-TV and TV-box home screens and manage bloat from your Windows PC over the local network.\n\n> الحالة / Status: v0.1.0 — first build. Core logic is covered by automated tests; nothing has been run on a real TV yet (see docs/TESTING.md).\n\nبالعربي\n\nشنو يسوي\n• الأجهزة: إضافة جهاز بالـIP والمنفذ، أو Wireless debugging (منفذ اقتران + رمز، ومنفذ اتصال منفصل)، أو USB، أو اكتشاف بالشبكة. الشاشة والبوكس جهازين مستقلين، وكل تعديل يبيّن اسم الجهاز المستهدف.\n• المظهر: معاينة داخل البرنامج (خلفية، مفضلة، ترتيب البلاطات، أعمدة، ألوان)، ثم: تثبيت واجهة IBRA ← إرسال الشكل ← فتحها للتجربة ← تعيينها رئيسية.\n• واجهة IBRA TV HOME على التلفزيون (1920×1080، تتكيف مع 720p و4K): تصميم زجاجي (Glassmorphism) عربي RTL أو إنجليزي، شريط جانبي (الرئيسية، بحث، تلفزيون، كل التطبيقات، إعدادات)، ثلاث بطاقات علوية:\n• الساعة والطقس: ساعة كبيرة، التاريخ الميلادي (بأسماء الأشهر العراقية) والهجري (أم القرى + تصحيح يدوي)، الحرارة والحالة، المدينة (قائمة مدن عراقية، بحث عن أي مدينة، أو موقع الجهاز)، توقعات 7 أيام.\n• مركز الترفيه: قائمة منسدلة — المسلسلات الجديدة، الأفلام الجديدة، الأكثر مشاهدة، الأنمي، البرامج التلفزيونية، المفضلة، متابعة المشاهدة، مباريات اليوم. بوستر كبير + شريط بوسترات، تفاصيل وزر «شغّل عبر» يفتح تطبيق مثبّت عندك فقط (لا روابط غير مرخصة).\n• مواقيت الصلاة الجعفرية: تُحسب على التلفزيون بدون إنترنت (جعفري – ليوة قم، أو جيوفيزياء طهران؛ المغرب بزاوية 4° مو الغروب)، الصلاة القادمة والوقت المتبقي، عرض الظهرين والعشاءين، ضبط الدقائق، تنبيه أو أذان (ملف adhan.mp3 تضيفه أنت).\n• تطبيقاتي المفضلة: ت",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-tv-tuner/main/"
+   },
+   "apks": [
+    {
+     "name": "ibra-home-installer.apk",
+     "url": "https://github.com/ibrata2/ibra-tv-tuner/releases/download/v0.1.0/ibra-home-installer.apk",
+     "size": 586595,
+     "abi": "universal",
+     "id": 723680888
+    },
+    {
+     "name": "ibra-tv-launcher.apk",
+     "url": "https://github.com/ibrata2/ibra-tv-tuner/releases/download/v0.1.0/ibra-tv-launcher.apk",
+     "size": 516656,
+     "abi": "universal",
+     "id": 723680881
+    },
+    {
+     "name": "ibra-tv-testapp.apk",
+     "url": "https://github.com/ibrata2/ibra-tv-tuner/releases/download/v0.1.0/ibra-tv-testapp.apk",
+     "size": 66415,
+     "abi": "universal",
+     "id": 723680889
+    }
+   ],
+   "size": 586595,
+   "package": "tv.ibra.home.installer",
+   "versionCode": 14,
+   "versionName": "1.0.14",
+   "label": "IBRA TV HOME Installer",
+   "minSdk": 21,
+   "_apkIcon": "icons/ibra-tv-tuner.png",
+   "_apkId": 723680888
+  },
+  {
+   "repo": "ibra-net",
+   "kind": "other",
+   "name": "IBRA NET",
+   "description": "",
+   "about": "برنامج ويندوز يجمع كل مصادر الإنترنت (واي فاي + موبايل USB + كيبل) على حاسبة وحدة ويوزع الاتصالات عليهم بنفس الوقت.\n\n• دمج للمتصفح و IDM والتورنت (بروكسي محلي يطلّع كل اتصال من خط)\n• تحميل سريع يقسم الملف الواحد على كل الخطوط\n• فحص سرعة لكل خط وللمجموع\n• تحويل تلقائي إذا خط فصل\n• مواقع تبقى على خط واحد (انستا، فيسبوك، البنوك)\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/ — https://t.me/ibraprogram",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-08T06:59:02Z",
+   "version": "v1.0.1",
+   "releaseName": "IBRA NET 1.0.1",
+   "releaseNotes": "IBRA NET 1.0.1 — اجمع كل خطوط الإنترنت (واي فاي + موبايل + كيبل) بحاسبة وحدة.\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-12-08T06:59:03Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-net/main/web/icon.png",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-net/main/web/icon.png",
+    "shots": [],
+    "about": "برنامج ويندوز يجمع كل مصادر الإنترنت (واي فاي + موبايل USB + كيبل) على حاسبة وحدة ويوزع الاتصالات عليهم بنفس الوقت.\n\n• دمج للمتصفح و IDM والتورنت (بروكسي محلي يطلّع كل اتصال من خط)\n• تحميل سريع يقسم الملف الواحد على كل الخطوط\n• فحص سرعة لكل خط وللمجموع\n• تحويل تلقائي إذا خط فصل\n• مواقع تبقى على خط واحد (انستا، فيسبوك، البنوك)\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/ — https://t.me/ibraprogram",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-net/main/"
+   }
+  },
+  {
+   "repo": "ibra-phone",
+   "kind": "other",
+   "name": "IBRA PHONE",
+   "description": "",
+   "about": "منصة على الويندوز لتشغيل تطبيقات وألعاب الأندرويد، وفحص تطبيقات الآيفون (IPA) قبل تنصيبها، وتشغيل ألعاب الآيفون الكلاسيكية.\n\nالأندرويد\n• جهاز أندرويد 14 كامل مع متجر Google Play (المحاكي الرسمي من Google، ينزل تلقائياً أول مرة بدون Java).\n• تنصيب APK و XAPK و APKS مع ملفات OBB للألعاب، بالسحب والإفلات.\n• تشغيل وإيقاف وحذف التطبيقات، لقطة شاشة، إرسال ملفات للجهاز.\n• ربط BlueStacks أو LDPlayer أو موبايل حقيقي عبر ADB.\n\nالآيفون\n• فحص IPA: التشفير، المعالج، أقل iOS، الصلاحيات، البروفايل والشهادات وتاريخ انتهائها، المكتبات والإضافات، صور التطبيق.\n• حكم واضح: جاهز للتوقيع / تنبيهات / مشاكل.\n• معاينة على شاشة آيفون.\n• تشغيل فعلي لألعاب الآيفون القديمة (32-bit، لحد iOS 4) عبر touchHLE.\n\n> تطبيقات الآيفون الحديثة ما ممكن تشتغل على الويندوز بأي برنامج، لأنها مبنية على نظام iOS ومشفّرة لأجهزة أبل.\n\nالتحميل\nمن صفحة Releases: IBRA-PHONE-Setup للتنصيب أو IBRA-PHONE-Portable بدون تنصيب.\n\nالمتطلبات: ويندوز 10/11 64-bit، تفعيل Virtualization من البايوس و Windows Hypervisor Platform.\n\nبرمجة وتطوير ابراهيم الخزرجي — موقع برامجي · تليكرام · تيك توك ibraprogram",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-06T11:22:15Z",
+   "version": "v1.0.0",
+   "releaseName": "1.0.0",
+   "releaseNotes": "",
+   "releasedAt": "2026-12-06T11:22:15Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-phone/main/build/icon.png",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-phone/main/build/icon.png",
+    "shots": [],
+    "about": "منصة على الويندوز لتشغيل تطبيقات وألعاب الأندرويد، وفحص تطبيقات الآيفون (IPA) قبل تنصيبها، وتشغيل ألعاب الآيفون الكلاسيكية.\n\nالأندرويد\n• جهاز أندرويد 14 كامل مع متجر Google Play (المحاكي الرسمي من Google، ينزل تلقائياً أول مرة بدون Java).\n• تنصيب APK و XAPK و APKS مع ملفات OBB للألعاب، بالسحب والإفلات.\n• تشغيل وإيقاف وحذف التطبيقات، لقطة شاشة، إرسال ملفات للجهاز.\n• ربط BlueStacks أو LDPlayer أو موبايل حقيقي عبر ADB.\n\nالآيفون\n• فحص IPA: التشفير، المعالج، أقل iOS، الصلاحيات، البروفايل والشهادات وتاريخ انتهائها، المكتبات والإضافات، صور التطبيق.\n• حكم واضح: جاهز للتوقيع / تنبيهات / مشاكل.\n• معاينة على شاشة آيفون.\n• تشغيل فعلي لألعاب الآيفون القديمة (32-bit، لحد iOS 4) عبر touchHLE.\n\n> تطبيقات الآيفون الحديثة ما ممكن تشتغل على الويندوز بأي برنامج، لأنها مبنية على نظام iOS ومشفّرة لأجهزة أبل.\n\nالتحميل\nمن صفحة Releases: IBRA-PHONE-Setup للتنصيب أو IBRA-PHONE-Portable بدون تنصيب.\n\nالمتطلبات: ويندوز 10/11 64-bit، تفعيل Virtualization من البايوس و Windows Hypervisor Platform.\n\nبرمجة وتطوير ابراهيم الخزرجي — موقع برامجي · تليكرام · تيك توك ibraprogram",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-phone/main/"
+   }
+  },
+  {
+   "repo": "ibra-attendance",
+   "kind": "other",
+   "name": "IBRA ATTENDANCE",
+   "description": "",
+   "about": "برنامج حضور وانصراف الموظفين ببصمة الوجه، للمحلات والشركات اللي عندها فرع واحد أو أكثر.\n\nفكرة البرنامج\nالموظف يكتب الكود مالته على الحاسبة، والبرنامج يفتح الكاميرا ويتأكد من وجهه قبل ما يسجل الحضور أو الانصراف. البرنامج يحسب التأخير والغياب والانصراف المبكر، ويطلع الراتب الصافي لكل موظف آخر الشهر.\n\nالأجزاء\n• برنامج الحاسبة (ويندوز): البصمة، والموظفين، والورديات، والخصومات، والتقارير، وتصدير Excel. يشتغل حتى بدون إنترنت ويرفع التسجيلات من يرجع النت.\n• تطبيق المدير (ايفون): يعرض السجل المباشر مع صور الوجوه والفرع والوقت، ولوحة اليوم، والرواتب، ويطلع إشعار بكل بصمة.\n\nالفائدة\nينهي التلاعب بالبصمة (البصمة عن غيرك أو بصورة)، ويوفر على صاحب المحل حساب الرواتب والخصومات يدوياً، ويخليه يتابع كل فروعه من الموبايل.\n\nبرمجة وتطوير ابراهيم الخزرجي\n🌐 https://ibraprogram.netlify.app/ — ✈️ https://t.me/ibraprogram — 🎵 TikTok: ibraprogram",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-06T09:18:16Z",
+   "version": "v1.3.1",
+   "releaseName": "بصمة IBRA v1.3.1",
+   "releaseNotes": "بصمة IBRA — حضور وانصراف الموظفين ببصمة الوجه\n• IBRA-Attendance-v*.zip برنامج الحاسبة (ويندوز) مع ملف الترحيب وتعليمات التنصيب — للمستخدمين\n• IBRA-Attendance-Setup-*.exe ملف التنصيب نفسه (يستخدمه التحديث الداخلي)\n• IBRA-Attendance-Manager.ipa تطبيق المدير للايفون (يتوقع على الجهاز)\n• تفعيل المايكروفون بضغطة إذا كان الويندوز مانعه (أو فتح صفحة الإعدادات مباشرة مع الشرح)\n• واجهة البصمة الجديدة: صور حضور اليوم (حاضر/غائب) + دردشة بين الحاسبات المربوطة (كتابة وصوت بالضغط والتحدث، تشغيل تلقائي، تنمسح بعد 3 أيام)\n• ملف تحميل ZIP بيه ترحيب ومعلومات المطور وتعليمات التنصيب ورابط طلب التطبيقات\n• تثبيت التحديث بدون كلمة مرور الأدمن\n• 4 تسجيلات صوتية جاهزة للتنبيهات + اختيار صوت مختلف لكل نوع إشعار\n• اختيار صوت التنبيه من ملفات الحاسبة (للتنبيه الكبير والإشعار الصغير) مع مستوى الصوت\n• تذكير الحضور يتكرر كل 10 دقائق خلال وقت السماح لين يبصم الموظف\n• تذكير الحضور يطلع ببداية الدوام بالضبط (تنبيه كبير) + إشعارات صغيرة جنب الساعة مضمونة الظهور\n• إصلاح حفظ ملف Excel بالويندوز\n• استرجاع النسخة الاحتياطية يرجّع كل شي: الإعدادات وربط السحابة واسم الفرع والحاسبة\n• انصراف تلقائي إذا نسي الموظف البصمة (حتى لو انطفت الحاسبة) + إشعار للمدير بالايفون\n• تحديث داخلي: من قسم \"حول\" يفحص ويحمّل ويثبّت الإصدار الجديد بموافقة المستخدم\n• بصمة وجه دقيقة: 3 لقطات متتالية + رفض الوجه إذا كان أقرب لموظف ثاني\n• زر تجربة البصمة للأدمن مع نسبة التطابق\n• تذكير الحضور: إشعار ببداية الدوام وتنبيه كبير بعد وقت السماح",
+   "releasedAt": "2026-12-06T09:18:17Z",
+   "platforms": [
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-attendance/main/app/icon.png",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-attendance/main/app/icon.png",
+    "shots": [],
+    "about": "برنامج حضور وانصراف الموظفين ببصمة الوجه، للمحلات والشركات اللي عندها فرع واحد أو أكثر.\n\nفكرة البرنامج\nالموظف يكتب الكود مالته على الحاسبة، والبرنامج يفتح الكاميرا ويتأكد من وجهه قبل ما يسجل الحضور أو الانصراف. البرنامج يحسب التأخير والغياب والانصراف المبكر، ويطلع الراتب الصافي لكل موظف آخر الشهر.\n\nالأجزاء\n• برنامج الحاسبة (ويندوز): البصمة، والموظفين، والورديات، والخصومات، والتقارير، وتصدير Excel. يشتغل حتى بدون إنترنت ويرفع التسجيلات من يرجع النت.\n• تطبيق المدير (ايفون): يعرض السجل المباشر مع صور الوجوه والفرع والوقت، ولوحة اليوم، والرواتب، ويطلع إشعار بكل بصمة.\n\nالفائدة\nينهي التلاعب بالبصمة (البصمة عن غيرك أو بصورة)، ويوفر على صاحب المحل حساب الرواتب والخصومات يدوياً، ويخليه يتابع كل فروعه من الموبايل.\n\nبرمجة وتطوير ابراهيم الخزرجي\n🌐 https://ibraprogram.netlify.app/ — ✈️ https://t.me/ibraprogram — 🎵 TikTok: ibraprogram",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-attendance/main/"
+   }
+  },
+  {
+   "repo": "ibra-humanvsAI",
+   "kind": "other",
+   "name": "IBRA HUMANVSAI",
+   "description": "",
+   "about": "كاشف نصوص الذكاء الاصطناعي وتحويلها لأسلوب بشري.\n\nالمميزات\n• فحص أي بحث أو تقرير أو قصة وإعطاء نسبة كتابته بالذكاء الاصطناعي\n• تخمين البرنامج المستخدم (ChatGPT، Gemini، Claude، DeepSeek...)\n• إزالة الرموز المخفية وآثار روابط واقتباسات برامج الذكاء\n• إعادة كتابة النص بأسلوب بشري (فصحى بسيطة، أكاديمية، أو عراقي خفيف)\n• كتابة بحث أو تقرير أو قصة جديدة من موضوع\n• يقرأ Word و Excel و PDF و PowerPoint و txt والصور والروابط، بدون حد للطول\n\n> النتيجة تقدير مبني على أسلوب الكتابة، وليست دليلاً قاطعاً.\n\nالتشغيل\nنزّل المثبّت من صفحة الإصدارات وشغّله. التطبيق يشتغل على محرك ذكاء مجاني بدون أي إعداد، ويقدر يستخدم مفتاح Google Gemini المجاني لنتائج أسرع وأدق.\n\nحول\nبرمجة وتطوير ابراهيم الخزرجي\n• موقع التطبيقات: https://ibraprogram.netlify.app/\n• تليكرام: https://t.me/ibraprogram\n• تيك توك: ibraprogram",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-05T15:07:41Z",
+   "version": "v2.0.0",
+   "releaseName": "IBRA HUMAN v2.0.0",
+   "releaseNotes": "🧠 IBRA HUMAN — كاشف ومحوّل نصوص الذكاء الاصطناعي\n\n✅ يفحص أي بحث أو تقرير أو قصة ويعطيك نسبة كتابته بالذكاء الاصطناعي\n✅ يخمّن البرنامج المستخدم (ChatGPT، Gemini، Claude، DeepSeek...)\n✅ يزيل العلامات والرموز المخفية اللي تتركها برامج الذكاء\n✅ يعيد كتابة النص بأسلوب بشري طبيعي بالفصحى أو العراقي\n✅ يكتب لك بحث أو تقرير أو قصة جديدة من موضوع بس\n✅ يقرأ Word و Excel و PDF و PowerPoint و txt والصور والروابط\n✅ بدون حد لعدد الكلمات أو الحروف\n✅ برنامج ويندوز يشتغل مجاناً بدون أي إعداد\n\nبرمجة وتطوير ابراهيم الخزرجي\n🌐 https://ibraprogram.netlify.app/\n📢 https://t.me/ibraprogram\n🎵 تيك توك: ibraprogram",
+   "releasedAt": "2026-12-05T15:07:41Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-humanvsAI/main/build/icon.png",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-humanvsAI/main/build/icon.png",
+    "shots": [],
+    "about": "كاشف نصوص الذكاء الاصطناعي وتحويلها لأسلوب بشري.\n\nالمميزات\n• فحص أي بحث أو تقرير أو قصة وإعطاء نسبة كتابته بالذكاء الاصطناعي\n• تخمين البرنامج المستخدم (ChatGPT، Gemini، Claude، DeepSeek...)\n• إزالة الرموز المخفية وآثار روابط واقتباسات برامج الذكاء\n• إعادة كتابة النص بأسلوب بشري (فصحى بسيطة، أكاديمية، أو عراقي خفيف)\n• كتابة بحث أو تقرير أو قصة جديدة من موضوع\n• يقرأ Word و Excel و PDF و PowerPoint و txt والصور والروابط، بدون حد للطول\n\n> النتيجة تقدير مبني على أسلوب الكتابة، وليست دليلاً قاطعاً.\n\nالتشغيل\nنزّل المثبّت من صفحة الإصدارات وشغّله. التطبيق يشتغل على محرك ذكاء مجاني بدون أي إعداد، ويقدر يستخدم مفتاح Google Gemini المجاني لنتائج أسرع وأدق.\n\nحول\nبرمجة وتطوير ابراهيم الخزرجي\n• موقع التطبيقات: https://ibraprogram.netlify.app/\n• تليكرام: https://t.me/ibraprogram\n• تيك توك: ibraprogram",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-humanvsAI/main/"
+   }
+  },
+  {
+   "repo": "ibra-penguins",
+   "kind": "other",
+   "name": "IBRA PENGUINS",
+   "description": "",
+   "about": "لعبة ألغاز للبطاريق بدقة 1920×1080 مستوحاة من ألعاب الطفولة القديمة.\nالبطاريق تمشي وحدها، وأنت تسحب الأدوات إلى المرحلة حتى توصل العدد المطلوب منها لباب الخروج.\n\nتصميم وتطوير: إبراهيم الخزرجي · t.me/ibraprogram · TikTok @ibraprogram\n\nالمحتوى\n\n• 25 مرحلة في 5 مناطق: بركة البطاريق ❄️، غابة المايا 🌴، سهول الأسود 🏜️، كهوف الخفافيش 🦇، تحدي الليل 🌙\n• القصة: صديق البطاريق «ثلجي» ضايع داخل حديقة الحيوانات، ونلقاه بنهاية كهوف الخفافيش\n• 5 أدوات: مدفع (بزاوية وقوة تختارها)، نابض، جسر خشب، مروحة رفع، لافتة اتجاه\n• عملات تُجمع، 3 نجوم لكل مرحلة، وقت مطلوب للتغلب عليه، تلميح يبيّن مكان الأداة\n• 4 ملفات لاعبين، خريطة الحديقة، متجر هدايا (قبعات وأزياء للبطاريق)، موسيقى ومؤثرات مولّدة بالكود\n• محرر مراحل داخل اللعبة + تحميل مراحل إضافية من ملفات JSON\n• عربي / English، ملء الشاشة (F11)\n\nالتحكم",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-05T08:13:00Z",
+   "version": "v1.1.1",
+   "releaseName": "IBRA PENGUINS v1.1.1",
+   "releaseNotes": "IBRA PENGUINS v1.1.1\nبرمجة وتطوير إبراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-12-05T08:13:00Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-penguins/main/build/icon.png",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-penguins/main/build/icon.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-penguins/main/build/icon.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-penguins/main/build/icon.png"
+    ],
+    "about": "لعبة ألغاز للبطاريق بدقة 1920×1080 مستوحاة من ألعاب الطفولة القديمة.\nالبطاريق تمشي وحدها، وأنت تسحب الأدوات إلى المرحلة حتى توصل العدد المطلوب منها لباب الخروج.\n\nتصميم وتطوير: إبراهيم الخزرجي · t.me/ibraprogram · TikTok @ibraprogram\n\nالمحتوى\n\n• 25 مرحلة في 5 مناطق: بركة البطاريق ❄️، غابة المايا 🌴، سهول الأسود 🏜️، كهوف الخفافيش 🦇، تحدي الليل 🌙\n• القصة: صديق البطاريق «ثلجي» ضايع داخل حديقة الحيوانات، ونلقاه بنهاية كهوف الخفافيش\n• 5 أدوات: مدفع (بزاوية وقوة تختارها)، نابض، جسر خشب، مروحة رفع، لافتة اتجاه\n• عملات تُجمع، 3 نجوم لكل مرحلة، وقت مطلوب للتغلب عليه، تلميح يبيّن مكان الأداة\n• 4 ملفات لاعبين، خريطة الحديقة، متجر هدايا (قبعات وأزياء للبطاريق)، موسيقى ومؤثرات مولّدة بالكود\n• محرر مراحل داخل اللعبة + تحميل مراحل إضافية من ملفات JSON\n• عربي / English، ملء الشاشة (F11)\n\nالتحكم",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-penguins/main/"
+   }
+  },
+  {
+   "repo": "ibra-mind",
+   "kind": "other",
+   "name": "IBRA MIND",
+   "description": "",
+   "about": "استوديو الخرائط الذهنية والتفكير البصري — مجاني بالكامل لويندوز\n\nبرمجة وتطوير ابراهيم الخزرجي\nموقع برامجي: https://ibraprogram.netlify.app/ · تيليكرام: https://t.me/ibraprogram · تيك توك: ibraprogram\n\nشنو يسوي\n\n• خريطة بالذكاء الاصطناعي: تكتب موضوع (أو ترفع PDF / Word / صورة / صوت / نص فيديو يوتيوب / رابط موقع) ← يطلع مخطط نقاط تعدّله ← تنبني الخريطة قدامك مستوى بعد مستوى.\n• يشتغل مجاناً بدون مفتاح (خدمة Pollinations المجانية)، أو بمفتاحك المجاني من Google Gemini / Groq، أو OpenAI / Claude / OpenRouter / رابط مخصص مثل Ollama.\n• محرر خرائط كامل: عقدة فرعية (Tab)، شقيقة (Enter)، أب (Shift+Tab)، ملخّص، حدّ، علاقة، نسخ التنسيق، صور، ملاحظات غنية، روابط، أيقونات، وسوم، معادلات، مهام بتاريخ وأولوية، عقد عائمة.\n• 10 تخطيطات (ذهنية، منطقية يمين/يسار، تنظيمية، شجرة، خطوط زمنية، هيكل السمكة) و12 سمة (IBRA أحمر، داكن، زجاجي، أسود وذهبي…)، أشكال العقد، ألوان، حدود، خطوط، فروع بألوان قوس قزح.\n• المخطط التفصيلي (Outline) متزامن مع الخريطة، أو الاثنين جنب بعض.\n• عرض تقديمي خطوة خطوة بدون ما تتكسر الحروف العربية.\n• أدوات AI على العقدة: أفكار، أسئلة، توسيع، خطوات، إيجابيات وسلبيات، أمثلة — ومولّد اختبار وبطاقات تعليمية ودردشة تعرف خريطتك.\n• محرر مخططات انسيابية (Mermaid) مع قوالب وتوليد بالذكاء الاصطناعي.\n• تصدير بكل الصيغ مجاناً: PNG، PNG شفاف، JPG، SVG، PDF، Word، Markdown، TXT، XMind، OPML، ملف .ibmind، طباعة.\n• استيراد: XMind، FreeMind، OPML، Markdown، TXT، JSON، Word (حسب العناوين).\n• ملفاتك على حاسبتك: بدون حساب، بدون حد للملفات أو العقد. مجلدات، مفضلة، قمامة، بحث بكل النصوص، نسخ احتياطية تلقائية وتاريخ إصدارات، نسخة احتياطية zip لكل المكتبة.\n• لغتين: عربي و English — تختار اللغة أول",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-05T08:11:33Z",
+   "version": "v1.1.0",
+   "releaseName": "IBRA MIND 1.1.0",
+   "releaseNotes": "IBRA MIND 1.1.0 — استوديو الخرائط الذهنية والتفكير البصري. مجاني بالكامل لويندوز 10/11 (64-bit).",
+   "releasedAt": "2026-11-28T16:43:25Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": null,
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": null,
+    "shots": [],
+    "about": "استوديو الخرائط الذهنية والتفكير البصري — مجاني بالكامل لويندوز\n\nبرمجة وتطوير ابراهيم الخزرجي\nموقع برامجي: https://ibraprogram.netlify.app/ · تيليكرام: https://t.me/ibraprogram · تيك توك: ibraprogram\n\nشنو يسوي\n\n• خريطة بالذكاء الاصطناعي: تكتب موضوع (أو ترفع PDF / Word / صورة / صوت / نص فيديو يوتيوب / رابط موقع) ← يطلع مخطط نقاط تعدّله ← تنبني الخريطة قدامك مستوى بعد مستوى.\n• يشتغل مجاناً بدون مفتاح (خدمة Pollinations المجانية)، أو بمفتاحك المجاني من Google Gemini / Groq، أو OpenAI / Claude / OpenRouter / رابط مخصص مثل Ollama.\n• محرر خرائط كامل: عقدة فرعية (Tab)، شقيقة (Enter)، أب (Shift+Tab)، ملخّص، حدّ، علاقة، نسخ التنسيق، صور، ملاحظات غنية، روابط، أيقونات، وسوم، معادلات، مهام بتاريخ وأولوية، عقد عائمة.\n• 10 تخطيطات (ذهنية، منطقية يمين/يسار، تنظيمية، شجرة، خطوط زمنية، هيكل السمكة) و12 سمة (IBRA أحمر، داكن، زجاجي، أسود وذهبي…)، أشكال العقد، ألوان، حدود، خطوط، فروع بألوان قوس قزح.\n• المخطط التفصيلي (Outline) متزامن مع الخريطة، أو الاثنين جنب بعض.\n• عرض تقديمي خطوة خطوة بدون ما تتكسر الحروف العربية.\n• أدوات AI على العقدة: أفكار، أسئلة، توسيع، خطوات، إيجابيات وسلبيات، أمثلة — ومولّد اختبار وبطاقات تعليمية ودردشة تعرف خريطتك.\n• محرر مخططات انسيابية (Mermaid) مع قوالب وتوليد بالذكاء الاصطناعي.\n• تصدير بكل الصيغ مجاناً: PNG، PNG شفاف، JPG، SVG، PDF، Word، Markdown، TXT، XMind، OPML، ملف .ibmind، طباعة.\n• استيراد: XMind، FreeMind، OPML، Markdown، TXT، JSON، Word (حسب العناوين).\n• ملفاتك على حاسبتك: بدون حساب، بدون حد للملفات أو العقد. مجلدات، مفضلة، قمامة، بحث بكل النصوص، نسخ احتياطية تلقائية وتاريخ إصدارات، نسخة احتياطية zip لكل المكتبة.\n• لغتين: عربي و English — تختار اللغة أول",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-mind/main/"
+   }
+  },
+  {
+   "repo": "ibra-drive-check",
+   "kind": "other",
+   "name": "IBRA DRIVE CHECK",
+   "description": "",
+   "about": "نظام احترافي لفحص وحدات التخزين وكشف السعات المزيفة — ويندوز 10 / 11 (64-bit)\n\nبرنامج مجاني بالكامل، يعمل بدون إنترنت، بدون حساب أو اشتراك أو مفتاح تفعيل.\nبرمجة وتطوير ابراهيم الخزرجي — ibraprogram.netlify.app · Telegram · TikTok: ibraprogram\n\nماذا يفعل؟\n\nكيف يكشف السعة المزيفة؟\n\n1. يقرأ المحتوى الأصلي لكل منطقة ويحفظه في سجل استعادة على قرص النظام قبل أي كتابة.\n2. يكتب في كل منطقة كتلة 4KB فريدة: معرّف جلسة عشوائي + رقم الكتلة + العنوان + SHA-256 للبيانات.\n3. الكتابة من أعلى السعة إلى أسفلها، والعينات على شبكة بخطوة قوة للعدد 2 — الذاكرة المزيفة تلتف عادةً بحجم قوة للعدد 2، فكل عينة فوق الحجم الحقيقي تقع بالضبط على عينة أدنى منها، ويُكتشف الالتفاف بشكل مؤكد وليس بالصدفة، ويُحسب الحجم الحقيقي من مسافة الالتفاف.\n4. بعد انتهاء كل الكتابات يقرأ الجميع ويتحقق: مطابق ✓ / بيانات منطقة أخرى (التفاف) / أصفار أو FF (منطقة وهمية) / Hash غير مطابق (تلف) / خطأ قراءة أو كتابة.\n5. يعيد البيانات الأصلية ويتحقق منها بايت بايت، ثم يحذف سجل الاستعادة.\n6. لا يصدر حكم \"مزيف\" من عينة واحدة: يحتاج نمط \"سليم ثم تالف حتى النهاية\" بمنطقتين على الأقل، أو دليل التفاف صريح. ويميز بين السعة المقدرة والسعة المتحقق منها بالكامل.\n\nالحماية\n\n• الكتابة المباشرة مسموحة فقط على وحدات USB/SD الخارجية، أو قرص داخلي جديد غير مهيأ (بدون أقسام).\n• ممنوع على قرص النظام، وعلى أي قرص فيه أقسام ويندوز أو استعادة (MSR / Recovery).\n• التحقق من هوية القرص (الموديل + الرقم التسلسلي + الحجم) قبل أي كتابة، وقفل وفصل الأقسام أثناء الفحص.\n• موافقة صريحة قبل أي كتابة، وكتابة حجم الوحدة للتأكيد قبل الفحص المدمر. لا تهيئة ولا إصلاح تلقائي.\n• إلغاء آمن في أي لحظة (تُعاد البيانات الأصلية)، وإغلاق البرنامج أثناء الفحص ينتظر الإعادة.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-26T08:44:17Z",
+   "version": "v1.2.0",
+   "releaseName": "IBRA DRIVE CHECK 1.2.0",
+   "releaseNotes": "IBRA DRIVE CHECK 1.2.0\n\nترتيب جديد وبسيط: البرنامج صار 7 أقسام واضحة (الرئيسية، الفحص، الصحة، الإصلاح والاستعادة، الحماية والأمان، السجل والتقارير، الإعدادات)، وكل قسم فيه تبويبات، مع مهام سريعة بالرئيسية.\n\nالجديد:\n• الحماية من الفيروسات: كشف فيروس الاختصارات و autorun.inf والسكربتات المخفية، عزلها بأمان، وإرجاع الملفات المخفية، وتحصين الفلاشة.\n• قفل الكتابة: قفل فلاشة معينة (قراءة فقط)، أو منع الكتابة على كل فلاشات USB بالحاسبة.\n• المسح الكامل قبل البيع: كتابة فوق كل الوحدة (مرة أو 3 مرات) مع التحقق، وأمر المسح الداخلي لأقراص NVMe عند توفره.\n• المراقبة بالخلفية: أيقونة بجانب الساعة تراقب الحرارة والصحة وتنبهك، مع خيار التشغيل مع ويندوز.\n• عمر الـ SSD: تقدير العمر المتبقي بالسنوات حسب الاستهلاك والتحمل المعلن (TBW).\n• اختبار التحمل الطويل: كتابة وقراءة لساعات يكشف الأقراص التي تعطل بعد أيام.\n• مقارنة الموديل: سرعتك الفعلية مقابل سرعة الشركة لنفس الموديل مع تفسير الفرق.\n• نسخ القرص: صورة كاملة VHD أو IMG (تتخطى القطاعات التالفة) وإرجاعها.\n• فحص الملفات التالفة: صور وفيديو ومستندات وملفات مضغوطة، ويكشف الملفات التي صارت أصفاراً.\n• فلاشة لا تفتح / تطلب تهيئة: يبحث عن نظام الملفات المفقود ويستعيد ملفاتك قبل التهيئة، ويصلح قطاع الإقلاع من النسخة الاحتياطية.\n• الإخراج الآمن الذكي: يكشف أي برنامج أو نافذة تمسك الفلاشة.\n\n• IBRA-DRIVE-CHECK-Portable-1.2.0.exe — 66.6 MB — SHA-256: 143faf25a108eae8c6f0fe28d5efd09d904079742c7a86727c8859113529197a\n• IBRA-DRIVE-CHECK-Setup-1.2.0.exe — 60.4 MB — SHA-256: fee39aa5e6e520809aaa95ee95c9ca2d2d280a0f487f59836c5d823c5862fd40\n\nWindows 10 / 11 (64-bit) — مجاني، يعمل بدون إنترنت.\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-11-26T08:44:18Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-drive-check/main/assets/icon.png",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-drive-check/main/assets/icon.png",
+    "shots": [],
+    "about": "نظام احترافي لفحص وحدات التخزين وكشف السعات المزيفة — ويندوز 10 / 11 (64-bit)\n\nبرنامج مجاني بالكامل، يعمل بدون إنترنت، بدون حساب أو اشتراك أو مفتاح تفعيل.\nبرمجة وتطوير ابراهيم الخزرجي — ibraprogram.netlify.app · Telegram · TikTok: ibraprogram\n\nماذا يفعل؟\n\nكيف يكشف السعة المزيفة؟\n\n1. يقرأ المحتوى الأصلي لكل منطقة ويحفظه في سجل استعادة على قرص النظام قبل أي كتابة.\n2. يكتب في كل منطقة كتلة 4KB فريدة: معرّف جلسة عشوائي + رقم الكتلة + العنوان + SHA-256 للبيانات.\n3. الكتابة من أعلى السعة إلى أسفلها، والعينات على شبكة بخطوة قوة للعدد 2 — الذاكرة المزيفة تلتف عادةً بحجم قوة للعدد 2، فكل عينة فوق الحجم الحقيقي تقع بالضبط على عينة أدنى منها، ويُكتشف الالتفاف بشكل مؤكد وليس بالصدفة، ويُحسب الحجم الحقيقي من مسافة الالتفاف.\n4. بعد انتهاء كل الكتابات يقرأ الجميع ويتحقق: مطابق ✓ / بيانات منطقة أخرى (التفاف) / أصفار أو FF (منطقة وهمية) / Hash غير مطابق (تلف) / خطأ قراءة أو كتابة.\n5. يعيد البيانات الأصلية ويتحقق منها بايت بايت، ثم يحذف سجل الاستعادة.\n6. لا يصدر حكم \"مزيف\" من عينة واحدة: يحتاج نمط \"سليم ثم تالف حتى النهاية\" بمنطقتين على الأقل، أو دليل التفاف صريح. ويميز بين السعة المقدرة والسعة المتحقق منها بالكامل.\n\nالحماية\n\n• الكتابة المباشرة مسموحة فقط على وحدات USB/SD الخارجية، أو قرص داخلي جديد غير مهيأ (بدون أقسام).\n• ممنوع على قرص النظام، وعلى أي قرص فيه أقسام ويندوز أو استعادة (MSR / Recovery).\n• التحقق من هوية القرص (الموديل + الرقم التسلسلي + الحجم) قبل أي كتابة، وقفل وفصل الأقسام أثناء الفحص.\n• موافقة صريحة قبل أي كتابة، وكتابة حجم الوحدة للتأكيد قبل الفحص المدمر. لا تهيئة ولا إصلاح تلقائي.\n• إلغاء آمن في أي لحظة (تُعاد البيانات الأصلية)، وإغلاق البرنامج أثناء الفحص ينتظر الإعادة.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-drive-check/main/"
+   }
+  },
+  {
+   "repo": "ibra-clean-up",
+   "kind": "other",
+   "name": "IBRA CLEAN UP",
+   "description": "",
+   "about": "محلل المساحة ومنظف الملفات المؤقتة والكاش لويندوز — يكشف شنو ماكل مساحة القرص C وخصوصاً مجلد C:\\Users، يشرح كل مجلد شنو هو وهل حذفه آمن، ويخليك تحذف بالتحديد بعد ما تشوف الملفات.\n\nبرمجة وتطوير ابراهيم الخزرجي — موقع تطبيقاتي • تيليكرام • تيك توك: ibraprogram",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-25T08:59:52Z",
+   "version": "v1.1.1",
+   "releaseName": "IBRA CLEAN UP 1.1.1",
+   "releaseNotes": "IBRA CLEAN UP 1.1.1 — آخر إصدار\n\nالجديد\n• شريط العنوان صار بنفس الاتجاه بالعربي والإنكليزي: الأيقونة واسم البرنامج يسار، وأزرار التصغير والتكبير والخروج يمين.\n\nالتثبيت\n1. حمّل IBRA-CLEAN-UP-Setup-1.1.1.exe وشغّله.\n2. إذا طلع تحذير SmartScreen اضغط \"مزيد من المعلومات\" ثم \"تشغيل على أي حال\".\n3. التحديثات القادمة تكدر تنصبها من داخل البرنامج (الإعدادات ← تحديث البرنامج).\n\nالملف: IBRA-CLEAN-UP-Setup-1.1.1.exe — 81 MB — ويندوز 10/11 (64-bit)\n\nSHA-256: 2cfdc2c386e1c59a9f16f9c4b94898d853ac4e7b0a037cddff43f07b3f6e6746\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-11-25T08:59:52Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-clean-up/main/build/icon.png",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-clean-up/main/build/icon.png",
+    "shots": [],
+    "about": "محلل المساحة ومنظف الملفات المؤقتة والكاش لويندوز — يكشف شنو ماكل مساحة القرص C وخصوصاً مجلد C:\\Users، يشرح كل مجلد شنو هو وهل حذفه آمن، ويخليك تحذف بالتحديد بعد ما تشوف الملفات.\n\nبرمجة وتطوير ابراهيم الخزرجي — موقع تطبيقاتي • تيليكرام • تيك توك: ibraprogram",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-clean-up/main/"
+   }
+  },
+  {
+   "repo": "ibra-antivirus",
+   "kind": "other",
+   "name": "IBRA ANTIVIRUS",
+   "description": "",
+   "about": "IBRA ANTIVIRUS\nبرنامج حماية مجاني بالكامل لويندوز — عربي و English\nبرمجة وتطوير ابراهيم الخزرجي — IBRAPROGRAM\n\nالمميزات\n\n• عدة محركات بنفس الوقت\n• IBRA: كشف سلوكي للامتداد المزدوج، فيروس الاختصارات، السكربتات الخبيثة والرانسوموير.\n• ClamAV: ملايين التواقيع، تتحدث تلقائياً.\n• YARA: قواعد تكشف عائلات الفيروسات (RAT، سرّاق كلمات السر، المعدّنين، الرانسوموير).\n• Microsoft Defender: محرك ثاني للتأكيد.\n• الحماية الفورية: فحص أي ملف جديد بالتنزيلات وسطح المكتب والمستندات وبدء التشغيل.\n• حماية الفلاشات: فحص تلقائي عند إدخال الفلاشة، وإزالة فيروس الاختصارات، وإرجاع الملفات المخفية.\n• أنواع الفحص: سريع، كامل، مجلد، ملف، سحب وإفلات، وفحص من كليك يمين بالمستكشف.\n• الحجر الصحي: الملفات الخطرة تنعزل مشفّرة، مع إمكانية الاسترجاع أو الحذف.\n• حماية المتصفح (Chrome، Edge، Brave، Opera، Vivaldi، Yandex):\n• حظر مواقع الفيروسات والتصيّد (URLhaus، OpenPhish، Phishing Army) وكشف ذكي للمواقع المزيفة.\n• إطار حماية أخضر حول المواقع وعلامة IBRA على حافة الصفحة.\n• صفحة تحذير مع «رجوع للأمان» و«أدخل رغم التحذير»، وفحص كل تنزيل بالبرنامج.\n• فحص الروابط (واتساب، انستا، تليكرام، ستوريات): الصق رابط أو رسالة كاملة، IBRA يتتبع التحويلات والروابط المختصرة ويفحص الموقع ومحتواه ويكشف التحميل المباشر. والروابط اللي تنسخها تنفحص تلقائياً.\n• الحماية من فخ «أنا لست روبوت» (ClickFix): أشهر طريقة لنشر فيروسات سرقة الحسابات. الإضافة تمنع الموقع من نسخ الأمر الخبيث، والبرنامج يمسح أي أمر خبيث من الحافظة.\n• كشف فيروسات سرقة الحسابات (infostealer): الملفات المنفوخة لتجاوز الفحص، سرقة محافظ الكريبتو وجلسات التليكرام والكوكيز، ومنع تنزيل البرامج من المواقع الخطرة.\n• الجدار الناري: البرامج المتصلة بالإنترنت هسه، منع وسماح",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-24T17:47:13Z",
+   "version": "v1.6.1",
+   "releaseName": "1.6.1",
+   "releaseNotes": "",
+   "releasedAt": "2026-11-24T17:47:14Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-antivirus/main/assets/icon.png",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-antivirus/main/assets/icon.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-antivirus/main/assets/icon.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-antivirus/main/assets/icon.png"
+    ],
+    "about": "IBRA ANTIVIRUS\nبرنامج حماية مجاني بالكامل لويندوز — عربي و English\nبرمجة وتطوير ابراهيم الخزرجي — IBRAPROGRAM\n\nالمميزات\n\n• عدة محركات بنفس الوقت\n• IBRA: كشف سلوكي للامتداد المزدوج، فيروس الاختصارات، السكربتات الخبيثة والرانسوموير.\n• ClamAV: ملايين التواقيع، تتحدث تلقائياً.\n• YARA: قواعد تكشف عائلات الفيروسات (RAT، سرّاق كلمات السر، المعدّنين، الرانسوموير).\n• Microsoft Defender: محرك ثاني للتأكيد.\n• الحماية الفورية: فحص أي ملف جديد بالتنزيلات وسطح المكتب والمستندات وبدء التشغيل.\n• حماية الفلاشات: فحص تلقائي عند إدخال الفلاشة، وإزالة فيروس الاختصارات، وإرجاع الملفات المخفية.\n• أنواع الفحص: سريع، كامل، مجلد، ملف، سحب وإفلات، وفحص من كليك يمين بالمستكشف.\n• الحجر الصحي: الملفات الخطرة تنعزل مشفّرة، مع إمكانية الاسترجاع أو الحذف.\n• حماية المتصفح (Chrome، Edge، Brave، Opera، Vivaldi، Yandex):\n• حظر مواقع الفيروسات والتصيّد (URLhaus، OpenPhish، Phishing Army) وكشف ذكي للمواقع المزيفة.\n• إطار حماية أخضر حول المواقع وعلامة IBRA على حافة الصفحة.\n• صفحة تحذير مع «رجوع للأمان» و«أدخل رغم التحذير»، وفحص كل تنزيل بالبرنامج.\n• فحص الروابط (واتساب، انستا، تليكرام، ستوريات): الصق رابط أو رسالة كاملة، IBRA يتتبع التحويلات والروابط المختصرة ويفحص الموقع ومحتواه ويكشف التحميل المباشر. والروابط اللي تنسخها تنفحص تلقائياً.\n• الحماية من فخ «أنا لست روبوت» (ClickFix): أشهر طريقة لنشر فيروسات سرقة الحسابات. الإضافة تمنع الموقع من نسخ الأمر الخبيث، والبرنامج يمسح أي أمر خبيث من الحافظة.\n• كشف فيروسات سرقة الحسابات (infostealer): الملفات المنفوخة لتجاوز الفحص، سرقة محافظ الكريبتو وجلسات التليكرام والكوكيز، ومنع تنزيل البرامج من المواقع الخطرة.\n• الجدار الناري: البرامج المتصلة بالإنترنت هسه، منع وسماح",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-antivirus/main/"
+   }
+  },
+  {
+   "repo": "IBRACROM",
+   "kind": "other",
+   "name": "IBRACROM",
+   "description": "",
+   "about": "متصفح مبني على محرك Chromium مع دعم إضافات سوق Chrome الإلكتروني الأصلية.\nبرمجة و تطوير ابراهيم الخزرجي\n\nالمميزات\n• علامات تبويب كاملة (سحب وترتيب، كتم الصوت، إعادة فتح المغلقة، نافذة جديدة)\n• تثبيت إضافات جوجل مباشرة من chromewebstore.google.com بزر «إضافة إلى Chrome»، مع أزرارها وقوائمها المنبثقة وشاراتها في شريط الأدوات وتحديثها تلقائياً\n• تحميل إضافة غير مضغوطة من مجلد\n• ثلاثة مظاهر: زجاجي (Acrylic حقيقي على ويندوز 11) — أبيض عادي — ليلي\n• شريط عنوان ذكي مع اقتراحات البحث والسجل والإشارات\n• السجل، الإشارات المرجعية (واستيرادها من كروم/Edge)، مدير تنزيلات مع إيقاف واستئناف\n• البحث في الصفحة، التكبير، الطباعة، حفظ الصفحة، أدوات المطور، عارض PDF\n• أذونات المواقع (كاميرا/مايك/موقع/إشعارات) مع تذكر القرار\n• زر «أُغلقت مؤخراً» بجانب العلامات: كل نقرة على عنصر تعيد فتحه، واستمر بالضغط لإعادة فتح ما قبله (أو Ctrl+Shift+T)\n• IBDM Pro مدمج رسمياً: إضافة IBDM مثبتة مع المتصفح، والتحميلات تُسلَّم مباشرة لبرنامج IBDM Pro عند تشغيله، مع خيارات «تحميل بواسطة IBDM Pro» في قائمة النقر اليمين\n• IBRA Proxy: بروكسي يعمل على لسان واحد فقط (Tor مدمج مع جسور Snowflake/obfs4، أو بروكسي خاص HTTP/SOCKS) لفتح المواقع المحجوبة — يُشغّل ويُطفأ لكل لسان على حدة (Ctrl+Shift+P لسان بروكسي جديد)\n• IBRA AdBlock: حاجب إعلانات ومتتبعات لكل المواقع (قوائم uBlock Origin و EasyList + العربية) مع عدّاد للإعلانات المحجوبة، وإيقاف لموقع معيّن أو للكل\n• IBRA YouTube Skip: إضافة منفصلة تتخطى إعلانات يوتيوب تلقائياً (تكتم وتسرّع وتضغط «تخطي») وترجّع الفيديو لنفس الدقيقة\n• IBRA Shield: فاحص فيروسات المواقع — يوقف مواقع البرمجيات الخبيثة والتصيد والاحتيال، ويفحص الملفات المنزّلة بـ Windows Defender\n• التحكم في الوسا",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-23T18:01:23Z",
+   "version": "v1.6.8",
+   "releaseName": "IBRA CROM v1.6.8",
+   "releaseNotes": "IBRA CROM 1.6.8: IBRA STORE slideshow of latest apps and games on the new tab page (Windows)\n\n—\nIBRA CROM — برمجة و تطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-11-23T18:01:23Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/IBRACROM/main/build/icon.png",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/IBRACROM/main/build/icon.png",
+    "shots": [],
+    "about": "متصفح مبني على محرك Chromium مع دعم إضافات سوق Chrome الإلكتروني الأصلية.\nبرمجة و تطوير ابراهيم الخزرجي\n\nالمميزات\n• علامات تبويب كاملة (سحب وترتيب، كتم الصوت، إعادة فتح المغلقة، نافذة جديدة)\n• تثبيت إضافات جوجل مباشرة من chromewebstore.google.com بزر «إضافة إلى Chrome»، مع أزرارها وقوائمها المنبثقة وشاراتها في شريط الأدوات وتحديثها تلقائياً\n• تحميل إضافة غير مضغوطة من مجلد\n• ثلاثة مظاهر: زجاجي (Acrylic حقيقي على ويندوز 11) — أبيض عادي — ليلي\n• شريط عنوان ذكي مع اقتراحات البحث والسجل والإشارات\n• السجل، الإشارات المرجعية (واستيرادها من كروم/Edge)، مدير تنزيلات مع إيقاف واستئناف\n• البحث في الصفحة، التكبير، الطباعة، حفظ الصفحة، أدوات المطور، عارض PDF\n• أذونات المواقع (كاميرا/مايك/موقع/إشعارات) مع تذكر القرار\n• زر «أُغلقت مؤخراً» بجانب العلامات: كل نقرة على عنصر تعيد فتحه، واستمر بالضغط لإعادة فتح ما قبله (أو Ctrl+Shift+T)\n• IBDM Pro مدمج رسمياً: إضافة IBDM مثبتة مع المتصفح، والتحميلات تُسلَّم مباشرة لبرنامج IBDM Pro عند تشغيله، مع خيارات «تحميل بواسطة IBDM Pro» في قائمة النقر اليمين\n• IBRA Proxy: بروكسي يعمل على لسان واحد فقط (Tor مدمج مع جسور Snowflake/obfs4، أو بروكسي خاص HTTP/SOCKS) لفتح المواقع المحجوبة — يُشغّل ويُطفأ لكل لسان على حدة (Ctrl+Shift+P لسان بروكسي جديد)\n• IBRA AdBlock: حاجب إعلانات ومتتبعات لكل المواقع (قوائم uBlock Origin و EasyList + العربية) مع عدّاد للإعلانات المحجوبة، وإيقاف لموقع معيّن أو للكل\n• IBRA YouTube Skip: إضافة منفصلة تتخطى إعلانات يوتيوب تلقائياً (تكتم وتسرّع وتضغط «تخطي») وترجّع الفيديو لنفس الدقيقة\n• IBRA Shield: فاحص فيروسات المواقع — يوقف مواقع البرمجيات الخبيثة والتصيد والاحتيال، ويفحص الملفات المنزّلة بـ Windows Defender\n• التحكم في الوسا",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/IBRACROM/main/"
+   }
+  },
+  {
+   "repo": "ibra-3d",
+   "kind": "other",
+   "name": "IBRA 3D",
+   "description": "",
+   "about": "تطبيق ويندوز يحوّل الصورة الى مجسم ثلاثي الأبعاد بصيغة GLB — مجاني بالكامل.\n\nالحاسبة ما تحتاج كارت شاشة قوي: التطبيق يرسل الصورة لأدوات مجانية على Hugging Face Spaces ويرجع ملف GLB جاهز للألعاب.\n\nالمحركات\n\nأسماء الـ endpoints والمدخلات مأخوذة من الـ API الحي لكل Space (view_api) بتاريخ نوفمبر 2026.\n\nالمميزات\n\n• سحب وإفلات عدة صور (PNG / JPG / WEBP) بطابور، مع شريط تقدم وحالة لكل صورة.\n• خيارات: إزالة الخلفية، تكستشر، عدد المضلعات (افتراضي 30 ألف)، seed.\n• معاينة المجسم بـ model-viewer يم الصورة الأصلية.\n• إذا خلص الحد المجاني (ZeroGPU) يطلع تنبيه عربي يشرح السبب ومتى ترجع تحاول، ويعرض التحويل بمحرك ثاني.\n• توكن Hugging Face اختياري يزيد العدد اليومي، ينحفظ مشفّر على الجهاز فقط.\n• إصلاح تلقائي للمجسمات: إضافة normals و material للمجسمات اللي تطلع بدونها حتى ما تظهر سوداء بالألعاب.\n• مكتبة IBRA-3D-LIBRARY: حفظ برموز (D, T, W, C, Z, V, A, P)، catalog.json بنفس الشكل، بحث وفلترة، حذف، تصدير ZIP.\n\nالتشغيل للتطوير",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-23T14:40:11Z",
+   "version": "v1.0.4",
+   "releaseName": "IBRA 3D v1.0.4",
+   "releaseNotes": "IBRA 3D v1.0.4 — تحويل الصور الى مجسمات GLB مجاناً. حمّل IBRA-3D-Setup-1.0.4.exe ونصّبه.",
+   "releasedAt": "2026-11-23T14:40:11Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-3d/main/build/icon.png",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-3d/main/build/icon.png",
+    "shots": [],
+    "about": "تطبيق ويندوز يحوّل الصورة الى مجسم ثلاثي الأبعاد بصيغة GLB — مجاني بالكامل.\n\nالحاسبة ما تحتاج كارت شاشة قوي: التطبيق يرسل الصورة لأدوات مجانية على Hugging Face Spaces ويرجع ملف GLB جاهز للألعاب.\n\nالمحركات\n\nأسماء الـ endpoints والمدخلات مأخوذة من الـ API الحي لكل Space (view_api) بتاريخ نوفمبر 2026.\n\nالمميزات\n\n• سحب وإفلات عدة صور (PNG / JPG / WEBP) بطابور، مع شريط تقدم وحالة لكل صورة.\n• خيارات: إزالة الخلفية، تكستشر، عدد المضلعات (افتراضي 30 ألف)، seed.\n• معاينة المجسم بـ model-viewer يم الصورة الأصلية.\n• إذا خلص الحد المجاني (ZeroGPU) يطلع تنبيه عربي يشرح السبب ومتى ترجع تحاول، ويعرض التحويل بمحرك ثاني.\n• توكن Hugging Face اختياري يزيد العدد اليومي، ينحفظ مشفّر على الجهاز فقط.\n• إصلاح تلقائي للمجسمات: إضافة normals و material للمجسمات اللي تطلع بدونها حتى ما تظهر سوداء بالألعاب.\n• مكتبة IBRA-3D-LIBRARY: حفظ برموز (D, T, W, C, Z, V, A, P)، catalog.json بنفس الشكل، بحث وفلترة، حذف، تصدير ZIP.\n\nالتشغيل للتطوير",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-3d/main/"
+   }
+  },
+  {
+   "repo": "iraq-platformer",
+   "kind": "other",
+   "name": "IRAQ PLATFORMER",
+   "description": "",
+   "about": "لعبة منصات جانبية لويندوز 64-بت. تضم ١٩ محافظة و١٥٢ مرحلة، مع ٢٠ شخصية وحفظ مستقل لكل واحدة.\n\nالتحكم\n\nالحفظ تلقائي عند الرايات وبوابات المراحل. تبدأ كل شخصية جديدة من بغداد. تقدم الشخصيات محفوظ ضمن مجلد المستخدم.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-10T18:05:26Z",
+   "version": "v1.0.0",
+   "releaseName": "رحلة العراق 1.0.0",
+   "releaseNotes": "ملف تنصيب رحلة العراق لويندوز 64-بت.",
+   "releasedAt": "2026-11-10T18:05:26Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": null,
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": null,
+    "shots": [],
+    "about": "لعبة منصات جانبية لويندوز 64-بت. تضم ١٩ محافظة و١٥٢ مرحلة، مع ٢٠ شخصية وحفظ مستقل لكل واحدة.\n\nالتحكم\n\nالحفظ تلقائي عند الرايات وبوابات المراحل. تبدأ كل شخصية جديدة من بغداد. تقدم الشخصيات محفوظ ضمن مجلد المستخدم.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/iraq-platformer/main/"
+   }
+  },
+  {
+   "repo": "IBRA-GLASS",
+   "kind": "other",
+   "name": "IBRA GLASS",
+   "description": "",
+   "about": "IBRA GLASS\nزجاج لمستكشف ملفات ويندوز — Blur · Acrylic · Micaويندوز 10 و 11\n\nشنو يسوي\n\nيحوّل خلفية مستكشف الملفات إلى زجاج شفاف، ويطلعه بشكل فخم ويمشي ويا خلفية سطح المكتب.\n\n• 42 ستايل جاهز بـ 7 أقسام: فخم، داكن، فاتح، ملوّن، طبيعة، نيون، شفاف صافي.\n• معاينة مباشرة: نافذة مستكشف وهمية فوق خلفيات مختلفة، وتكدر تحط خلفيتك الخاصة من جهازك. وتكدر تبدّل بين المعاينة الفاتحة والداكنة.\n• محرّر ستايل: تختار نوع التأثير (Blur / Acrylic / Mica / Mica Alt / Blur Clear)، ولون وكثافة خاصة لكل وضع (فاتح/داكن)، وفيه ألوان سريعة وخيارات الشفافية.\n• ستايلاتي: تحفظ الستايلات اللي تسويها، وتصدّرها وتستوردها (.ibraglass). تكدر تستورد حتى ملف config.ini جاهز.\n• المفضلة، والبحث، وزر عشوائي.\n• تنصيب وإزالة بضغطة. يعيد تشغيل المستكشف ويرجّع نفس المجلدات اللي كانت مفتوحة.\n• فحص التوافق: يعرف نسخة ويندوز ويكلك أي تأثير يشتغل على جهازك.\n• يكشف إذا كان المحرك مثبّت يدوياً بمكان ثاني ويوقفه حتى ما يصير تعارض.\n• واجهة عربي / English تبدّلها من داخل البرنامج.\n\nالتنصيب\n\n1. من Releases نزّل IBRA-GLASS-Setup-x.x.x.exe وشغّله.\n2. افتح IBRA GLASS، اختار ستايل، واضغط ثبّت وطبّق.\n3. المستكشف يعيد تشغيل نفسه لثواني ويطلع بالشكل الجديد.\n\n> وضع الأمان: إذا صار أي خلل، اضغط ESC مطوّل وانت تفتح المستكشف حتى يشتغل بدون التأثير، وبعدها من IBRA GLASS اضغط إزالة.\n> حذف البرنامج من \"إضافة/إزالة البرامج\" يشيل التأثير تلقائياً.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-10T11:35:54Z",
+   "version": "v1.0.0",
+   "releaseName": "IBRA GLASS v1.0.0",
+   "releaseNotes": "IBRA GLASS v1.0.0\nزجاج لمستكشف ملفات ويندوز — Blur / Acrylic / Mica، أكثر من 40 ستايل جاهز، محرّر ألوان ومعاينة مباشرة.\n\nالتنصيب: نزّل IBRA-GLASS-Setup-*.exe وشغّله، بعدها افتح البرنامج، اختار ستايل، واضغط ثبّت وطبّق.\n\nالمحرك: ExplorerBlurMica 2.1.0 من تطوير Maplespe (LGPL-3.0) مضمّن بدون تعديل.\nتصميم وتطوير إبراهيم الخزرجي — t.me/ibraprogram",
+   "releasedAt": "2026-11-10T11:35:07Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/IBRA-GLASS/main/build/icon.png",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/IBRA-GLASS/main/build/icon-256.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/IBRA-GLASS/main/build/icon.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/IBRA-GLASS/main/build/icon-256.png"
+    ],
+    "about": "IBRA GLASS\nزجاج لمستكشف ملفات ويندوز — Blur · Acrylic · Micaويندوز 10 و 11\n\nشنو يسوي\n\nيحوّل خلفية مستكشف الملفات إلى زجاج شفاف، ويطلعه بشكل فخم ويمشي ويا خلفية سطح المكتب.\n\n• 42 ستايل جاهز بـ 7 أقسام: فخم، داكن، فاتح، ملوّن، طبيعة، نيون، شفاف صافي.\n• معاينة مباشرة: نافذة مستكشف وهمية فوق خلفيات مختلفة، وتكدر تحط خلفيتك الخاصة من جهازك. وتكدر تبدّل بين المعاينة الفاتحة والداكنة.\n• محرّر ستايل: تختار نوع التأثير (Blur / Acrylic / Mica / Mica Alt / Blur Clear)، ولون وكثافة خاصة لكل وضع (فاتح/داكن)، وفيه ألوان سريعة وخيارات الشفافية.\n• ستايلاتي: تحفظ الستايلات اللي تسويها، وتصدّرها وتستوردها (.ibraglass). تكدر تستورد حتى ملف config.ini جاهز.\n• المفضلة، والبحث، وزر عشوائي.\n• تنصيب وإزالة بضغطة. يعيد تشغيل المستكشف ويرجّع نفس المجلدات اللي كانت مفتوحة.\n• فحص التوافق: يعرف نسخة ويندوز ويكلك أي تأثير يشتغل على جهازك.\n• يكشف إذا كان المحرك مثبّت يدوياً بمكان ثاني ويوقفه حتى ما يصير تعارض.\n• واجهة عربي / English تبدّلها من داخل البرنامج.\n\nالتنصيب\n\n1. من Releases نزّل IBRA-GLASS-Setup-x.x.x.exe وشغّله.\n2. افتح IBRA GLASS، اختار ستايل، واضغط ثبّت وطبّق.\n3. المستكشف يعيد تشغيل نفسه لثواني ويطلع بالشكل الجديد.\n\n> وضع الأمان: إذا صار أي خلل، اضغط ESC مطوّل وانت تفتح المستكشف حتى يشتغل بدون التأثير، وبعدها من IBRA GLASS اضغط إزالة.\n> حذف البرنامج من \"إضافة/إزالة البرامج\" يشيل التأثير تلقائياً.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/IBRA-GLASS/main/"
+   }
+  },
+  {
+   "repo": "ibra-lens",
+   "kind": "other",
+   "name": "IBRA LENS",
+   "description": "",
+   "about": "IBRA LENS\nالبحث الذكي عن الصور بالحاسبة — بالوصف أو بصورة، وكشف الصور المكررة\n\n⬇ تنزيل آخر إصدار للوندوز\n\nالمميزات\n\nشلون يشتغل\n• CLIP ViT-B/32 لتحويل كل صورة لبصمة، ونموذج نصوص متعدد اللغات بنفس الفضاء حتى العربي يشتغل.\n• بصمة مرئية pHash + هاش الملف لكشف المكرر.\n• الفهرس محفوظ بـ %LOCALAPPDATA%\\IBRA LENS\\index.db.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-08T17:52:29Z",
+   "version": "v1.1.1",
+   "releaseName": "IBRA LENS v1.1.1",
+   "releaseNotes": "IBRA LENS — البحث الذكي عن الصور\n\nالتنصيب: نزّل ملف IBRA-LENS-…-Setup.exe من الأسفل وشغله.\n\nشنو يسوي\n• 🔎 بحث بالوصف: اكتب «طفل»، «وشم»، «سيارة»… بالعربي أو الإنكليزي، ويطلعلك الصور اللي بيها هذا الشي من كل الحاسبة.\n• 🖼 بحث بصورة: ارفع صورة أو اسحبها للبرنامج، ويلكي نفسها ونسخها المعدلة والصور اللي تشبهها.\n• 🧬 الصور المكررة: يجمع المتطابقة والمتشابهة (المصغرة/المضغوطة/نسخ الواتساب) وتكدر تحذف الزايد لسلة المحذوفات.\n• 📁 فتح مكان الصورة بضغطة.\n• 🖱 كلك يمين على أي صورة بالوندوز ← «ابحث عن مثيلها بـ IBRA LENS».\n• 🌐 لغة البرنامج عربي أو English — تغيرها من البرنامج نفسه (زر اللغة بالقائمة الجانبية أو الإعدادات) بدون ما تغير لغة الوندوز، والمنصّب يسألك عن اللغة.\n• يشتغل بدون إنترنت وعلى كارت الشاشة إذا متوفر.\n\nبرمجة و تطوير ابراهيم الخزرجي — t.me/ibraprogram",
+   "releasedAt": "2026-11-08T17:52:29Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-lens/main/ibralens/assets/icon.png",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-lens/main/ibralens/assets/icon.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-lens/main/ibralens/assets/icon.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-lens/main/ibralens/assets/icon.png"
+    ],
+    "about": "IBRA LENS\nالبحث الذكي عن الصور بالحاسبة — بالوصف أو بصورة، وكشف الصور المكررة\n\n⬇ تنزيل آخر إصدار للوندوز\n\nالمميزات\n\nشلون يشتغل\n• CLIP ViT-B/32 لتحويل كل صورة لبصمة، ونموذج نصوص متعدد اللغات بنفس الفضاء حتى العربي يشتغل.\n• بصمة مرئية pHash + هاش الملف لكشف المكرر.\n• الفهرس محفوظ بـ %LOCALAPPDATA%\\IBRA LENS\\index.db.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-lens/main/"
+   }
+  },
+  {
+   "repo": "IBRA-SAVE",
+   "kind": "other",
+   "name": "IBRA SAVE",
+   "description": "",
+   "about": "IBRA SAVE\nالصق الرابط وحمّل — بدون إعلانات، بدون تتبع، بدون اشتراكات.\n\nشنو هو؟\n\nIBRA SAVE برنامج ويندوز يحمّل فيديو أو صوت من مواقع التواصل بمجرد ما تلصق الرابط. نفس فكرة موقع cobalt.tools بس كبرنامج على حاسبتك، يشتغل محلياً ويحفظ مباشرة بالمجلد اللي تختاره.\n\nالأوضاع الثلاثة (نفس cobalt)\n\nالمميزات\n• ريمكس: يصلّح الملفات اللي ما تشتغل ويغيّر صيغتها (MP4 / MKV / MOV / WEBM) بدون إعادة ترميز وبدون فقدان جودة.\n• الجودة من 144p لحد 8K، والترميز H264 أو AV1 أو VP9.\n• معاينة الفيديو (العنوان، القناة، المدة، أعلى جودة) قبل التحميل.\n• عدة تحميلات بنفس الوقت مع شريط تقدم وسرعة ووقت متبقي، وإلغاء وإعادة محاولة.\n• لصق بضغطة، ولصق تلقائي اختياري، وسحب الرابط وإفلاته على البرنامج.\n• 4 أشكال لاسم الملف، وحفظ معلومات الفيديو داخل الملف، ودعم قوائم التشغيل والترجمة.\n• سجل التحميلات.\n• واجهة عربي / إنكليزي، وثيم زجاج أبيض-أحمر وزجاج أسود-أحمر ووضع يتبع النظام.\n• تحديث البرنامج من داخله (ينزّل وينصّب فوق النسخة القديمة)، وتحديث محرك التحميل بضغطة.\n\nالمواقع المدعومة\nYouTube، TikTok، Instagram، Facebook، X/Twitter، Reddit، Snapchat، Pinterest، Threads، Bluesky، Tumblr، SoundCloud، Vimeo، Dailymotion، Twitch، Bilibili، VK، Rutube، Streamable، Loom… وأكثر من 1000 موقع ثاني.\n\nالتثبيت\nنزّل IBRA-SAVE-Setup-x.x.x.exe من صفحة Releases ونصّبه. أول تشغيل ينزّل محرك التحميل تلقائياً (يحتاج إنترنت).",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-11-03T09:27:08Z",
+   "version": "v1.0.0",
+   "releaseName": "1.0.0",
+   "releaseNotes": "",
+   "releasedAt": "2026-11-03T09:27:08Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/IBRA-SAVE/main/assets/icon.png",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/IBRA-SAVE/main/assets/icon.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/IBRA-SAVE/main/assets/icon.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/IBRA-SAVE/main/assets/icon.png"
+    ],
+    "about": "IBRA SAVE\nالصق الرابط وحمّل — بدون إعلانات، بدون تتبع، بدون اشتراكات.\n\nشنو هو؟\n\nIBRA SAVE برنامج ويندوز يحمّل فيديو أو صوت من مواقع التواصل بمجرد ما تلصق الرابط. نفس فكرة موقع cobalt.tools بس كبرنامج على حاسبتك، يشتغل محلياً ويحفظ مباشرة بالمجلد اللي تختاره.\n\nالأوضاع الثلاثة (نفس cobalt)\n\nالمميزات\n• ريمكس: يصلّح الملفات اللي ما تشتغل ويغيّر صيغتها (MP4 / MKV / MOV / WEBM) بدون إعادة ترميز وبدون فقدان جودة.\n• الجودة من 144p لحد 8K، والترميز H264 أو AV1 أو VP9.\n• معاينة الفيديو (العنوان، القناة، المدة، أعلى جودة) قبل التحميل.\n• عدة تحميلات بنفس الوقت مع شريط تقدم وسرعة ووقت متبقي، وإلغاء وإعادة محاولة.\n• لصق بضغطة، ولصق تلقائي اختياري، وسحب الرابط وإفلاته على البرنامج.\n• 4 أشكال لاسم الملف، وحفظ معلومات الفيديو داخل الملف، ودعم قوائم التشغيل والترجمة.\n• سجل التحميلات.\n• واجهة عربي / إنكليزي، وثيم زجاج أبيض-أحمر وزجاج أسود-أحمر ووضع يتبع النظام.\n• تحديث البرنامج من داخله (ينزّل وينصّب فوق النسخة القديمة)، وتحديث محرك التحميل بضغطة.\n\nالمواقع المدعومة\nYouTube، TikTok، Instagram، Facebook، X/Twitter، Reddit، Snapchat، Pinterest، Threads، Bluesky، Tumblr، SoundCloud، Vimeo، Dailymotion، Twitch، Bilibili، VK، Rutube، Streamable، Loom… وأكثر من 1000 موقع ثاني.\n\nالتثبيت\nنزّل IBRA-SAVE-Setup-x.x.x.exe من صفحة Releases ونصّبه. أول تشغيل ينزّل محرك التحميل تلقائياً (يحتاج إنترنت).",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/IBRA-SAVE/main/"
+   }
+  },
+  {
+   "repo": "ibdm-pro-plus",
+   "kind": "other",
+   "name": "IBDM PRO PLUS",
+   "description": "",
+   "about": "مدير تحميل لـ Windows — برمجة و تطوير ابراهيم الخزرجي\n\nالتحميل\nآخر إصدار: IBDM-Pro-Setup.exe\n(إذا طلع تحذير Windows: More info ← Run anyway)\n\nالمميزات\n• التقاط التحميلات من أي موقع: إضافة للمتصفح (Chrome / Edge) توقف تحميل المتصفح وترسل الملف للبرنامج.\n• نافذة «معلومات الملف» قبل التحميل: الاسم، الحجم، النوع، هل يدعم التحميل المجزأ، والمساحة المتوفرة — وتختار وين ينحفظ.\n• تحميل سريع بعدة اتصالات (حتى 32 اتصال لكل ملف) مع إيقاف واستئناف حتى بعد إطفاء الجهاز.\n• تحميل الفيديو: يعرض كل الجودات المتوفرة مع حجم كل جودة (4K، 1080p، 720p…) — ويوتيوب، انستغرام، فيسبوك، تيك توك وآلاف المواقع.\n• صوت فقط: MP3 أو M4A بالجودة الأصلية.\n• مجلد خاص للبرنامج التنزيلات\\IBDM Pro وبداخله مجلد لكل نوع: فيديو، صوتيات، مضغوطات، برامج، مستندات، صور، تورنت، أخرى — وتقدر تغيّر الأنواع والمجلدات.\n• تتحكم بالملفات التي يلتقطها: قائمة الامتدادات، الحد الأدنى للحجم، ومواقع يتركها للمتصفح.\n• زر «تحميل هذا الفيديو» يظهر فوق أي فيديو بالصفحة، وقائمة زر يمين «تحميل بواسطة IBDM Pro».\n• حد أقصى للسرعة، عدد التحميلات بنفس الوقت، تشغيل مع Windows، إشعار عند الاكتمال.\n• قوائم انتظار متعددة: أنشئ قوائم وابدأ أو أوقف كل قائمة، واختر القائمة عند إضافة تحميل أو انقله إليها لاحقاً.\n• قوائم منسدلة أعلى النافذة للتحكم بالتحميلات والعرض والإعدادات، مع زر تحميل جديد.\n• واجهة كلاسيكية فيها شريط قوائم مستقل، أزرار أدوات كبيرة، فئات جانبية، وجدول تفاصيل التحميلات.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-10-29T10:24:49Z",
+   "version": "v1.0.12",
+   "releaseName": "IBDM Pro 1.0.12",
+   "releaseNotes": "IBDM Pro 1.0.12\nمدير تحميل — برمجة و تطوير ابراهيم الخزرجي\n\nالتثبيت: حمّل IBDM-Pro-Setup.exe وشغّله. إذا طلع تحذير Windows: More info ← Run anyway.\n\nإضافة المتصفح: موجودة داخل البرنامج (زر «الإضافة» بالأعلى يشرح الخطوات)، أو حمّل IBDM-Pro-Extension.zip وفكّه ثم من chrome://extensions فعّل Developer mode ← Load unpacked.\nبعد كل تحديث اضغط ⟳ على بطاقة الإضافة.",
+   "releasedAt": "2026-10-29T10:24:49Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": null,
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": null,
+    "shots": [],
+    "about": "مدير تحميل لـ Windows — برمجة و تطوير ابراهيم الخزرجي\n\nالتحميل\nآخر إصدار: IBDM-Pro-Setup.exe\n(إذا طلع تحذير Windows: More info ← Run anyway)\n\nالمميزات\n• التقاط التحميلات من أي موقع: إضافة للمتصفح (Chrome / Edge) توقف تحميل المتصفح وترسل الملف للبرنامج.\n• نافذة «معلومات الملف» قبل التحميل: الاسم، الحجم، النوع، هل يدعم التحميل المجزأ، والمساحة المتوفرة — وتختار وين ينحفظ.\n• تحميل سريع بعدة اتصالات (حتى 32 اتصال لكل ملف) مع إيقاف واستئناف حتى بعد إطفاء الجهاز.\n• تحميل الفيديو: يعرض كل الجودات المتوفرة مع حجم كل جودة (4K، 1080p، 720p…) — ويوتيوب، انستغرام، فيسبوك، تيك توك وآلاف المواقع.\n• صوت فقط: MP3 أو M4A بالجودة الأصلية.\n• مجلد خاص للبرنامج التنزيلات\\IBDM Pro وبداخله مجلد لكل نوع: فيديو، صوتيات، مضغوطات، برامج، مستندات، صور، تورنت، أخرى — وتقدر تغيّر الأنواع والمجلدات.\n• تتحكم بالملفات التي يلتقطها: قائمة الامتدادات، الحد الأدنى للحجم، ومواقع يتركها للمتصفح.\n• زر «تحميل هذا الفيديو» يظهر فوق أي فيديو بالصفحة، وقائمة زر يمين «تحميل بواسطة IBDM Pro».\n• حد أقصى للسرعة، عدد التحميلات بنفس الوقت، تشغيل مع Windows، إشعار عند الاكتمال.\n• قوائم انتظار متعددة: أنشئ قوائم وابدأ أو أوقف كل قائمة، واختر القائمة عند إضافة تحميل أو انقله إليها لاحقاً.\n• قوائم منسدلة أعلى النافذة للتحكم بالتحميلات والعرض والإعدادات، مع زر تحميل جديد.\n• واجهة كلاسيكية فيها شريط قوائم مستقل، أزرار أدوات كبيرة، فئات جانبية، وجدول تفاصيل التحميلات.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibdm-pro-plus/main/"
+   }
+  },
+  {
+   "repo": "ibra-system-care",
+   "kind": "other",
+   "name": "IBRA SYSTEM CARE",
+   "description": "",
+   "about": "برنامج صيانة لـ Windows 11 بواجهة عربية (من اليمين لليسار) وإنجليزية كاملة —\nتصميم وتطوير وتعريب إبراهيم الخزرجي — Telegram · TikTok\n\nالتحميل\nآخر إصدار: IBRA-System-Care-Setup.exe\nأو النسخة المحمولة: IBRA-System-Care-Portable-x64.zip\n(إذا ظهر تحذير Windows: More info ← Run anyway)\n\nالأقسام\n\nIBRA Deep Cleaner — المنظف العميق\n• يفحص 20 مكاناً معروفاً: ملفات Temp للمستخدم و Windows، تقارير الأعطال، ملفات التفريغ، ذاكرة الصور المصغرة، ذاكرة الإنترنت، ملفات تحديثات Windows، تحسين التسليم، سجلات Windows القديمة، سلة المحذوفات، كاش Chrome / Edge / Brave / Opera / Firefox (الكاش فقط، بدون كلمات المرور أو السجل)، Adobe و Discord و Teams، أدوات المطورين، ومظللات كارت الشاشة.\n• يعرض المسار والحجم الحقيقي لكل ملف، ومعاينة كاملة قبل الحذف مع إمكانية إلغاء أي ملف أو إضافته لقائمة «احتفظ دائماً».\n• يستثني تلقائياً: ملفات النظام، الملفات المستخدمة من برامج أخرى، الروابط الرمزية (لا يتبعها أبداً)، الملفات الحديثة، وأي مجلد نظام أو شخصي محمي — حتى لو كان متغير %TEMP% مضبوطاً بشكل خاطئ.\n• طريقتان: نقل إلى الحجر (افتراضي، قابل للتراجع) أو حذف نهائي.\n\nIBRA Font Doctor — طبيب الخطوط\n• يقرأ كل الخطوط المثبتة (لكل المستخدمين ولحسابك) بمحلل OpenType مكتوب داخل البرنامج: يكشف الخطوط التالفة، المكررة (ويقترح النسخة الأفضل للإبقاء)، تسجيلات الريجستري المعطوبة، وخطوط Type 1.\n• يفحص دعم العربية (36 حرفاً + گ چ پ ژ ڤ + التشكيل + الأرقام) والإنجليزية، ويتحقق من قواعد الوصل (init/medi/fina) ومن الخطوط القديمة بترميز الرموز التي تظهر حروفها مقلوبة.\n• اختبار حي للاتصال والاتجاه بالخط نفسه، مع معاينة نص قابل للتعديل.\n• تشخيص Photoshop الحديث: الإصدارات المثبتة، ذاكرة خطوطه (CT Font Cache) وتفريغها، الخطوط الت",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-10-24T13:58:19Z",
+   "version": "v1.0.8",
+   "releaseName": "IBRA SYSTEM CARE 1.0.8",
+   "releaseNotes": "IBRA SYSTEM CARE 1.0.8\nصيانة وتنظيف وإصلاح Windows 11 — تصميم وتطوير وتعريب إبراهيم الخزرجي\n\n• IBRA Deep Cleaner — تنظيف آمن مع معاينة كل ملف، حجر قابل للتراجع\n• IBRA Font Doctor — الخطوط التالفة والمكررة، اتصال الحروف العربية، مشاكل Photoshop، خطوط موثوقة من Google Fonts\n• IBRA Repair Center — السجل، النسخ الاحتياطية، التقارير، التراجع\n\nالتثبيت: حمّل IBRA-System-Care-Setup.exe وشغّله. إذا ظهر تحذير Windows: More info ← Run anyway.\nأو استخدم النسخة المحمولة IBRA-System-Care-Portable-x64.zip (فك الضغط وشغّل IbraSystemCare.exe).",
+   "releasedAt": "2026-10-24T13:58:19Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": null,
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-system-care/main/assets/ibracare-256.png"
+   ],
+   "self": false,
+   "_meta": {
+    "treeIcon": null,
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-system-care/main/assets/ibracare-256.png"
+    ],
+    "about": "برنامج صيانة لـ Windows 11 بواجهة عربية (من اليمين لليسار) وإنجليزية كاملة —\nتصميم وتطوير وتعريب إبراهيم الخزرجي — Telegram · TikTok\n\nالتحميل\nآخر إصدار: IBRA-System-Care-Setup.exe\nأو النسخة المحمولة: IBRA-System-Care-Portable-x64.zip\n(إذا ظهر تحذير Windows: More info ← Run anyway)\n\nالأقسام\n\nIBRA Deep Cleaner — المنظف العميق\n• يفحص 20 مكاناً معروفاً: ملفات Temp للمستخدم و Windows، تقارير الأعطال، ملفات التفريغ، ذاكرة الصور المصغرة، ذاكرة الإنترنت، ملفات تحديثات Windows، تحسين التسليم، سجلات Windows القديمة، سلة المحذوفات، كاش Chrome / Edge / Brave / Opera / Firefox (الكاش فقط، بدون كلمات المرور أو السجل)، Adobe و Discord و Teams، أدوات المطورين، ومظللات كارت الشاشة.\n• يعرض المسار والحجم الحقيقي لكل ملف، ومعاينة كاملة قبل الحذف مع إمكانية إلغاء أي ملف أو إضافته لقائمة «احتفظ دائماً».\n• يستثني تلقائياً: ملفات النظام، الملفات المستخدمة من برامج أخرى، الروابط الرمزية (لا يتبعها أبداً)، الملفات الحديثة، وأي مجلد نظام أو شخصي محمي — حتى لو كان متغير %TEMP% مضبوطاً بشكل خاطئ.\n• طريقتان: نقل إلى الحجر (افتراضي، قابل للتراجع) أو حذف نهائي.\n\nIBRA Font Doctor — طبيب الخطوط\n• يقرأ كل الخطوط المثبتة (لكل المستخدمين ولحسابك) بمحلل OpenType مكتوب داخل البرنامج: يكشف الخطوط التالفة، المكررة (ويقترح النسخة الأفضل للإبقاء)، تسجيلات الريجستري المعطوبة، وخطوط Type 1.\n• يفحص دعم العربية (36 حرفاً + گ چ پ ژ ڤ + التشكيل + الأرقام) والإنجليزية، ويتحقق من قواعد الوصل (init/medi/fina) ومن الخطوط القديمة بترميز الرموز التي تظهر حروفها مقلوبة.\n• اختبار حي للاتصال والاتجاه بالخط نفسه، مع معاينة نص قابل للتعديل.\n• تشخيص Photoshop الحديث: الإصدارات المثبتة، ذاكرة خطوطه (CT Font Cache) وتفريغها، الخطوط الت",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-system-care/main/"
+   }
+  },
+  {
+   "repo": "ibra-fonts",
+   "kind": "other",
+   "name": "IBRA FONTS",
+   "description": "",
+   "about": "طبيب ومحرر الخطوط العربية لـ Windows — من تصميم و تطوير و تعريب ابراهيم الخزرجي\n\nالتحميل\nآخر إصدار: IBRA-Fonts-Setup.exe\n(إذا طلع تحذير Windows: More info ← Run anyway)\n\nصفحة البرنامج: https://ibrata2.github.io/ibra-fonts/ — ونسخة تشتغل من المتصفح: https://ibrata2.github.io/ibra-fonts/app/\n\nالمميزات\nطبيب الخطوط\n• يفحص خطوط جهازك كلها (خطوط ويندوز والخطوط المنصبة لك) أو أي ملفات/مجلد ترميه عليه.\n• يصلّح الحروف المنفصلة: يبني جدول وصل الحروف (بداية، وسط، نهاية) ولام ألف للخطوط القديمة اللي حروفها بمواقع «الأشكال الجاهزة» أو بأسماء أشكال بدون جدول وصل.\n• يحوّل خطوط Type 1 القديمة (.pfb / .pfa) إلى OpenType — أدوبي وقّف دعمها من فوتوشوب 23 والستريتر 27.3.\n• يرتب الأسماء: أسماء ماك القديمة، الأسماء المخربطة، اسم PostScript الغلط، وخطين بنفس الاسم يتضاربون بقائمة أدوبي.\n• يحوّل WOFF ويفصل مجموعات TTC.\n• ينصّب المصلّح بضغطة لحسابك (بدون صلاحية مدير) ويبدّل القديم.\n• يمسح كاش خطوط أدوبي (CT Font Cache و AdobeFnt*.lst).\n• ZIP مرتب حسب عائلة الخط ووياه تقرير.\n• زر يمين على أي خط ← «افحص بـ IBRA خطوط».\n\nمحرر الخط\n• رسم بقلم قصبة (السماكة حسب الاتجاه والضغط) أو قلم دائري.\n• تتبّع صورة اللوگو وتحويل الحرف لشكل جاهز.\n• أربع أشكال لكل حرف + لام ألف + الأرقام والرموز، ومعاينة مباشرة.\n• تصدير TTF و OTF فيه وصل الحروف، أو تنصيبه مباشرة.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-10-23T13:45:20Z",
+   "version": "v1.0.3",
+   "releaseName": "IBRA خطوط 1.0.3",
+   "releaseNotes": "IBRA خطوط 1.0.3\nطبيب ومحرر الخطوط العربية — من تصميم و تطوير و تعريب ابراهيم الخزرجي\n\nالتثبيت: حمّل IBRA-Fonts-Setup.exe وشغّله. إذا طلع تحذير Windows: More info ← Run anyway.\n\nصفحة البرنامج: https://ibrata2.github.io/ibra-fonts/",
+   "releasedAt": "2026-10-23T13:45:20Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-fonts/main/site/icon.png",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-fonts/main/site/icon.png",
+    "shots": [],
+    "about": "طبيب ومحرر الخطوط العربية لـ Windows — من تصميم و تطوير و تعريب ابراهيم الخزرجي\n\nالتحميل\nآخر إصدار: IBRA-Fonts-Setup.exe\n(إذا طلع تحذير Windows: More info ← Run anyway)\n\nصفحة البرنامج: https://ibrata2.github.io/ibra-fonts/ — ونسخة تشتغل من المتصفح: https://ibrata2.github.io/ibra-fonts/app/\n\nالمميزات\nطبيب الخطوط\n• يفحص خطوط جهازك كلها (خطوط ويندوز والخطوط المنصبة لك) أو أي ملفات/مجلد ترميه عليه.\n• يصلّح الحروف المنفصلة: يبني جدول وصل الحروف (بداية، وسط، نهاية) ولام ألف للخطوط القديمة اللي حروفها بمواقع «الأشكال الجاهزة» أو بأسماء أشكال بدون جدول وصل.\n• يحوّل خطوط Type 1 القديمة (.pfb / .pfa) إلى OpenType — أدوبي وقّف دعمها من فوتوشوب 23 والستريتر 27.3.\n• يرتب الأسماء: أسماء ماك القديمة، الأسماء المخربطة، اسم PostScript الغلط، وخطين بنفس الاسم يتضاربون بقائمة أدوبي.\n• يحوّل WOFF ويفصل مجموعات TTC.\n• ينصّب المصلّح بضغطة لحسابك (بدون صلاحية مدير) ويبدّل القديم.\n• يمسح كاش خطوط أدوبي (CT Font Cache و AdobeFnt*.lst).\n• ZIP مرتب حسب عائلة الخط ووياه تقرير.\n• زر يمين على أي خط ← «افحص بـ IBRA خطوط».\n\nمحرر الخط\n• رسم بقلم قصبة (السماكة حسب الاتجاه والضغط) أو قلم دائري.\n• تتبّع صورة اللوگو وتحويل الحرف لشكل جاهز.\n• أربع أشكال لكل حرف + لام ألف + الأرقام والرموز، ومعاينة مباشرة.\n• تصدير TTF و OTF فيه وصل الحروف، أو تنصيبه مباشرة.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-fonts/main/"
+   }
+  }
+ ]
+}
