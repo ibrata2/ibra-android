@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-08T07:34:56+00:00",
+ "generatedAt": "2026-12-08T07:46:07+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,11 +12,11 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل مستودعاتي على GitHub. أي مستودع عنده إصدار (Release) فيه ملف .apk يظهر بالتطبيق لحاله، والبرامج اللي إصداراتها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف الـ APK نفسه، والشرح من وصف المستودع وملف README، وصور التطبيق من مجلد screenshots أو الصور الموجودة بالـ README.\n• من تنزل نسخة جديدة رقم إصدارها (versionCode) أعلى، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-08T07:34:10Z",
-   "version": "v1.0.3",
-   "releaseName": "IBRA ANDROID v1.0.3",
-   "releaseNotes": "IBRA ANDROID v1.0.3\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
-   "releasedAt": "2026-12-08T07:34:10Z",
+   "pushedAt": "2026-12-08T07:45:04Z",
+   "version": "v1.0.4",
+   "releaseName": "IBRA ANDROID v1.0.4",
+   "releaseNotes": "IBRA ANDROID v1.0.4\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-12-08T07:45:05Z",
    "platforms": [
     "android"
    ],
@@ -37,21 +37,86 @@
    },
    "apks": [
     {
-     "name": "IBRA-ANDROID-v1.0.3-universal.apk",
-     "url": "https://github.com/ibrata2/ibra-android/releases/download/v1.0.3/IBRA-ANDROID-v1.0.3-universal.apk",
-     "size": 2911601,
+     "name": "IBRA-ANDROID-v1.0.4-universal.apk",
+     "url": "https://github.com/ibrata2/ibra-android/releases/download/v1.0.4/IBRA-ANDROID-v1.0.4-universal.apk",
+     "size": 2912890,
      "abi": "universal",
-     "id": 849316268
+     "id": 849351796
     }
    ],
-   "size": 2911601,
+   "size": 2912890,
    "package": "com.ibraprogram.ibraandroid",
-   "versionCode": 3,
-   "versionName": "1.0.3",
+   "versionCode": 4,
+   "versionName": "1.0.4",
    "label": "IBRA ANDROID",
    "minSdk": 21,
    "_apkIcon": "icons/ibra-android.png",
-   "_apkId": 849316268
+   "_apkId": 849351796
+  },
+  {
+   "repo": "ibra-adawat",
+   "kind": "android",
+   "name": "IBMC",
+   "description": "IBMC — Ibrahim Multimedia Converter",
+   "about": "IBMC — Ibrahim Multimedia Converter\n\nIB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIBMC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← IBMC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-08T07:43:20Z",
+   "version": "v2.0.58",
+   "releaseName": "IBMC — Ibrahim Multimedia Converter 2.0.58",
+   "releaseNotes": "IBMC — Ibrahim Multimedia Converter — نسخة مطوّرة من أدوات (GPL v3).\nويندوز: IBMC-2.0.58.zip (المفضّل للتنزيل والنشر) أو IBMC-Setup-x64.exe · أندرويد: IBMC-Android.apk · آيفون (بدون توقيع): IBMC-iOS-unsigned.ipa",
+   "releasedAt": "2026-12-08T07:43:21Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-adawat.png?v=849346217",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-annotate.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-bleep.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-compress.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-edit.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-frame.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-metadata.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-qr.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-welcome1.png"
+   ],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-annotate.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-bleep.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-compress.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-edit.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-frame.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-metadata.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-qr.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-welcome1.png"
+    ],
+    "about": "IBMC — Ibrahim Multimedia Converter\n\nIB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIBMC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← IBMC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/"
+   },
+   "apks": [
+    {
+     "name": "IBMC-Android.apk",
+     "url": "https://github.com/ibrata2/ibra-adawat/releases/download/v2.0.58/IBMC-Android.apk",
+     "size": 65268384,
+     "abi": "universal",
+     "id": 849346217
+    }
+   ],
+   "size": 65268384,
+   "package": "com.ibrata2.ibmc",
+   "versionCode": 58,
+   "versionName": "2.0.58",
+   "label": "IBMC",
+   "minSdk": 29,
+   "_apkIcon": "icons/ibra-adawat.png",
+   "_apkId": 849346217
   },
   {
    "repo": "ibra-tube",
@@ -61,7 +126,7 @@
    "about": "تطبيق أندرويد لشاشة السيارة — أزرار كبيرة، شاشة عرضية.\n\nالصفحات (من الأعلى)\n\n• 🎬 فيديوهات — الفيديوهات بذاكرة الشاشة، الفلاش USB، الكارت أو الهارد: اختر المكان، افتح المجلد، اضغط على الفيديو. الفيديو التالي يشتغل وحده، وكل فيديو يكمل من وين وقفته.\n• 🎵 صوتيات — نفس الشي للأغاني، ومشغّل يكمل بالخلفية (تكرار، عشوائي) ويشتغل بأزرار الستيرن والبلوتوث.\n• ▶ يوتيوب — تصفّح وشاهد وحمّل.\n• ⬇ المحمّل — الصق رابط أو شاركه للتطبيق وحمّل بالجودة اللي تريدها.\n• 📁 ملفاتي و ⚙ الإعدادات.",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-08T07:31:43Z",
+   "pushedAt": "2026-12-08T07:43:55Z",
    "version": "v1.0.22",
    "releaseName": "IBRA TUBE 1.0.22",
    "releaseNotes": "IBRA TUBE — تطبيق شاشة السيارة (أندرويد)\nبرمجة وتطوير ابراهيم الخزرجي\n\nالتحميل: حمّل IBRA-TUBE-arm64.apk لأغلب الشاشات الحديثة، أو IBRA-TUBE-armv7.apk للشاشات القديمة. إذا ما تعرف نوع شاشتك جرّب arm64 أولاً.\n\n• 🎬 فيديوهات — تفتح الفيديو من ذاكرة الشاشة أو الفلاش أو الكارت أو الهارد\n• 🎵 صوتيات — تشغّل الأغاني من الذاكرة أو الفلاش، وتكمل بالخلفية، وتشتغل بأزرار الستيرن\n• ▶ يوتيوب — تصفّح وشاهد وحمّل\n• ⬇ المحمّل — الصق أي رابط وحمّل بالجودة اللي تريدها\n\nموقع البرامج: https://ibraprogram.netlify.app/\nتيليجرام: https://t.me/ibraprogram\nتيك توك: ibraprogram",
@@ -104,71 +169,6 @@
    "minSdk": 21,
    "_apkIcon": "icons/ibra-tube.png",
    "_apkId": 849307733
-  },
-  {
-   "repo": "ibra-adawat",
-   "kind": "android",
-   "name": "IBMC",
-   "description": "IBMC — Ibrahim Multimedia Converter",
-   "about": "IBMC — Ibrahim Multimedia Converter\n\nIB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIBMC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← IBMC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج",
-   "category": "",
-   "homepage": "",
-   "pushedAt": "2026-12-07T22:09:21Z",
-   "version": "v2.0.57",
-   "releaseName": "IBMC — Ibrahim Multimedia Converter 2.0.57",
-   "releaseNotes": "IBMC — Ibrahim Multimedia Converter — نسخة مطوّرة من أدوات (GPL v3).\nويندوز: IBMC-2.0.57.zip (المفضّل للتنزيل والنشر) أو IBMC-Setup-x64.exe · أندرويد: IBMC-Android.apk · آيفون (بدون توقيع): IBMC-iOS-unsigned.ipa",
-   "releasedAt": "2026-12-07T22:09:21Z",
-   "platforms": [
-    "android",
-    "ios",
-    "windows"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-adawat.png?v=847593777",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-annotate.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-bleep.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-compress.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-edit.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-frame.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-metadata.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-qr.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-welcome1.png"
-   ],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "shots": [
-     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-annotate.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-bleep.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-compress.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-edit.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-frame.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-metadata.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-qr.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/docs/media/screens/ar-welcome1.png"
-    ],
-    "about": "IBMC — Ibrahim Multimedia Converter\n\nIB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIBMC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← IBMC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-adawat/main/"
-   },
-   "apks": [
-    {
-     "name": "IBMC-Android.apk",
-     "url": "https://github.com/ibrata2/ibra-adawat/releases/download/v2.0.57/IBMC-Android.apk",
-     "size": 65268260,
-     "abi": "universal",
-     "id": 847593777
-    }
-   ],
-   "size": 65268260,
-   "package": "com.ibrata2.ibmc",
-   "versionCode": 57,
-   "versionName": "2.0.57",
-   "label": "IBMC",
-   "minSdk": 29,
-   "_apkIcon": "icons/ibra-adawat.png",
-   "_apkId": 847593777
   },
   {
    "repo": "ibdm-pro",
