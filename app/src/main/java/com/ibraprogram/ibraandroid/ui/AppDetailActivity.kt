@@ -128,7 +128,7 @@ class AppDetailActivity : BaseActivity() {
         action.text = if (r.status == AppStatus.OTHER) getString(R.string.act_open_site)
         else UiKit.actionLabel(this, r.status, task)
         action.isEnabled = r.status != AppStatus.INCOMPATIBLE && task?.phase != Phase.INSTALLING
-        UiKit.styleAction(action, r.status == AppStatus.OPEN)
+        UiKit.styleAction(action, r.status == AppStatus.OPEN, r.status == AppStatus.INCOMPATIBLE)
         action.setOnClickListener { handleAction(app, r.status) }
 
         val uninstall = findViewById<MaterialButton>(R.id.uninstall)

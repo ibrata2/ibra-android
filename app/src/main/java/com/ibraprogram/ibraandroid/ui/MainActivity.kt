@@ -107,7 +107,15 @@ class MainActivity : BaseActivity() {
             }
             render()
         }
-        findViewById<EditText>(R.id.search).addTextChangedListener(object : TextWatcher {
+        val search = findViewById<EditText>(R.id.search)
+        search.setOnEditorActionListener { _, _, _ -> closeKeyboard(); true }
+        list.addOnScrollListener(object : RecyclerView.OnScrollListener() {
+            override fun onScrollStateChanged(rv: RecyclerView, state: Int) {
+                if (state == RecyclerView.SCROLL_STATE_DRAGGING) closeKeyboard()
+            }
+        })
+        findViewById<MaterialButton>(R.id.btn_check).setOnClickListener { checkNow() }
+        search.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
             override fun onTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
             override fun afterTextChanged(s: Editable?) {
@@ -292,20 +300,54 @@ class MainActivity : BaseActivity() {
             .show()
         v.findViewById<MaterialButton>(R.id.check_now).setOnClickListener {
             dialog.dismiss()
-            lifecycleScope.launch {
-                swipe.isRefreshing = true
-                runCatching { CatalogRepository.refresh(this@MainActivity) }
-                swipe.isRefreshing = false
-                rebuild()
-                val n = CatalogRepository.catalog.value?.apps
-                    ?.count { Installed.status(this@MainActivity, it).status == AppStatus.UPDATE } ?: 0
-                if (n == 0) {
-                    Toast.makeText(this@MainActivity, R.string.checked_none, Toast.LENGTH_SHORT).show()
-                } else {
-                    chips.check(R.id.chip_updates)
-                }
+            checkNow()
+        }
+    }
+
+    /** Checks for new versions now (IBRA ANDROID itself included). */
+    private fun checkNow() {
+        closeKeyboard()
+        lifecycleScope.launch {
+            swipe.isRefreshing = true
+            offline = runCatching { CatalogRepository.refresh(this@MainActivity) }.isFailure
+            swipe.isRefreshing = false
+            val c = CatalogRepository.catalog.value
+            loaded = loaded || c != null
+            rebuild()
+            if (offline) {
+                Toast.makeText(this@MainActivity, R.string.err_network, Toast.LENGTH_SHORT).show()
+                return@launch
+            }
+            val self = c?.all?.firstOrNull { it.isSelf }?.let { Installed.status(this@MainActivity, it) }
+            val n = c?.all?.count { Installed.status(this@MainActivity, it).status == AppStatus.UPDATE } ?: 0
+            when {
+                self?.status == AppStatus.UPDATE -> Toast.makeText(this@MainActivity,
+                    getString(R.string.self_update_text, self.app.displayVersion), Toast.LENGTH_LONG).show()
+                n == 0 -> Toast.makeText(this@MainActivity, R.string.checked_none, Toast.LENGTH_SHORT).show()
+                else -> chips.check(R.id.chip_updates)
             }
         }
+    }
+
+    private fun closeKeyboard() {
+        val s = findViewById<EditText>(R.id.search)
+        s.clearFocus()
+        findViewById<View>(R.id.root).requestFocus()
+        ContextCompat.getSystemService(this, android.view.inputmethod.InputMethodManager::class.java)
+            ?.hideSoftInputFromWindow(s.windowToken, 0)
+    }
+
+    /** Tapping anywhere outside the search box closes the keyboard. */
+    override fun dispatchTouchEvent(ev: android.view.MotionEvent): Boolean {
+        if (ev.action == android.view.MotionEvent.ACTION_DOWN) {
+            val s = findViewById<EditText>(R.id.search)
+            if (s != null && s.hasFocus()) {
+                val r = android.graphics.Rect()
+                s.getGlobalVisibleRect(r)
+                if (!r.contains(ev.rawX.toInt(), ev.rawY.toInt())) closeKeyboard()
+            }
+        }
+        return super.dispatchTouchEvent(ev)
     }
 
     private fun showAbout() {

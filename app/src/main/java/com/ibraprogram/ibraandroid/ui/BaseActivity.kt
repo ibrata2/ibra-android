@@ -164,8 +164,13 @@ object UiKit {
         }
     }
 
-    fun styleAction(b: com.google.android.material.button.MaterialButton, tonal: Boolean) {
+    fun styleAction(b: com.google.android.material.button.MaterialButton, tonal: Boolean, muted: Boolean = false) {
         val ctx = b.context
+        if (muted) {
+            b.backgroundTintList = android.content.res.ColorStateList.valueOf(ContextCompat.getColor(ctx, R.color.ibra_stroke))
+            b.setTextColor(ContextCompat.getColor(ctx, R.color.ibra_muted))
+            return
+        }
         b.backgroundTintList = android.content.res.ColorStateList.valueOf(
             ContextCompat.getColor(ctx, if (tonal) R.color.ibra_red_soft else R.color.ibra_red))
         b.setTextColor(if (tonal) ContextCompat.getColor(ctx, R.color.ibra_red) else android.graphics.Color.WHITE)

@@ -56,6 +56,9 @@ class AppsAdapter(
         } else {
             meta += "v" + app.displayVersion
             UiKit.size(ctx, app.size).takeIf { it.isNotBlank() }?.let { meta += it }
+            if (item.row.status == AppStatus.INCOMPATIBLE) {
+                meta += ctx.getString(R.string.meta_android_min, UiKit.androidName(app.minSdk))
+            }
             if (item.row.status == AppStatus.UPDATE && item.row.installedVersion != null) {
                 meta += ctx.getString(R.string.meta_installed, item.row.installedVersion)
             }
@@ -66,7 +69,7 @@ class AppsAdapter(
         h.action.text = UiKit.actionLabel(ctx, item.row.status, task)
         h.action.isEnabled = item.row.status != AppStatus.INCOMPATIBLE && task?.phase != Phase.INSTALLING
         val tonal = item.row.status == AppStatus.OPEN || item.row.status == AppStatus.OTHER
-        UiKit.styleAction(h.action, tonal)
+        UiKit.styleAction(h.action, tonal, item.row.status == AppStatus.INCOMPATIBLE)
         UiKit.bindProgress(h.progress, task)
         val st = UiKit.statusText(ctx, task)
         h.status.text = st

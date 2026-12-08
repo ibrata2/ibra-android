@@ -2,6 +2,8 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/root"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/ibra_bg"
@@ -45,6 +47,14 @@
         </LinearLayout>
 
         <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_check"
+            style="@style/Ibra.IconButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="@string/check_now"
+            app:icon="@drawable/ic_refresh" />
+
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_settings"
             style="@style/Ibra.IconButton"
             android:layout_width="48dp"
@@ -73,6 +83,7 @@
         android:imeOptions="actionSearch"
         android:importantForAutofill="no"
         android:inputType="text"
+        android:selectAllOnFocus="false"
         android:maxLines="1"
         android:paddingHorizontal="14dp"
         android:textColor="@color/ibra_text"
