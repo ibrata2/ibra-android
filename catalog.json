@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-11T02:45:03+00:00",
+ "generatedAt": "2026-12-11T19:49:54+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,7 +12,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل تطبيقاتي. أي تطبيق تنزل له نسخة أندرويد جديدة يظهر بالمتجر لحاله، والبرامج اللي نسخها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف التطبيق نفسه، ومعاها الشرح وصور التطبيق.\n• من تنزل نسخة جديدة، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-10T08:22:17Z",
+   "pushedAt": "2026-12-11T02:45:05Z",
    "version": "v1.0.5",
    "releaseName": "IBRA ANDROID v1.0.5",
    "releaseNotes": "IBRA ANDROID v1.0.5\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -52,6 +52,56 @@
    "minSdk": 21,
    "_apkIcon": "icons/ibra-android.png",
    "_apkId": 849578494
+  },
+  {
+   "repo": "ibra-laser-tag-ar",
+   "kind": "android",
+   "name": "ليزر IBRA",
+   "description": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي…",
+   "about": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي ليزر من منتصف الكاميرا.",
+   "category": "ألعاب",
+   "homepage": "",
+   "pushedAt": "2026-12-11T18:41:52Z",
+   "version": "v1.1",
+   "releaseName": "IBRA LASER TAG AR v1.1",
+   "releaseNotes": "ليزر IBRA — حرب الليزر بالواقع المعزز 🔫✨\n• IBRA-LASER-TAG-AR.apk — أندرويد (جهاز يدعم ARCore / خدمات Google Play للواقع المعزز)\n• IBRA-LASER-TAG-AR.ipa — آيفون iOS 15+ (غير موقّع — وقّعه بشهادتك)\n\nطريقة اللعب\n1. واحد يضغط إنشاء غرفة جديدة ← يطلع كود 4 أرقام، والبقية يكتبون الكود ← انضمام\n2. كل لاعب يثبت نفس المكان: يمسح العلامة المطبوعة (ملف print/IBRA_Marker_A4.pdf بحجم حقيقي 20 سم) أو تحديد يدوي لنفس النقطة على الأرض + السهم باتجاه الباب\n3. المضيف يضغط ابدأ الجولة — 3 دقائق، والفائز صاحب أكثر إقصاءات 🏆\n\nيحتاج إنترنت (واي فاي أو بيانات). برمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-12-11T18:41:53Z",
+   "platforms": [
+    "android",
+    "ios"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-laser-tag-ar.png?v=866724853",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/art/screenshot.png"
+   ],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/art/screenshot.png"
+    ],
+    "about": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي ليزر من منتصف الكاميرا.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-LASER-TAG-AR.apk",
+     "url": "https://github.com/ibrata2/ibra-laser-tag-ar/releases/download/v1.1/IBRA-LASER-TAG-AR.apk",
+     "size": 3132441,
+     "abi": "universal",
+     "id": 866724853
+    }
+   ],
+   "size": 3132441,
+   "package": "com.ibraprogram.lasertag",
+   "versionCode": 2,
+   "versionName": "1.1",
+   "label": "ليزر IBRA",
+   "minSdk": 24,
+   "_apkIcon": "icons/ibra-laser-tag-ar.png",
+   "_apkId": 866724853
   },
   {
    "repo": "ibra-worm",
@@ -1114,7 +1164,7 @@
    "about": "تطبيق ويندوز يفتح المواقع والتطبيقات المحجوبة (مثل تليكرام).\n\nالمميزات\n• ثلاث طرق اتصال\n• WARP مجاني: سيرفر Cloudflare المجاني، يتسجل تلقائياً بدون حساب\n• كسر الحجب بدون سيرفر: تقطيع TLS + DNS مشفّر ضد الحجب المعتمد على اسم الموقع\n• وضعين: بروكسي النظام (بدون صلاحيات) أو كل الجهاز (TUN، يحتاج مسؤول) — يشمل تليكرام وكل البرامج\n• توجيه ذكي: المواقع العراقية تروح مباشرة والباقي عبر السيرفر\n• حظر الإعلانات، DNS مشفّر (Cloudflare / Google / Quad9 / AdGuard)\n• فحص سرعة حقيقي لكل السيرفرات، ترتيب، اختيار الأسرع، حذف المعطلة\n• عرض IP والدولة بعد الاتصال، سرعة التنزيل والرفع، مؤقت\n• أيقونة بجانب الساعة، تشغيل مع الويندوز، اتصال تلقائي\n• عربي / English، ثيمات: ذهبي، أحمر، فاتح، حسب النظام\n• تحديث تلقائي من داخل التطبيق\n• روابط MTProto (tg://proxy) تنفتح مباشرة داخل تليكرام",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-10T22:52:24Z",
+   "pushedAt": "2026-12-11T15:12:45Z",
    "version": "v1.0.9",
    "releaseName": "IBRA VPN 1.0.9",
    "releaseNotes": "",
@@ -1620,7 +1670,7 @@
    "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-10T11:20:05Z",
+   "pushedAt": "2026-12-11T05:56:55Z",
    "version": "v1.0.8",
    "releaseName": "IBRA PROGRAM v1.0.8",
    "releaseNotes": "IBRA PROGRAM v1.0.8\nمتجر برامج IBRA PROGRAM للويندوز — كل البرامج بمكان واحد، تثبيت وتحديث تلقائي.\nحمّل IBRA-PROGRAM-Setup-1.0.8.exe وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -1676,7 +1726,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-11T01:33:22Z",
+   "pushedAt": "2026-12-11T18:09:25Z",
    "version": "v1.0.2",
    "releaseName": "IBRA IPHONE v1.0.2",
    "releaseNotes": "IBRA IPHONE v1.0.2\nمتجر تطبيقات IBRA PROGRAM للآيفون — كل التطبيقات بمكان واحد، تحميل وتوقيع بتطبيق التوقيع، وتنبيه بالتحديثات.\nوقّع الملف بتطبيق التوقيع مالتك وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
