@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-10T08:22:16+00:00",
+ "generatedAt": "2026-12-11T02:45:03+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,7 +12,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل تطبيقاتي. أي تطبيق تنزل له نسخة أندرويد جديدة يظهر بالمتجر لحاله، والبرامج اللي نسخها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف التطبيق نفسه، ومعاها الشرح وصور التطبيق.\n• من تنزل نسخة جديدة، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-09T19:06:29Z",
+   "pushedAt": "2026-12-10T08:22:17Z",
    "version": "v1.0.5",
    "releaseName": "IBRA ANDROID v1.0.5",
    "releaseNotes": "IBRA ANDROID v1.0.5\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -54,6 +54,57 @@
    "_apkId": 849578494
   },
   {
+   "repo": "ibra-worm",
+   "kind": "android",
+   "name": "IBRA WORM",
+   "description": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون",
+   "about": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون\n\n🎮 فكرة اللعبة\n• دودتك تمشي ورا الماوس/إصبعك، تاكل النقاط الملوّنة وتكبر.\n• التسريع ⚡ يخليك أسرع بس تخسر شوية من طولك (تنزل نقاط وراك).\n• إذا راسك ضرب بجسم دودة ثانية — تموت وتتحول أكل. وإذا راسهم ضرب بجسمك — يصيرون أكل إلك.\n• لفّ حول المنافسين وحاصرهم، أو اقطع طريقهم بالتسريع.\n• حافة الساحة الحمرة = موت.\n• النقاط: كل جولة تربح (أكبر طول ÷ 10) + 20 لكل قتل. النقاط تفتح أشكال جديدة.\n\n🎨 الأشكال (54)\n• 38 شكل مرسوم (راس + جسم + ذيل) بـ app/skins/ — صورها الأصلية وطريقة قصها بـ art/\n• 16 نقش مرسوم بالكود بـ app/js/skins.js\n• الدرجات: عادي · نادر · ملحمي · أسطوري (الأسطوري يحتاج جواهر هم). التطوير بالجواهر لحد ★★★\n\n🧲 الأغراض\n\n🌐 الأوضاع\n• فردي ضد الدود المنافس\n• أونلاين: غرف برمز (مثل K7QX0)، صاحب الغرفة يشغّل اللعبة والباقين ينضمون. الاتصال عن طريق خادم MQTT عام (app/js/net.js) — ما يحتاج خادم خاص\n• جماعي بنفس الجهاز: لحد 4، الشاشة تنقسم\n• التلفزيون: داخل IBRA ARCADE (index.html?arcade=1)، الموبايلات جويستكات\n\n⌨️ التحكم\n\n📱 المنصات",
+   "category": "ألعاب",
+   "homepage": "",
+   "pushedAt": "2026-12-10T18:30:08Z",
+   "version": "v1.1.0",
+   "releaseName": "IBRA WORM v1.1.0 — دودة إبرا",
+   "releaseNotes": "IBRA WORM — دودة إبرا 🐛\n\n🆕 الإصدار 1.1.0\n• 🎨 38 شكل جديد مرسوم، صار المجموع 54: نمر، تنين، أسد، كوبرا، تمساح، حوت، بجعة، ثور، بقرة، قرش، ديناصور، نار، ثلج، كهرباء، مجرّة، روبوت، ألماس، علم العراق، بوابة بابل، تمر العراق، الملك الذهبي، وأكلات (ركية، فراولة، كيوي، سوشي، دونات…)\n• 🛒 المتجر: الأشكال على درجات (عادي، نادر، ملحمي، أسطوري)، تشتريها بالعملات، والأسطورية تحتاج جواهر هم\n• ⭐ تطوير الشكل بالجواهر: ★ بداية أطول · ★★ هالة مضيئة · ★★★ شرارات ومغناطيس أقوى\n• 🧲 مغناطيس: يسحب الأكل والعملات من بعيد لمدة 12 ثانية\n• 🛡️ درع: يحميك مرة وحدة، إذا ضربت بدودة أو بالحافة ما تموت\n• 🪙 عملات و💎 جواهر نادرة بالساحة، والدود الكبير يوگّع عملات وجوهرة من يموت\n• 🏳️ الأعلام: اختار علمك (30 علم) ويطلع جنب اسمك وبلوحة الأقوى\n• 🌐 أونلاين: سوّي غرفة وشارك رمزها ويّه أصدقائك، أو ادخل غرفة مفتوحة من القائمة\n• 👥 جماعي بنفس الجهاز: لحد 4 لاعبين والشاشة تنقسم (كيبورد + يد تحكم)\n• 📺 نسخة التلفزيون داخل تطبيق IBRA ARCADE: الموبايلات جويستكات، لحد 4 لاعبين\n\n📥 التحميل\n\nبرمجة وتطوير إبراهيم الخزرجي · الموقع: ibraprogram.netlify.app · Telegram: t.me/ibraprogram · TikTok: @ibraprogram",
+   "releasedAt": "2026-12-10T18:30:09Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-worm.png?v=861717870",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/build/icon.png"
+   ],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/app/icon.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/build/icon.png"
+    ],
+    "about": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون\n\n🎮 فكرة اللعبة\n• دودتك تمشي ورا الماوس/إصبعك، تاكل النقاط الملوّنة وتكبر.\n• التسريع ⚡ يخليك أسرع بس تخسر شوية من طولك (تنزل نقاط وراك).\n• إذا راسك ضرب بجسم دودة ثانية — تموت وتتحول أكل. وإذا راسهم ضرب بجسمك — يصيرون أكل إلك.\n• لفّ حول المنافسين وحاصرهم، أو اقطع طريقهم بالتسريع.\n• حافة الساحة الحمرة = موت.\n• النقاط: كل جولة تربح (أكبر طول ÷ 10) + 20 لكل قتل. النقاط تفتح أشكال جديدة.\n\n🎨 الأشكال (54)\n• 38 شكل مرسوم (راس + جسم + ذيل) بـ app/skins/ — صورها الأصلية وطريقة قصها بـ art/\n• 16 نقش مرسوم بالكود بـ app/js/skins.js\n• الدرجات: عادي · نادر · ملحمي · أسطوري (الأسطوري يحتاج جواهر هم). التطوير بالجواهر لحد ★★★\n\n🧲 الأغراض\n\n🌐 الأوضاع\n• فردي ضد الدود المنافس\n• أونلاين: غرف برمز (مثل K7QX0)، صاحب الغرفة يشغّل اللعبة والباقين ينضمون. الاتصال عن طريق خادم MQTT عام (app/js/net.js) — ما يحتاج خادم خاص\n• جماعي بنفس الجهاز: لحد 4، الشاشة تنقسم\n• التلفزيون: داخل IBRA ARCADE (index.html?arcade=1)، الموبايلات جويستكات\n\n⌨️ التحكم\n\n📱 المنصات",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-WORM-1.1.0-android.apk",
+     "url": "https://github.com/ibrata2/ibra-worm/releases/download/v1.1.0/IBRA-WORM-1.1.0-android.apk",
+     "size": 10037382,
+     "abi": "universal",
+     "id": 861717870
+    }
+   ],
+   "size": 10037382,
+   "package": "com.ibraprogram.ibraworm",
+   "versionCode": 10100,
+   "versionName": "1.1.0",
+   "label": "IBRA WORM",
+   "minSdk": 22,
+   "_apkIcon": "icons/ibra-worm.png",
+   "_apkId": 861717870
+  },
+  {
    "repo": "ibra-arcade",
    "kind": "android",
    "name": "IBRA ARCADE",
@@ -61,15 +112,15 @@
    "about": "تطبيق للتلفزيون (Android TV / TV Box / تابلت) يخلّي الموبايل جويستك.\nتفتح التطبيق على التلفزيون، تمسح الكود بكاميرا الموبايل، ويصير الموبايل عصا تحكم — بدون تنزيل أي تطبيق على الموبايل.\n\n• لحد 4 لاعبين على نفس الواي فاي، كل واحد بلونه واسمه\n• الجويستك والأزرار تتغير حسب اللعبة\n• وضع الماوس: الموبايل يصير لوحة لمس تحرك مؤشر على التلفزيون\n• ريموت التلفزيون يشتغل هم\n• فحص وتثبيت التحديث من داخل التطبيق\n\nالألعاب\n\nشلون يشتغل\n\n• app/src/main/java/.../PadServer.java — خادم ملفات + WebSocket بجافا خالصة (بدون مكتبات)\n• app/src/main/assets/web/tv/ — واجهة التلفزيون\n• app/src/main/assets/web/pad/ — صفحة الجويستك اللي تنفتح بالموبايل\n• app/src/main/assets/web/games.json — قائمة الألعاب وأزرار كل لعبة\n\nإضافة لعبة جديدة\n1. اللعبة تكون HTML وتنلعب بالكيبورد (الأسهم/Enter/حروف).\n2. تنحط بـ assets/web/games// (أو تنجاب بملف البناء مثل حبل النجاة).\n3. تنضاف بـ games.json ويه أزرارها:\n\n• nav اختياري: محدد CSS لشاشات قوائم اللعبة (مثل \".screen.show\") حتى الأسهم تتنقل بين أزرارها.\n• input: \"pad\": اللعبة ما تستلم كيبورد، بس رسائل ibraPad فيها رقم اللاعب (لألعاب أكثر من لاعب). وتستلم ibraPlayers بقائمة اللاعبين، وتكدر ترسل ibraVibrate حتى يهتز موبايل لاعب.\n• stick: \"wheel\" يخلي الجويستك سكان عرضي، وpedals: true يخلي الأزرار دواسات. الموبايل يرسل قيمة السكان الدقيقة للعبة برسالة ibraAxis {p,x,y}.\n• keymap اختياري: يحوّل أزرار لاعب 2/3/4 لأزرار ثانية حتى كل لاعب يتحكم بشخصيته.\n• واللعبة تكدر تستلم رقم اللاعب مباشرة:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-10T08:17:11Z",
-   "version": "v1.3.0",
-   "releaseName": "IBRA ARCADE 1.3.0",
-   "releaseNotes": "IBRA ARCADE 1.3.0 — سيارات جماعي 🚗\n\n• لعبة جديدة: IBRA CARS — سيارات جماعي، لحد 4 لاعبين، والبوتات يكملون العدد\n• 6 سيارات: ستوتة، سايبا، برازيلي، تكسي، بيكب، جكسارة، كل وحدة بسرعتها وتحكمها وقوتها\n• سباق بغداد: 3 دورات بشوارع الكرادة وأبو نؤاس، وجسر فوك دجلة\n• ساحة التصادم: لكط صواريخ وألغام وزيت وتصليح، والأخير اللي يبقى يفوز\n• نيترو بكل السيارات، وتعليقات عراقية من تصطدمون\n• الكاميرا من فوك وتشمل كل اللاعبين بنفس الشاشة\n• صفحة الموبايل للسيارات صارت سكان عرضي للف ودواسات كبيرة: بانزين، بريك/ريوس، نيترو، سلاح\n• الموبايل يهتز من تصطدم أو تنضرب\n\nالتثبيت: دوس \"تحديث\" من داخل التطبيق، أو نزّل ملف IBRA-ARCADE-...-android-tv.apk وثبته على التلفزيون.\n\nبرمجة وتطوير ابراهيم الخزرجي — ibraprogram.netlify.app · t.me/ibraprogram · TikTok: ibraprogram",
-   "releasedAt": "2026-12-10T08:17:12Z",
+   "pushedAt": "2026-12-10T18:18:18Z",
+   "version": "v1.4.0",
+   "releaseName": "IBRA ARCADE 1.4.0",
+   "releaseNotes": "IBRA ARCADE 1.4.0 — دودة إبرا 🐛\n\n• لعبة جديدة: IBRA WORM — دودة إبرا، لحد 4 لاعبين على نفس التلفزيون\n• الشاشة تنقسم لكل لاعب، والدود المنافس (بوتات) يملّي الساحة\n• العصا بالموبايل للتوجيه، وA تسريع\n• قبل البدء: X / Y يغيّر شكل دودتك (أكثر من 50 شكل: نمر، تنين، أسد، علم العراق، بابل، تمر…)\n• مغناطيس 🧲 ودرع 🛡️ وعملات 🪙 وجواهر 💎 بالساحة\n• إذا انأكلت ترجع بعد 3 ثواني، والموبايل يهتز\n\nالتثبيت: دوس \"تحديث\" من داخل التطبيق، أو نزّل ملف IBRA-ARCADE-...-android-tv.apk وثبته على التلفزيون.\n\nبرمجة وتطوير ابراهيم الخزرجي — ibraprogram.netlify.app · t.me/ibraprogram · TikTok: ibraprogram",
+   "releasedAt": "2026-12-10T18:18:18Z",
    "platforms": [
     "android"
    ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-arcade.png?v=859361167",
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-arcade.png?v=861670176",
    "screenshots": [
     "https://raw.githubusercontent.com/ibrata2/ibra-arcade/main/docs/icon.png"
    ],
@@ -86,21 +137,67 @@
    },
    "apks": [
     {
-     "name": "IBRA-ARCADE-1.3.0-android-tv.apk",
-     "url": "https://github.com/ibrata2/ibra-arcade/releases/download/v1.3.0/IBRA-ARCADE-1.3.0-android-tv.apk",
-     "size": 77299729,
+     "name": "IBRA-ARCADE-1.4.0-android-tv.apk",
+     "url": "https://github.com/ibrata2/ibra-arcade/releases/download/v1.4.0/IBRA-ARCADE-1.4.0-android-tv.apk",
+     "size": 79823708,
      "abi": "universal",
-     "id": 859361167
+     "id": 861670176
     }
    ],
-   "size": 77299729,
+   "size": 79823708,
    "package": "com.ibraprogram.arcade",
-   "versionCode": 10300,
-   "versionName": "1.3.0",
+   "versionCode": 10400,
+   "versionName": "1.4.0",
    "label": "IBRA ARCADE",
    "minSdk": 21,
    "_apkIcon": "icons/ibra-arcade.png",
-   "_apkId": 859361167
+   "_apkId": 861670176
+  },
+  {
+   "repo": "ibra-player",
+   "kind": "android",
+   "name": "IBRA PLAYER",
+   "description": "برمجة و تطوير ابراهيم الخزرجي — Telegram",
+   "about": "برمجة و تطوير ابراهيم الخزرجي — Telegram\n\nA bilingual (Arabic / English) media player for Windows 10/11 (64-bit) with a customizable glass interface, plus an Android prototype.\n\nWindows desktop player (apps/windows)",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-10T08:46:16Z",
+   "version": "v1.0.11",
+   "releaseName": "IBRA PLAYER 1.0.11",
+   "releaseNotes": "IBRA PLAYER 1.0.11\nبرمجة و تطوير ابراهيم الخزرجي — https://t.me/ibraprogram\n\nويندوز / Windows 10-11 (64-bit)\n• IBRA PLAYER Setup 1.0.11.exe — التنصيب (لا يحتاج صلاحيات المسؤول)\n• IBRA PLAYER Portable 1.0.11.zip — نسخة محمولة\n\nأندرويد — شاشة السيارة / الموبايل / التابلت\n• IBRA PLAYER Android 1.0.11.apk — Android 6.0+، كل القياسات (1024×600، 1280×720، 1920×720، عمودي)، لمس + أزرار الدركسون\n\nEvery Windows build is played through an automated real-media test (H.264, HEVC, AV1, VP9, MPEG, WMV, 4K HDR, MP3, FLAC, DTS, TrueHD, Arabic subtitles…) and a normal start-up check before it is published.",
+   "releasedAt": "2026-12-10T08:46:17Z",
+   "platforms": [
+    "android",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-player.png?v=859468304",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-player/main/apps/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [],
+    "about": "برمجة و تطوير ابراهيم الخزرجي — Telegram\n\nA bilingual (Arabic / English) media player for Windows 10/11 (64-bit) with a customizable glass interface, plus an Android prototype.\n\nWindows desktop player (apps/windows)",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-player/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA.PLAYER.Android.1.0.11.apk",
+     "url": "https://github.com/ibrata2/ibra-player/releases/download/v1.0.11/IBRA.PLAYER.Android.1.0.11.apk",
+     "size": 8357718,
+     "abi": "universal",
+     "id": 859468304
+    }
+   ],
+   "size": 8357718,
+   "package": "com.ibrata2.player",
+   "versionCode": 20,
+   "versionName": "1.0.11",
+   "label": "IBRA PLAYER",
+   "minSdk": 23,
+   "_apkIcon": "icons/ibra-player.png",
+   "_apkId": 859468304
   },
   {
    "repo": "ibra-zombie",
@@ -1017,7 +1114,7 @@
    "about": "تطبيق ويندوز يفتح المواقع والتطبيقات المحجوبة (مثل تليكرام).\n\nالمميزات\n• ثلاث طرق اتصال\n• WARP مجاني: سيرفر Cloudflare المجاني، يتسجل تلقائياً بدون حساب\n• كسر الحجب بدون سيرفر: تقطيع TLS + DNS مشفّر ضد الحجب المعتمد على اسم الموقع\n• وضعين: بروكسي النظام (بدون صلاحيات) أو كل الجهاز (TUN، يحتاج مسؤول) — يشمل تليكرام وكل البرامج\n• توجيه ذكي: المواقع العراقية تروح مباشرة والباقي عبر السيرفر\n• حظر الإعلانات، DNS مشفّر (Cloudflare / Google / Quad9 / AdGuard)\n• فحص سرعة حقيقي لكل السيرفرات، ترتيب، اختيار الأسرع، حذف المعطلة\n• عرض IP والدولة بعد الاتصال، سرعة التنزيل والرفع، مؤقت\n• أيقونة بجانب الساعة، تشغيل مع الويندوز، اتصال تلقائي\n• عربي / English، ثيمات: ذهبي، أحمر، فاتح، حسب النظام\n• تحديث تلقائي من داخل التطبيق\n• روابط MTProto (tg://proxy) تنفتح مباشرة داخل تليكرام",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-10T03:09:29Z",
+   "pushedAt": "2026-12-10T22:52:24Z",
    "version": "v1.0.9",
    "releaseName": "IBRA VPN 1.0.9",
    "releaseNotes": "",
@@ -1083,52 +1180,6 @@
    "minSdk": 24,
    "_apkIcon": "icons/IBRA-VPN.png",
    "_apkId": 788229232
-  },
-  {
-   "repo": "ibra-player",
-   "kind": "android",
-   "name": "iBRA PLAYER",
-   "description": "برمجة و تطوير ابراهيم الخزرجي — Telegram",
-   "about": "برمجة و تطوير ابراهيم الخزرجي — Telegram\n\nA bilingual (Arabic / English) media player for Windows 10/11 (64-bit) with a customizable glass interface, plus an Android prototype.\n\nWindows desktop player (apps/windows)",
-   "category": "",
-   "homepage": "",
-   "pushedAt": "2026-11-23T18:28:58Z",
-   "version": "v1.0.10",
-   "releaseName": "iBRA PLAYER 1.0.10",
-   "releaseNotes": "iBRA PLAYER 1.0.10\nبرمجة و تطوير ابراهيم الخزرجي — https://t.me/ibraprogram\n\nويندوز / Windows 10-11 (64-bit)\n• iBRA PLAYER Setup 1.0.10.exe — التنصيب (لا يحتاج صلاحيات المسؤول)\n• iBRA PLAYER Portable 1.0.10.zip — نسخة محمولة\n\nأندرويد — شاشة السيارة / الموبايل / التابلت\n• iBRA PLAYER Android 1.0.10.apk — Android 6.0+، كل القياسات (1024×600، 1280×720، 1920×720، عمودي)، لمس + أزرار الدركسون\n\nEvery Windows build is played through an automated real-media test (H.264, HEVC, AV1, VP9, MPEG, WMV, 4K HDR, MP3, FLAC, DTS, TrueHD, Arabic subtitles…) and a normal start-up check before it is published.",
-   "releasedAt": "2026-11-23T18:28:59Z",
-   "platforms": [
-    "android",
-    "windows"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-player.png?v=784074605",
-   "screenshots": [],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-player/main/apps/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "shots": [],
-    "about": "برمجة و تطوير ابراهيم الخزرجي — Telegram\n\nA bilingual (Arabic / English) media player for Windows 10/11 (64-bit) with a customizable glass interface, plus an Android prototype.\n\nWindows desktop player (apps/windows)",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-player/main/"
-   },
-   "apks": [
-    {
-     "name": "iBRA.PLAYER.Android.1.0.10.apk",
-     "url": "https://github.com/ibrata2/ibra-player/releases/download/v1.0.10/iBRA.PLAYER.Android.1.0.10.apk",
-     "size": 8355546,
-     "abi": "universal",
-     "id": 784074605
-    }
-   ],
-   "size": 8355546,
-   "package": "com.ibrata2.player",
-   "versionCode": 19,
-   "versionName": "1.0.10",
-   "label": "iBRA PLAYER",
-   "minSdk": 23,
-   "_apkIcon": "icons/ibra-player.png",
-   "_apkId": 784074605
   },
   {
    "repo": "ibra-castle-ar",
@@ -1502,6 +1553,94 @@
    "_apkId": 723680888
   },
   {
+   "repo": "ibra-fonts",
+   "kind": "other",
+   "name": "IBRA FONTS",
+   "description": "IBRA FONT DOCTOR — طبيب الخطوط",
+   "about": "IBRA FONT DOCTOR — طبيب الخطوط\n\nبرنامج متخصص بالخطوط لـ Windows، بواجهة عربية (من اليمين لليسار) وإنجليزية كاملة.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-10T14:51:50Z",
+   "version": "v1.0.7",
+   "releaseName": "IBRA FONT DOCTOR 1.0.7",
+   "releaseNotes": "IBRA FONT DOCTOR 1.0.7\nطبيب الخطوط لـ Windows — برمجة وتطوير ابراهيم الخزرجي\n\n• فحص كل الخطوط: التالفة، المكررة، دعم العربية والإنجليزية، مشاكل Photoshop\n• تحويل الخطوط العربية القديمة (FS_ و MCS و Al-Hadith) إلى Unicode لتشتغل في Photoshop الحديث\n• المكرر بالشكل: دمج أو حذف النسخ المكررة\n• نسخ الخطوط لحاسبة ثانية بملف واحد جاهز للتثبيت\n• خطوط عربية موثوقة من Google Fonts\n• السجل والنسخ الاحتياطية والتراجع عن أي إصلاح\n\nالتثبيت: حمّل IBRA-Font-Doctor-Setup.exe وشغّله. إذا ظهر تحذير Windows: More info ← Run anyway.\nأو استخدم النسخة المحمولة IBRA-Font-Doctor-Portable-x64.zip (فك الضغط وشغّل IbraFontDoctor.exe).",
+   "releasedAt": "2026-12-10T14:51:50Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": null,
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-fonts/main/assets/ibrafont-256.png"
+   ],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": null,
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-fonts/main/assets/ibrafont-256.png"
+    ],
+    "about": "IBRA FONT DOCTOR — طبيب الخطوط\n\nبرنامج متخصص بالخطوط لـ Windows، بواجهة عربية (من اليمين لليسار) وإنجليزية كاملة.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-fonts/main/"
+   }
+  },
+  {
+   "repo": "ibra-clean-up",
+   "kind": "other",
+   "name": "IBRA CLEAN UP",
+   "description": "محلل المساحة ومنظف الملفات المؤقتة والكاش لويندوز — يكشف شنو ماكل مساحة القرص C وخصوصاً مجلد C:\\Users، يشرح كل مجلد شنو هو وهل حذفه آمن،…",
+   "about": "محلل المساحة ومنظف الملفات المؤقتة والكاش لويندوز — يكشف شنو ماكل مساحة القرص C وخصوصاً مجلد C:\\Users، يشرح كل مجلد شنو هو وهل حذفه آمن، ويخليك تحذف بالتحديد بعد ما تشوف الملفات.\n\nالمميزات\n• محلل المساحة: فحص سريع لأي مجلد أو قرص (افتراضياً C:\\Users) مع خريطة مرئية للأحجام، تنقل بين المجلدات، ملفات كل مجلد، وتفاصيل كاملة (الحجم، عدد الملفات، آخر تعديل).\n• شرح لكل مجلد: قاعدة معرفة تقول شنو هذا المجلد (AppData، كاش كروم، مشاريع كاب كات، نسخ الآيفون...) وتصنيفه: آمن / راجعه / لا تحذفه / نظام.\n• المؤقتة والكاش: Temp، كاش المتصفحات، كرت الشاشة، تقارير الأعطال، تحديثات ويندوز، سلة المحذوفات، تيليكرام، ديسكورد، npm/pip/Gradle...\n• تحميلات تلقائية بدون علمك: نموذج الذكاء حق كروم (Gemini Nano) مع زر منع التحميل التلقائي، نماذج Edge، نسخ الآيفون الاحتياطية (iTunes / Apple Devices)، تحديثات IPSW، ملفات 3uTools، كاش أوفيس.\n• المونتاج والتصميم: كاش ومسودات CapCut (كل مشروع لوحده بحجمه وتاريخه)، كاش Adobe (بريمير، أفتر، فوتوشوب، Camera Raw) والحفظ التلقائي والمعاينات.\n• الملفات الكبيرة: أكبر 1500 ملف مع فلترة حسب النوع والحجم والعمر والبحث.\n• اقتراحات ذكية: node_modules والبيئات البرمجية القديمة، ملفات ISO والمثبتات الضخمة، أكبر مجلدات AppData.\n• حذف آمن: تأكيد يعرض كل العناصر، اختيار سلة المحذوفات أو حذف نهائي، حماية مجلدات النظام، تخطي الاختصارات والـ Junction، وسجل لكل عملية حذف.\n• مخلفات التثبيت (Windows Installer Cleaner): يفحص C:\\Windows\\Installer بمحرك مستقل — Windows Installer API (ProductsEx / PatchesEx عبر كائن COM الرسمي، بكل السياقات والحسابات، 32 و64 بت) + تحقق ثاني من سجل الويندوز. لا يستخدم Win32_Product. التصنيف: مستخدمة / يتيمة محتملة / مستثناة / غير معروفة. أي فحص ناقص",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-10T14:52:02Z",
+   "version": "v2.1.2",
+   "releaseName": "IBRA CLEAN UP 2.1.2",
+   "releaseNotes": "IBRA CLEAN UP 2.1.2 — آخر إصدار\n\nالجديد بقسم البرامج\n• على أي قرص: كل برنامج أو لعبة يبين جنبه القرص (C: أو D: ...)، وتكدر تفلتر القائمة حسب القرص.\n• قياس الحجم الحقيقي: زر يقيس مجلد كل برنامج فعلياً بدل الرقم التقديري المسجل بويندوز (الرقم التقديري يطلع جنبه ~)، ويرتب القائمة من الأكبر.\n• افتح الملفات: زر المجلد يفتح مكان البرنامج مباشرة.\n• التفاصيل: صفحة لكل برنامج تبين المساحة الكلية اللي ماخذها (ملفاته + بياناته بـ AppData)، وكم منها على كل قرص، وكل مجلداته مع زر فتح لكل واحد، وزر الإزالة.\n\nالتثبيت\n1. حمّل IBRA-CLEAN-UP-Setup-2.1.2.exe وشغّله (فوق النسخة القديمة عادي).\n2. إذا طلع تحذير SmartScreen اضغط \"مزيد من المعلومات\" ثم \"تشغيل على أي حال\".\n\nالملف: IBRA-CLEAN-UP-Setup-2.1.2.exe — 81 MB — ويندوز 10/11 (64-bit)\n\nSHA-256: 909b11634b089b1790a78aa1d56456cc897710bb9499dfdf4540c452857f7fe5\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-12-10T14:47:34Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-clean-up/main/build/icon.png",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-clean-up/main/build/icon.png",
+    "shots": [],
+    "about": "محلل المساحة ومنظف الملفات المؤقتة والكاش لويندوز — يكشف شنو ماكل مساحة القرص C وخصوصاً مجلد C:\\Users، يشرح كل مجلد شنو هو وهل حذفه آمن، ويخليك تحذف بالتحديد بعد ما تشوف الملفات.\n\nالمميزات\n• محلل المساحة: فحص سريع لأي مجلد أو قرص (افتراضياً C:\\Users) مع خريطة مرئية للأحجام، تنقل بين المجلدات، ملفات كل مجلد، وتفاصيل كاملة (الحجم، عدد الملفات، آخر تعديل).\n• شرح لكل مجلد: قاعدة معرفة تقول شنو هذا المجلد (AppData، كاش كروم، مشاريع كاب كات، نسخ الآيفون...) وتصنيفه: آمن / راجعه / لا تحذفه / نظام.\n• المؤقتة والكاش: Temp، كاش المتصفحات، كرت الشاشة، تقارير الأعطال، تحديثات ويندوز، سلة المحذوفات، تيليكرام، ديسكورد، npm/pip/Gradle...\n• تحميلات تلقائية بدون علمك: نموذج الذكاء حق كروم (Gemini Nano) مع زر منع التحميل التلقائي، نماذج Edge، نسخ الآيفون الاحتياطية (iTunes / Apple Devices)، تحديثات IPSW، ملفات 3uTools، كاش أوفيس.\n• المونتاج والتصميم: كاش ومسودات CapCut (كل مشروع لوحده بحجمه وتاريخه)، كاش Adobe (بريمير، أفتر، فوتوشوب، Camera Raw) والحفظ التلقائي والمعاينات.\n• الملفات الكبيرة: أكبر 1500 ملف مع فلترة حسب النوع والحجم والعمر والبحث.\n• اقتراحات ذكية: node_modules والبيئات البرمجية القديمة، ملفات ISO والمثبتات الضخمة، أكبر مجلدات AppData.\n• حذف آمن: تأكيد يعرض كل العناصر، اختيار سلة المحذوفات أو حذف نهائي، حماية مجلدات النظام، تخطي الاختصارات والـ Junction، وسجل لكل عملية حذف.\n• مخلفات التثبيت (Windows Installer Cleaner): يفحص C:\\Windows\\Installer بمحرك مستقل — Windows Installer API (ProductsEx / PatchesEx عبر كائن COM الرسمي، بكل السياقات والحسابات، 32 و64 بت) + تحقق ثاني من سجل الويندوز. لا يستخدم Win32_Product. التصنيف: مستخدمة / يتيمة محتملة / مستثناة / غير معروفة. أي فحص ناقص",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-clean-up/main/"
+   }
+  },
+  {
+   "repo": "ibra-program",
+   "kind": "other",
+   "name": "IBRA PROGRAM",
+   "description": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل…",
+   "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-10T11:20:05Z",
+   "version": "v1.0.8",
+   "releaseName": "IBRA PROGRAM v1.0.8",
+   "releaseNotes": "IBRA PROGRAM v1.0.8\nمتجر برامج IBRA PROGRAM للويندوز — كل البرامج بمكان واحد، تثبيت وتحديث تلقائي.\nحمّل IBRA-PROGRAM-Setup-1.0.8.exe وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-12-10T08:30:26Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-program/main/icon.png",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-program/main/icon.png",
+    "shots": [],
+    "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-program/main/"
+   }
+  },
+  {
    "repo": "ibra-ai-studio",
    "kind": "other",
    "name": "IBRA AI STUDIO",
@@ -1537,7 +1676,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-10T07:38:21Z",
+   "pushedAt": "2026-12-11T01:33:22Z",
    "version": "v1.0.2",
    "releaseName": "IBRA IPHONE v1.0.2",
    "releaseNotes": "IBRA IPHONE v1.0.2\nمتجر تطبيقات IBRA PROGRAM للآيفون — كل التطبيقات بمكان واحد، تحميل وتوقيع بتطبيق التوقيع، وتنبيه بالتحديثات.\nوقّع الملف بتطبيق التوقيع مالتك وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -1555,62 +1694,6 @@
     "about": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
     "override": {},
     "raw": "https://raw.githubusercontent.com/ibrata2/ibra-iphone/main/"
-   }
-  },
-  {
-   "repo": "ibra-program",
-   "kind": "other",
-   "name": "IBRA PROGRAM",
-   "description": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل…",
-   "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
-   "category": "",
-   "homepage": "",
-   "pushedAt": "2026-12-09T22:31:03Z",
-   "version": "v1.0.7",
-   "releaseName": "IBRA PROGRAM v1.0.7",
-   "releaseNotes": "IBRA PROGRAM v1.0.7\nمتجر برامج IBRA PROGRAM للويندوز — كل البرامج بمكان واحد، تثبيت وتحديث تلقائي.\nحمّل IBRA-PROGRAM-Setup-1.0.7.exe وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
-   "releasedAt": "2026-12-08T17:19:13Z",
-   "platforms": [
-    "windows"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-program/main/icon.png",
-   "screenshots": [],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-program/main/icon.png",
-    "shots": [],
-    "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-program/main/"
-   }
-  },
-  {
-   "repo": "ibra-clean-up",
-   "kind": "other",
-   "name": "IBRA CLEAN UP",
-   "description": "محلل المساحة ومنظف الملفات المؤقتة والكاش لويندوز — يكشف شنو ماكل مساحة القرص C وخصوصاً مجلد C:\\Users، يشرح كل مجلد شنو هو وهل حذفه آمن،…",
-   "about": "محلل المساحة ومنظف الملفات المؤقتة والكاش لويندوز — يكشف شنو ماكل مساحة القرص C وخصوصاً مجلد C:\\Users، يشرح كل مجلد شنو هو وهل حذفه آمن، ويخليك تحذف بالتحديد بعد ما تشوف الملفات.\n\nالمميزات\n• محلل المساحة: فحص سريع لأي مجلد أو قرص (افتراضياً C:\\Users) مع خريطة مرئية للأحجام، تنقل بين المجلدات، ملفات كل مجلد، وتفاصيل كاملة (الحجم، عدد الملفات، آخر تعديل).\n• شرح لكل مجلد: قاعدة معرفة تقول شنو هذا المجلد (AppData، كاش كروم، مشاريع كاب كات، نسخ الآيفون...) وتصنيفه: آمن / راجعه / لا تحذفه / نظام.\n• المؤقتة والكاش: Temp، كاش المتصفحات، كرت الشاشة، تقارير الأعطال، تحديثات ويندوز، سلة المحذوفات، تيليكرام، ديسكورد، npm/pip/Gradle...\n• تحميلات تلقائية بدون علمك: نموذج الذكاء حق كروم (Gemini Nano) مع زر منع التحميل التلقائي، نماذج Edge، نسخ الآيفون الاحتياطية (iTunes / Apple Devices)، تحديثات IPSW، ملفات 3uTools، كاش أوفيس.\n• المونتاج والتصميم: كاش ومسودات CapCut (كل مشروع لوحده بحجمه وتاريخه)، كاش Adobe (بريمير، أفتر، فوتوشوب، Camera Raw) والحفظ التلقائي والمعاينات.\n• الملفات الكبيرة: أكبر 1500 ملف مع فلترة حسب النوع والحجم والعمر والبحث.\n• اقتراحات ذكية: node_modules والبيئات البرمجية القديمة، ملفات ISO والمثبتات الضخمة، أكبر مجلدات AppData.\n• حذف آمن: تأكيد يعرض كل العناصر، اختيار سلة المحذوفات أو حذف نهائي، حماية مجلدات النظام، تخطي الاختصارات والـ Junction، وسجل لكل عملية حذف.\n• مخلفات التثبيت (Windows Installer Cleaner): يفحص C:\\Windows\\Installer بمحرك مستقل — Windows Installer API (ProductsEx / PatchesEx عبر كائن COM الرسمي، بكل السياقات والحسابات، 32 و64 بت) + تحقق ثاني من سجل الويندوز. لا يستخدم Win32_Product. التصنيف: مستخدمة / يتيمة محتملة / مستثناة / غير معروفة. أي فحص ناقص",
-   "category": "",
-   "homepage": "",
-   "pushedAt": "2026-12-08T13:42:09Z",
-   "version": "v2.0.3",
-   "releaseName": "IBRA CLEAN UP 2.0.3",
-   "releaseNotes": "IBRA CLEAN UP 2.0.3 — آخر إصدار\n\nإصلاح\n• رسالة «Error opening file for writing» بالتنصيب فوق نسخة شغّالة: ملف التثبيت صار يسكّر البرنامج بنفسه حتى لو جان شغّال كمسؤول (يطلب موافقة ويندوز مرة وحدة).\n• نفس إصلاحات 2.0.2: مخلفات التثبيت، تقرير WinSxS، ملف السبات، حماية Windows.old، تأكيد تفريغ السلة.\n\nالتثبيت\n1. حمّل IBRA-CLEAN-UP-Setup-2.0.3.exe وشغّله.\n2. إذا طلع تحذير SmartScreen اضغط \"مزيد من المعلومات\" ثم \"تشغيل على أي حال\".\n3. البرنامج يطلب صلاحيات المسؤول عند الفتح — وافق عليها.\n\nالملف: IBRA-CLEAN-UP-Setup-2.0.3.exe — 81 MB — ويندوز 10/11 (64-bit)\n\nSHA-256: a41f20f406e6d53d6ae903c7008105e7afdb41c51d585872872f1ce1a6ceda44\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
-   "releasedAt": "2026-12-08T13:42:10Z",
-   "platforms": [
-    "windows"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-clean-up/main/build/icon.png",
-   "screenshots": [],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-clean-up/main/build/icon.png",
-    "shots": [],
-    "about": "محلل المساحة ومنظف الملفات المؤقتة والكاش لويندوز — يكشف شنو ماكل مساحة القرص C وخصوصاً مجلد C:\\Users، يشرح كل مجلد شنو هو وهل حذفه آمن، ويخليك تحذف بالتحديد بعد ما تشوف الملفات.\n\nالمميزات\n• محلل المساحة: فحص سريع لأي مجلد أو قرص (افتراضياً C:\\Users) مع خريطة مرئية للأحجام، تنقل بين المجلدات، ملفات كل مجلد، وتفاصيل كاملة (الحجم، عدد الملفات، آخر تعديل).\n• شرح لكل مجلد: قاعدة معرفة تقول شنو هذا المجلد (AppData، كاش كروم، مشاريع كاب كات، نسخ الآيفون...) وتصنيفه: آمن / راجعه / لا تحذفه / نظام.\n• المؤقتة والكاش: Temp، كاش المتصفحات، كرت الشاشة، تقارير الأعطال، تحديثات ويندوز، سلة المحذوفات، تيليكرام، ديسكورد، npm/pip/Gradle...\n• تحميلات تلقائية بدون علمك: نموذج الذكاء حق كروم (Gemini Nano) مع زر منع التحميل التلقائي، نماذج Edge، نسخ الآيفون الاحتياطية (iTunes / Apple Devices)، تحديثات IPSW، ملفات 3uTools، كاش أوفيس.\n• المونتاج والتصميم: كاش ومسودات CapCut (كل مشروع لوحده بحجمه وتاريخه)، كاش Adobe (بريمير، أفتر، فوتوشوب، Camera Raw) والحفظ التلقائي والمعاينات.\n• الملفات الكبيرة: أكبر 1500 ملف مع فلترة حسب النوع والحجم والعمر والبحث.\n• اقتراحات ذكية: node_modules والبيئات البرمجية القديمة، ملفات ISO والمثبتات الضخمة، أكبر مجلدات AppData.\n• حذف آمن: تأكيد يعرض كل العناصر، اختيار سلة المحذوفات أو حذف نهائي، حماية مجلدات النظام، تخطي الاختصارات والـ Junction، وسجل لكل عملية حذف.\n• مخلفات التثبيت (Windows Installer Cleaner): يفحص C:\\Windows\\Installer بمحرك مستقل — Windows Installer API (ProductsEx / PatchesEx عبر كائن COM الرسمي، بكل السياقات والحسابات، 32 و64 بت) + تحقق ثاني من سجل الويندوز. لا يستخدم Win32_Product. التصنيف: مستخدمة / يتيمة محتملة / مستثناة / غير معروفة. أي فحص ناقص",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-clean-up/main/"
    }
   },
   {
@@ -2055,34 +2138,6 @@
     "about": "برنامج صيانة لـ Windows 11 بواجهة عربية (من اليمين لليسار) وإنجليزية كاملة —",
     "override": {},
     "raw": "https://raw.githubusercontent.com/ibrata2/ibra-system-care/main/"
-   }
-  },
-  {
-   "repo": "ibra-fonts",
-   "kind": "other",
-   "name": "IBRA FONTS",
-   "description": "طبيب ومحرر الخطوط العربية لـ Windows — من تصميم و تطوير و تعريب ابراهيم الخزرجي",
-   "about": "طبيب ومحرر الخطوط العربية لـ Windows — من تصميم و تطوير و تعريب ابراهيم الخزرجي",
-   "category": "",
-   "homepage": "",
-   "pushedAt": "2026-10-23T13:45:20Z",
-   "version": "v1.0.3",
-   "releaseName": "IBRA خطوط 1.0.3",
-   "releaseNotes": "IBRA خطوط 1.0.3\nطبيب ومحرر الخطوط العربية — من تصميم و تطوير و تعريب ابراهيم الخزرجي\n\nالتثبيت: حمّل IBRA-Fonts-Setup.exe وشغّله. إذا طلع تحذير Windows: More info ← Run anyway.\n\nصفحة البرنامج: https://ibrata2.github.io/ibra-fonts/",
-   "releasedAt": "2026-10-23T13:45:20Z",
-   "platforms": [
-    "windows"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-fonts/main/site/icon.png",
-   "screenshots": [],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-fonts/main/site/icon.png",
-    "shots": [],
-    "about": "طبيب ومحرر الخطوط العربية لـ Windows — من تصميم و تطوير و تعريب ابراهيم الخزرجي",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-fonts/main/"
    }
   }
  ]
