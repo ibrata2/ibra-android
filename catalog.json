@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-12T19:33:15+00:00",
+ "generatedAt": "2026-12-12T19:35:57+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,11 +12,11 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل تطبيقاتي. أي تطبيق تنزل له نسخة أندرويد جديدة يظهر بالمتجر لحاله، والبرامج اللي نسخها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف التطبيق نفسه، ومعاها الشرح وصور التطبيق.\n• من تنزل نسخة جديدة، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-12T19:32:22Z",
-   "version": "v1.0.5",
-   "releaseName": "IBRA ANDROID v1.0.5",
-   "releaseNotes": "IBRA ANDROID v1.0.5\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
-   "releasedAt": "2026-12-08T08:47:06Z",
+   "pushedAt": "2026-12-12T19:34:58Z",
+   "version": "v1.0.6",
+   "releaseName": "IBRA ANDROID v1.0.6",
+   "releaseNotes": "IBRA ANDROID v1.0.6\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-12-12T19:34:59Z",
    "platforms": [
     "android"
    ],
@@ -37,21 +37,21 @@
    },
    "apks": [
     {
-     "name": "IBRA-ANDROID-v1.0.5-universal.apk",
-     "url": "https://github.com/ibrata2/ibra-android/releases/download/v1.0.5/IBRA-ANDROID-v1.0.5-universal.apk",
-     "size": 2917711,
+     "name": "IBRA-ANDROID-v1.0.6-universal.apk",
+     "url": "https://github.com/ibrata2/ibra-android/releases/download/v1.0.6/IBRA-ANDROID-v1.0.6-universal.apk",
+     "size": 2919370,
      "abi": "universal",
-     "id": 849578494
+     "id": 871500164
     }
    ],
-   "size": 2917711,
+   "size": 2919370,
    "package": "com.ibraprogram.ibraandroid",
-   "versionCode": 5,
-   "versionName": "1.0.5",
+   "versionCode": 6,
+   "versionName": "1.0.6",
    "label": "IBRA ANDROID",
    "minSdk": 21,
    "_apkIcon": "icons/ibra-android.png",
-   "_apkId": 849578494
+   "_apkId": 871500164
   },
   {
    "repo": "ibra-tube",
@@ -2799,6 +2799,358 @@
    "self": false
   },
   {
+   "repo": "tv-send-file-to-tv-arabic",
+   "kind": "android",
+   "tv": true,
+   "link": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/send_file_totv.apk",
+   "name": "Send File To TV (Arabic)",
+   "description": "إرسال الملفات للتلفزيون: انقل الصور والفيديوهات والتطبيقات من الموبايل للشاشة عبر الواي فاي (عربي).",
+   "about": "إرسال الملفات للتلفزيون: انقل الصور والفيديوهات والتطبيقات من الموبايل للشاشة عبر الواي فاي (عربي).",
+   "category": "التلفزيون • أدوات",
+   "version": "",
+   "versionName": "1.3.8",
+   "versionCode": 53,
+   "package": "com.yablio.sendfilestotv",
+   "minSdk": 21,
+   "size": 7261799,
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/sendfiletotv.png",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "send-file-to-tv-arabic.apk",
+     "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/send_file_totv.apk",
+     "size": 7261799,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-drama-live",
+   "kind": "android",
+   "tv": true,
+   "link": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/dramalive.apk",
+   "name": "Drama Live",
+   "description": "Drama Live: قنوات ومباريات مباشرة. يحتاج كود تفعيل. — كود التفعيل: 232425",
+   "about": "Drama Live: قنوات ومباريات مباشرة. يحتاج كود تفعيل.\n\n🔑 كود التفعيل: 232425",
+   "category": "التلفزيون • رياضة",
+   "version": "",
+   "versionName": "13.0.3",
+   "versionCode": 185,
+   "package": "com.sneig.livedrama",
+   "minSdk": 16,
+   "size": 15384829,
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/dramalive.png",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "drama-live.apk",
+     "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/dramalive.apk",
+     "size": 15384829,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-smarttube",
+   "kind": "android",
+   "tv": true,
+   "link": "https://github.com/yuliskov/SmartTubeNext/releases/download/latest/smarttube_stable.apk",
+   "name": "SmartTube",
+   "description": "SmartTube الرسمي: يوتيوب للتلفزيون بدون إعلانات، 4K وتخطي الإعلانات المدمجة.",
+   "about": "SmartTube الرسمي: يوتيوب للتلفزيون بدون إعلانات، 4K وتخطي الإعلانات المدمجة.",
+   "category": "التلفزيون • أدوات",
+   "version": "",
+   "versionName": "32.80",
+   "versionCode": 2470,
+   "package": "org.smarttube.stable",
+   "minSdk": 17,
+   "size": 35445185,
+   "icon": "https://img.utdstc.com/icon/b9f/977/b9f977832d162f1a9e65e2df6fb6a1ae352121073563b43e1837f8fbcf79601b:200",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "smarttube.apk",
+     "url": "https://github.com/yuliskov/SmartTubeNext/releases/download/latest/smarttube_stable.apk",
+     "size": 35445185,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-anime-slayer",
+   "kind": "android",
+   "tv": true,
+   "link": "https://d.apkpure.net/b/APK/com.anslayer?version=latest",
+   "name": "انمي سلاير",
+   "description": "أنمي سلاير: أكبر تطبيق عربي لمشاهدة الأنمي المترجم. يعمل مع مشغل ASD Player.",
+   "about": "أنمي سلاير: أكبر تطبيق عربي لمشاهدة الأنمي المترجم. يعمل مع مشغل ASD Player.",
+   "category": "التلفزيون • أفلام ومسلسلات",
+   "version": "",
+   "versionName": "1.5.5",
+   "versionCode": 41,
+   "package": "com.anslayer",
+   "minSdk": 17,
+   "size": 13788550,
+   "icon": "https://i.ibb.co/q3QjgLkL/Icon-com-anslayer.jpg",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "anime-slayer.apk",
+     "url": "https://d.apkpure.net/b/APK/com.anslayer?version=latest",
+     "size": 13788550,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-drama-slayer",
+   "kind": "android",
+   "tv": true,
+   "link": "https://cdn.sptcdt.com/files/136999/136999-drslayerV2.2.0.apk",
+   "name": "دراما سلاير",
+   "description": "دراما سلاير: مسلسلات آسيوية (كورية وصينية وتركية) مترجمة للعربي. يعمل مع ASD Player.",
+   "about": "دراما سلاير: مسلسلات آسيوية (كورية وصينية وتركية) مترجمة للعربي. يعمل مع ASD Player.",
+   "category": "التلفزيون • أفلام ومسلسلات",
+   "version": "",
+   "versionName": "2.2.0",
+   "versionCode": 12,
+   "package": "com.app_mo.dslayer",
+   "minSdk": 17,
+   "size": 13841004,
+   "icon": "https://drama-slayer.net/wp-content/uploads/2022/10/drama-slayer-apk.png",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "drama-slayer.apk",
+     "url": "https://cdn.sptcdt.com/files/136999/136999-drslayerV2.2.0.apk",
+     "size": 13841004,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-ostora-tv",
+   "kind": "android",
+   "tv": true,
+   "link": "https://www.ostora.tv/download/ostora_smart_4.9.apk",
+   "name": "الاسطورة TV",
+   "description": "الأسطورة TV: بث المباريات والقنوات الرياضية مباشرة بجودات متعددة.",
+   "about": "الأسطورة TV: بث المباريات والقنوات الرياضية مباشرة بجودات متعددة.",
+   "category": "التلفزيون • أفلام ومسلسلات",
+   "version": "",
+   "versionName": "7.0",
+   "versionCode": 1,
+   "package": "com.t4w.ostora516",
+   "minSdk": 21,
+   "size": 10666719,
+   "icon": "https://alostoratv.com/uploads/ostora-tv-icon.webp",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "ostora-tv.apk",
+     "url": "https://www.ostora.tv/download/ostora_smart_4.9.apk",
+     "size": 10666719,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-dns-changer",
+   "kind": "android",
+   "tv": true,
+   "link": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/com.aykutcevik.dnschanger_1.6.2_17.apk",
+   "name": "DNS Changer",
+   "description": "DNS Changer: غيّر الـDNS للجهاز بضغطة لتسريع التصفح أو فتح المواقع المحجوبة.",
+   "about": "DNS Changer: غيّر الـDNS للجهاز بضغطة لتسريع التصفح أو فتح المواقع المحجوبة.",
+   "category": "التلفزيون • أدوات",
+   "version": "1.6.2",
+   "versionName": "1.6.2",
+   "versionCode": 17,
+   "package": "com.aykutcevik.dnschanger",
+   "minSdk": 16,
+   "size": 1617003,
+   "icon": "https://play-lh.googleusercontent.com/5FiQz1Pr_qnNDPyboaaHIZb46ceGd48dRiL980kmn7KHAPwnV3J0M1IyLUENvyrRQcE",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "dns-changer.apk",
+     "url": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/com.aykutcevik.dnschanger_1.6.2_17.apk",
+     "size": 1617003,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-zerda-live-tv",
+   "kind": "android",
+   "tv": true,
+   "link": "https://download.zerdaliveapp.xyz/ZERDA_LIVE_1_2025.apk",
+   "name": "Zerda Live TV",
+   "description": "Zerda Live: بث المباريات والقنوات الرياضية مباشرة.",
+   "about": "Zerda Live: بث المباريات والقنوات الرياضية مباشرة.",
+   "category": "التلفزيون • رياضة",
+   "version": "1",
+   "versionName": "1.6",
+   "versionCode": 19991,
+   "package": "com.zerdalive.app",
+   "minSdk": 21,
+   "size": 13686033,
+   "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJk2XHpbeySB5GNULoIVPUGBxGo12SUdjg0QT18xo94QS8hHXZ9TXnM_XS&s=10",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "zerda-live-tv.apk",
+     "url": "https://download.zerdaliveapp.xyz/ZERDA_LIVE_1_2025.apk",
+     "size": 13686033,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-loklok",
+   "kind": "android",
+   "tv": true,
+   "link": "https://static.netpop.app/loklok/android/Loklok_latest.apk",
+   "name": "LOKLOK",
+   "description": "LOKLOK: أفلام ومسلسلات آسيوية وعالمية بترجمات متعددة.",
+   "about": "LOKLOK: أفلام ومسلسلات آسيوية وعالمية بترجمات متعددة.",
+   "category": "التلفزيون • أفلام ومسلسلات",
+   "version": "",
+   "versionName": "3.29.0",
+   "versionCode": 3290,
+   "package": "com.tv.loklok",
+   "minSdk": 23,
+   "size": 81711578,
+   "icon": "https://www.divxland.org/wp-content/uploads/2025/05/loklok-dramasmovies-thumbnail.png",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "loklok.apk",
+     "url": "https://static.netpop.app/loklok/android/Loklok_latest.apk",
+     "size": 81711578,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-elbatal-tv",
+   "kind": "android",
+   "tv": true,
+   "link": "https://cdn.jsdelivr.net/gh/Mouscripts/dl/Elbatal-TV.v2.9.4.apk",
+   "name": "البطل TV",
+   "description": "البطل TV: قنوات رياضية ومباريات مباشرة، مع رابط تحميل احتياطي.",
+   "about": "البطل TV: قنوات رياضية ومباريات مباشرة، مع رابط تحميل احتياطي.",
+   "category": "التلفزيون • أفلام ومسلسلات",
+   "version": "2.9.4",
+   "versionName": "2.9.4",
+   "versionCode": 2,
+   "package": "com.mouscripts.elbatal",
+   "minSdk": 21,
+   "size": 20303812,
+   "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcdm1nbCwa96TWKIaBVqOx6EleT7JaND9pWo1PWm8zGKS8txTHYUoYlsOe9TFuLERSVi0oFntgF23NOAUipFmY8aX5xZOHrsgZy0EteWOz40Y9X7N_udjfmg45k1NFKwEjJByVUCYAeI2KWalVg4xudpx-Z5JSAFk-KLHlQMPWmcYkxI92lAABfqxLmRo/s500/logo-500.png",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "elbatal-tv.apk",
+     "url": "https://cdn.jsdelivr.net/gh/Mouscripts/dl/Elbatal-TV.v2.9.4.apk",
+     "size": 20303812,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-manga-slayer",
+   "kind": "android",
+   "tv": true,
+   "link": "https://github.com/abdlhay/Manga_slayer/releases/download/2.3.3/manga_slayer-universal_25.apk",
+   "name": "مانجا سلاير",
+   "description": "مانجا سلاير: اقرأ المانجا والمانهوا مترجمة للعربي.",
+   "about": "مانجا سلاير: اقرأ المانجا والمانهوا مترجمة للعربي.",
+   "category": "التلفزيون • أفلام ومسلسلات",
+   "version": "",
+   "versionName": "2.3.3",
+   "versionCode": 25,
+   "package": "com.abmo.mangaslayer",
+   "minSdk": 22,
+   "size": 14732658,
+   "icon": "https://mangaslayers.com/favicon.ico",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "manga-slayer.apk",
+     "url": "https://github.com/abdlhay/Manga_slayer/releases/download/2.3.3/manga_slayer-universal_25.apk",
+     "size": 14732658,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
    "repo": "tv-shabakaty-tv",
    "kind": "other",
    "tv": true,
@@ -2824,56 +3176,6 @@
    "self": false
   },
   {
-   "repo": "tv-send-file-to-tv-arabic",
-   "kind": "other",
-   "tv": true,
-   "link": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/send_file_totv.apk",
-   "name": "Send File To TV (Arabic)",
-   "description": "إرسال الملفات للتلفزيون: انقل الصور والفيديوهات والتطبيقات من الموبايل للشاشة عبر الواي فاي (عربي).",
-   "about": "إرسال الملفات للتلفزيون: انقل الصور والفيديوهات والتطبيقات من الموبايل للشاشة عبر الواي فاي (عربي).",
-   "category": "التلفزيون • أدوات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/sendfiletotv.png",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-drama-live",
-   "kind": "other",
-   "tv": true,
-   "link": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/dramalive.apk",
-   "name": "Drama Live",
-   "description": "Drama Live: قنوات ومباريات مباشرة. يحتاج كود تفعيل. — كود التفعيل: 232425",
-   "about": "Drama Live: قنوات ومباريات مباشرة. يحتاج كود تفعيل.\n\n🔑 كود التفعيل: 232425",
-   "category": "التلفزيون • رياضة",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/dramalive.png",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
    "repo": "tv-remo-tv",
    "kind": "other",
    "tv": true,
@@ -2889,106 +3191,6 @@
    "minSdk": 1,
    "size": 0,
    "icon": "https://up6.cc/2025/10/176129503644591.png",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-smarttube",
-   "kind": "other",
-   "tv": true,
-   "link": "https://github.com/yuliskov/SmartTubeNext/releases/download/latest/smarttube_stable.apk",
-   "name": "SmartTube",
-   "description": "SmartTube الرسمي: يوتيوب للتلفزيون بدون إعلانات، 4K وتخطي الإعلانات المدمجة.",
-   "about": "SmartTube الرسمي: يوتيوب للتلفزيون بدون إعلانات، 4K وتخطي الإعلانات المدمجة.",
-   "category": "التلفزيون • أدوات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://img.utdstc.com/icon/b9f/977/b9f977832d162f1a9e65e2df6fb6a1ae352121073563b43e1837f8fbcf79601b:200",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-anime-slayer",
-   "kind": "other",
-   "tv": true,
-   "link": "https://d.apkpure.net/b/APK/com.anslayer?version=latest",
-   "name": "انمي سلاير",
-   "description": "أنمي سلاير: أكبر تطبيق عربي لمشاهدة الأنمي المترجم. يعمل مع مشغل ASD Player.",
-   "about": "أنمي سلاير: أكبر تطبيق عربي لمشاهدة الأنمي المترجم. يعمل مع مشغل ASD Player.",
-   "category": "التلفزيون • أفلام ومسلسلات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://i.ibb.co/q3QjgLkL/Icon-com-anslayer.jpg",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-drama-slayer",
-   "kind": "other",
-   "tv": true,
-   "link": "https://cdn.sptcdt.com/files/136999/136999-drslayerV2.2.0.apk",
-   "name": "دراما سلاير",
-   "description": "دراما سلاير: مسلسلات آسيوية (كورية وصينية وتركية) مترجمة للعربي. يعمل مع ASD Player.",
-   "about": "دراما سلاير: مسلسلات آسيوية (كورية وصينية وتركية) مترجمة للعربي. يعمل مع ASD Player.",
-   "category": "التلفزيون • أفلام ومسلسلات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://drama-slayer.net/wp-content/uploads/2022/10/drama-slayer-apk.png",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-ostora-tv",
-   "kind": "other",
-   "tv": true,
-   "link": "https://www.ostora.tv/download/ostora_smart_4.9.apk",
-   "name": "الاسطورة TV",
-   "description": "الأسطورة TV: بث المباريات والقنوات الرياضية مباشرة بجودات متعددة.",
-   "about": "الأسطورة TV: بث المباريات والقنوات الرياضية مباشرة بجودات متعددة.",
-   "category": "التلفزيون • أفلام ومسلسلات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://alostoratv.com/uploads/ostora-tv-icon.webp",
    "screenshots": [],
    "releaseNotes": "",
    "releasedAt": "2026-12-12T00:00:00Z",
@@ -3049,31 +3251,6 @@
    "self": false
   },
   {
-   "repo": "tv-dns-changer",
-   "kind": "other",
-   "tv": true,
-   "link": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/com.aykutcevik.dnschanger_1.6.2_17.apk",
-   "name": "DNS Changer",
-   "description": "DNS Changer: غيّر الـDNS للجهاز بضغطة لتسريع التصفح أو فتح المواقع المحجوبة.",
-   "about": "DNS Changer: غيّر الـDNS للجهاز بضغطة لتسريع التصفح أو فتح المواقع المحجوبة.",
-   "category": "التلفزيون • أدوات",
-   "version": "1.6.2",
-   "versionName": "1.6.2",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://play-lh.googleusercontent.com/5FiQz1Pr_qnNDPyboaaHIZb46ceGd48dRiL980kmn7KHAPwnV3J0M1IyLUENvyrRQcE",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
    "repo": "tv-magis-tv",
    "kind": "other",
    "tv": true,
@@ -3089,31 +3266,6 @@
    "minSdk": 1,
    "size": 0,
    "icon": "https://i1.sndcdn.com/artworks-skfMVSj2CRLSM2Jr-paqkow-t240x240.jpg",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-zerda-live-tv",
-   "kind": "other",
-   "tv": true,
-   "link": "https://download.zerdaliveapp.xyz/ZERDA_LIVE_1_2025.apk",
-   "name": "Zerda Live TV",
-   "description": "Zerda Live: بث المباريات والقنوات الرياضية مباشرة.",
-   "about": "Zerda Live: بث المباريات والقنوات الرياضية مباشرة.",
-   "category": "التلفزيون • رياضة",
-   "version": "1",
-   "versionName": "1",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJk2XHpbeySB5GNULoIVPUGBxGo12SUdjg0QT18xo94QS8hHXZ9TXnM_XS&s=10",
    "screenshots": [],
    "releaseNotes": "",
    "releasedAt": "2026-12-12T00:00:00Z",
@@ -3149,31 +3301,6 @@
    "self": false
   },
   {
-   "repo": "tv-loklok",
-   "kind": "other",
-   "tv": true,
-   "link": "https://static.netpop.app/loklok/android/Loklok_latest.apk",
-   "name": "LOKLOK",
-   "description": "LOKLOK: أفلام ومسلسلات آسيوية وعالمية بترجمات متعددة.",
-   "about": "LOKLOK: أفلام ومسلسلات آسيوية وعالمية بترجمات متعددة.",
-   "category": "التلفزيون • أفلام ومسلسلات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://www.divxland.org/wp-content/uploads/2025/05/loklok-dramasmovies-thumbnail.png",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
    "repo": "tv-gotv",
    "kind": "other",
    "tv": true,
@@ -3199,31 +3326,6 @@
    "self": false
   },
   {
-   "repo": "tv-elbatal-tv",
-   "kind": "other",
-   "tv": true,
-   "link": "https://cdn.jsdelivr.net/gh/Mouscripts/dl/Elbatal-TV.v2.9.4.apk",
-   "name": "البطل TV",
-   "description": "البطل TV: قنوات رياضية ومباريات مباشرة، مع رابط تحميل احتياطي.",
-   "about": "البطل TV: قنوات رياضية ومباريات مباشرة، مع رابط تحميل احتياطي.",
-   "category": "التلفزيون • أفلام ومسلسلات",
-   "version": "2.9.4",
-   "versionName": "2.9.4",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcdm1nbCwa96TWKIaBVqOx6EleT7JaND9pWo1PWm8zGKS8txTHYUoYlsOe9TFuLERSVi0oFntgF23NOAUipFmY8aX5xZOHrsgZy0EteWOz40Y9X7N_udjfmg45k1NFKwEjJByVUCYAeI2KWalVg4xudpx-Z5JSAFk-KLHlQMPWmcYkxI92lAABfqxLmRo/s500/logo-500.png",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
    "repo": "tv-fushaar",
    "kind": "other",
    "tv": true,
@@ -3239,31 +3341,6 @@
    "minSdk": 1,
    "size": 0,
    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM-XMoeveda2ndPUMLc9MOSzm41yjr95x24fpVpXt9BA&s=10",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-manga-slayer",
-   "kind": "other",
-   "tv": true,
-   "link": "https://github.com/abdlhay/Manga_slayer/releases/download/2.3.3/manga_slayer-universal_25.apk",
-   "name": "مانجا سلاير",
-   "description": "مانجا سلاير: اقرأ المانجا والمانهوا مترجمة للعربي.",
-   "about": "مانجا سلاير: اقرأ المانجا والمانهوا مترجمة للعربي.",
-   "category": "التلفزيون • أفلام ومسلسلات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://mangaslayers.com/favicon.ico",
    "screenshots": [],
    "releaseNotes": "",
    "releasedAt": "2026-12-12T00:00:00Z",
