@@ -368,5 +368,154 @@
  "https://filmplus.app/dl": {
   "ok": false,
   "checked": 1797104144.72127
+ },
+ "https://github.com/recloudstream/cloudstream/releases/download/v4.6.0/4.6.0.apk": {
+  "ok": true,
+  "url": "https://github.com/recloudstream/cloudstream/releases/download/v4.6.0/4.6.0.apk",
+  "size": 64803052,
+  "package": "com.lagradost.cloudstream3",
+  "versionCode": 67,
+  "versionName": "4.6.0",
+  "minSdk": 21,
+  "from": "https://github.com/recloudstream/cloudstream/releases/download/v4.6.0/4.6.0.apk",
+  "checked": 1797104203.753401
+ },
+ "https://kodi.tv/download/android/": {
+  "ok": false,
+  "checked": 1797104203.753401
+ },
+ "https://cdapp.shop/appnew_v5_5/cd_app_v5_5_tv.apk": {
+  "ok": true,
+  "url": "https://cdapp.shop/appnew_v5_5/cd_app_v5_5_tv.apk",
+  "size": 38531115,
+  "package": "com.newpk.cimodrama",
+  "versionCode": 8,
+  "versionName": "1.0",
+  "minSdk": 23,
+  "from": "https://cdapp.shop/appnew_v5_5/cd_app_v5_5_tv.apk",
+  "checked": 1797104203.753401
+ },
+ "https://t.co/ztyJxfGiwm": {
+  "ok": false,
+  "checked": 1797104203.753401
+ },
+ "https://github.com/fvision8/fvreleases/releases/download/v3.4.0r/FlixVision_v3.4.0.apk": {
+  "ok": false,
+  "checked": 1797104203.753401
+ },
+ "https://download.action-tv-app.com/atv.apk": {
+  "ok": true,
+  "url": "https://download.action-tv-app.com/atv.apk",
+  "size": 22111001,
+  "package": "com.opa.rom",
+  "versionCode": 23,
+  "versionName": "3.8",
+  "minSdk": 21,
+  "from": "https://download.action-tv-app.com/atv.apk",
+  "checked": 1797104203.753401
+ },
+ "https://onstreamapks.app/app/onstream-mobile-1.1.7.apk": {
+  "ok": false,
+  "checked": 1797104203.753401
+ },
+ "https://www.stremio.com/downloads": {
+  "ok": false,
+  "checked": 1797104203.753401
+ },
+ "https://www.novatvapk.com/nova.apk": {
+  "ok": true,
+  "url": "https://www.novatvapk.com/nova.apk",
+  "size": 10035591,
+  "package": "com.okxnet.it",
+  "versionCode": 150,
+  "versionName": "2.5.0",
+  "minSdk": 21,
+  "from": "https://www.novatvapk.com/nova.apk",
+  "checked": 1797104203.753401
+ },
+ "https://hdo.app/tv": {
+  "ok": true,
+  "url": "https://d.apkpure.net/b/APK/com.drama.simpleplayer?version=latest",
+  "size": 39438616,
+  "package": "com.drama.simpleplayer",
+  "versionCode": 5,
+  "versionName": "1.0.5",
+  "minSdk": 21,
+  "from": "https://d.apkpure.net/b/APK/com.drama.simpleplayer?version=latest",
+  "checked": 1797104203.753401
+ },
+ "https://static.hitvpro.com/assets/HiTV.apk": {
+  "ok": true,
+  "url": "https://static.hitvpro.com/assets/HiTV.apk",
+  "size": 71887998,
+  "package": "com.rheia.patrino",
+  "versionCode": 3121,
+  "versionName": "3.12.1",
+  "minSdk": 23,
+  "from": "https://static.hitvpro.com/assets/HiTV.apk",
+  "checked": 1797104203.753401
+ },
+ "https://www.teatv.vip/teatv(teatv.vip)_v11.0.8.apk": {
+  "ok": false,
+  "checked": 1797104203.753401
+ },
+ "https://netflyapp.com/file/netfly_tv.apk": {
+  "ok": true,
+  "url": "https://netflyapp.com/file/netfly_tv.apk",
+  "size": 52024335,
+  "package": "org.drive_hunter",
+  "versionCode": 15,
+  "versionName": "3.0.6",
+  "minSdk": 24,
+  "from": "https://netflyapp.com/file/netfly_tv.apk",
+  "checked": 1797104203.753401
+ },
+ "https://www.mediafire.com/file/hnzfljfmomhb50a/appsmanager.apk/file": {
+  "ok": false,
+  "checked": 1797104203.753401
+ },
+ "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowserlite.apk": {
+  "ok": true,
+  "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowserlite.apk",
+  "size": 13354556,
+  "package": "com.metax.browser",
+  "versionCode": 110502120,
+  "versionName": "3.5.8.1060",
+  "minSdk": 24,
+  "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowserlite.apk",
+  "checked": 1797104203.753401
+ },
+ "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowser.apk": {
+  "ok": true,
+  "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowser.apk",
+  "size": 18066929,
+  "package": "com.seraphic.openinet.pre",
+  "versionCode": 2020102232,
+  "versionName": "2.2.1.1116",
+  "minSdk": 24,
+  "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowser.apk",
+  "checked": 1797104203.753401
+ },
+ "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/webcasterreceiver.apk": {
+  "ok": true,
+  "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/webcasterreceiver.apk",
+  "size": 10643685,
+  "package": "com.instantbits.cast.receiver",
+  "versionCode": 1100,
+  "versionName": "2.0.2",
+  "minSdk": 21,
+  "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/webcasterreceiver.apk",
+  "checked": 1797104203.753401
+ },
+ "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/nebula.apk": {
+  "ok": true,
+  "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/nebula.apk",
+  "size": 23083595,
+  "package": "com.zhixin.atvchannel",
+  "versionCode": 75,
+  "versionName": "1.5.0",
+  "minSdk": 25,
+  "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/nebula.apk",
+  "checked": 1797104203.753401
  }
 }

@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-12T19:35:57+00:00",
+ "generatedAt": "2026-12-12T19:36:58+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,7 +12,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل تطبيقاتي. أي تطبيق تنزل له نسخة أندرويد جديدة يظهر بالمتجر لحاله، والبرامج اللي نسخها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف التطبيق نفسه، ومعاها الشرح وصور التطبيق.\n• من تنزل نسخة جديدة، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-12T19:34:58Z",
+   "pushedAt": "2026-12-12T19:35:58Z",
    "version": "v1.0.6",
    "releaseName": "IBRA ANDROID v1.0.6",
    "releaseNotes": "IBRA ANDROID v1.0.6\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -3151,6 +3151,358 @@
    "self": false
   },
   {
+   "repo": "tv-cloudstream",
+   "kind": "android",
+   "tv": true,
+   "link": "https://github.com/recloudstream/cloudstream/releases/download/v4.6.0/4.6.0.apk",
+   "name": "CloudStream",
+   "description": "CloudStream: مشغل مفتوح المصدر للأفلام والمسلسلات والأنمي عبر الإضافات.",
+   "about": "CloudStream: مشغل مفتوح المصدر للأفلام والمسلسلات والأنمي عبر الإضافات.",
+   "category": "التلفزيون • أفلام ومسلسلات",
+   "version": "4.6.0",
+   "versionName": "4.6.0",
+   "versionCode": 67,
+   "package": "com.lagradost.cloudstream3",
+   "minSdk": 21,
+   "size": 64803052,
+   "icon": "https://static.wikitide.net/cloudstreamwiki/4/48/CloudStream_logo_-_favicon.png",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "cloudstream.apk",
+     "url": "https://github.com/recloudstream/cloudstream/releases/download/v4.6.0/4.6.0.apk",
+     "size": 64803052,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-simo-drama",
+   "kind": "android",
+   "tv": true,
+   "link": "https://cdapp.shop/appnew_v5_5/cd_app_v5_5_tv.apk",
+   "name": "سيمو دراما",
+   "description": "سيمو دراما: مسلسلات تركية وعربية وآسيوية مترجمة.",
+   "about": "سيمو دراما: مسلسلات تركية وعربية وآسيوية مترجمة.",
+   "category": "التلفزيون • أفلام ومسلسلات",
+   "version": "5.5",
+   "versionName": "1.0",
+   "versionCode": 8,
+   "package": "com.newpk.cimodrama",
+   "minSdk": 23,
+   "size": 38531115,
+   "icon": "https://simo-drama.org/wp-content/uploads/2025/04/simo-drama-2025.png",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "simo-drama.apk",
+     "url": "https://cdapp.shop/appnew_v5_5/cd_app_v5_5_tv.apk",
+     "size": 38531115,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-action-tv",
+   "kind": "android",
+   "tv": true,
+   "link": "https://download.action-tv-app.com/atv.apk",
+   "name": "اكشن TV",
+   "description": "أكشن TV: قنوات ومباريات وأفلام مباشرة.",
+   "about": "أكشن TV: قنوات ومباريات وأفلام مباشرة.",
+   "category": "التلفزيون • أفلام ومسلسلات",
+   "version": "",
+   "versionName": "3.8",
+   "versionCode": 23,
+   "package": "com.opa.rom",
+   "minSdk": 21,
+   "size": 22111001,
+   "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8i69B7QE1NT6REgHC82PWktV8IoILLknF-yfF1seihw&s=10",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "action-tv.apk",
+     "url": "https://download.action-tv-app.com/atv.apk",
+     "size": 22111001,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-nova-tv",
+   "kind": "android",
+   "tv": true,
+   "link": "https://www.novatvapk.com/nova.apk",
+   "name": "Nova TV",
+   "description": "Nova TV: أفلام ومسلسلات للتلفزيون والموبايل.",
+   "about": "Nova TV: أفلام ومسلسلات للتلفزيون والموبايل.",
+   "category": "التلفزيون • أفلام ومسلسلات",
+   "version": "",
+   "versionName": "2.5.0",
+   "versionCode": 150,
+   "package": "com.okxnet.it",
+   "minSdk": 21,
+   "size": 10035591,
+   "icon": "https://hometeq.ca/wp-content/uploads/2020/07/com.nova_.tv.png",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "nova-tv.apk",
+     "url": "https://www.novatvapk.com/nova.apk",
+     "size": 10035591,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-hdo-box-tv",
+   "kind": "android",
+   "tv": true,
+   "link": "https://hdo.app/tv",
+   "name": "HDO Box TV",
+   "description": "HDO Box: أفلام ومسلسلات بجودة HD، رابط للتلفزيون ورابط بديل.",
+   "about": "HDO Box: أفلام ومسلسلات بجودة HD، رابط للتلفزيون ورابط بديل.",
+   "category": "التلفزيون • أفلام ومسلسلات",
+   "version": "",
+   "versionName": "1.0.5",
+   "versionCode": 5,
+   "package": "com.drama.simpleplayer",
+   "minSdk": 21,
+   "size": 39438616,
+   "icon": "https://avatars.githubusercontent.com/u/194456872",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "hdo-box-tv.apk",
+     "url": "https://d.apkpure.net/b/APK/com.drama.simpleplayer?version=latest",
+     "size": 39438616,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-hi-tv",
+   "kind": "android",
+   "tv": true,
+   "link": "https://static.hitvpro.com/assets/HiTV.apk",
+   "name": "HI TV",
+   "description": "HiTV: مسلسلات آسيوية وأفلام مترجمة.",
+   "about": "HiTV: مسلسلات آسيوية وأفلام مترجمة.",
+   "category": "التلفزيون • أفلام ومسلسلات",
+   "version": "",
+   "versionName": "3.12.1",
+   "versionCode": 3121,
+   "package": "com.rheia.patrino",
+   "minSdk": 23,
+   "size": 71887998,
+   "icon": "https://i.pinimg.com/736x/17/08/59/170859008e812b90fd842ca227a39b99.jpg",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "hi-tv.apk",
+     "url": "https://static.hitvpro.com/assets/HiTV.apk",
+     "size": 71887998,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-netfly",
+   "kind": "android",
+   "tv": true,
+   "link": "https://netflyapp.com/file/netfly_tv.apk",
+   "name": "NETFLY",
+   "description": "NETFLY: أفلام ومسلسلات بواجهة مخصصة للتلفزيون.",
+   "about": "NETFLY: أفلام ومسلسلات بواجهة مخصصة للتلفزيون.",
+   "category": "التلفزيون • أفلام ومسلسلات",
+   "version": "",
+   "versionName": "3.0.6",
+   "versionCode": 15,
+   "package": "org.drive_hunter",
+   "minSdk": 24,
+   "size": 52024335,
+   "icon": "https://pbs.twimg.com/profile_images/1824266428956151811/J_H2oO6L_200x200.jpg",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "netfly.apk",
+     "url": "https://netflyapp.com/file/netfly_tv.apk",
+     "size": 52024335,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-open-browser-lite",
+   "kind": "android",
+   "tv": true,
+   "link": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowserlite.apk",
+   "name": "Open Browser Lite",
+   "description": "Open Browser Lite: متصفح خفيف يناسب الريموت والأجهزة الضعيفة.",
+   "about": "Open Browser Lite: متصفح خفيف يناسب الريموت والأجهزة الضعيفة.",
+   "category": "التلفزيون • متصفحات",
+   "version": "",
+   "versionName": "3.5.8.1060",
+   "versionCode": 110502120,
+   "package": "com.metax.browser",
+   "minSdk": 24,
+   "size": 13354556,
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/openbroserlite.png",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "open-browser-lite.apk",
+     "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowserlite.apk",
+     "size": 13354556,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-open-browser",
+   "kind": "android",
+   "tv": true,
+   "link": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowser.apk",
+   "name": "Open Browser",
+   "description": "Open Browser: متصفح إنترنت كامل للتلفزيون بالتحكم بالريموت.",
+   "about": "Open Browser: متصفح إنترنت كامل للتلفزيون بالتحكم بالريموت.",
+   "category": "التلفزيون • متصفحات",
+   "version": "",
+   "versionName": "2.2.1.1116",
+   "versionCode": 2020102232,
+   "package": "com.seraphic.openinet.pre",
+   "minSdk": 24,
+   "size": 18066929,
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/openbrowser.png",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "open-browser.apk",
+     "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowser.apk",
+     "size": 18066929,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-web-video-caster-receiver",
+   "kind": "android",
+   "tv": true,
+   "link": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/webcasterreceiver.apk",
+   "name": "Web Video Caster Receiver",
+   "description": "Web Video Caster Receiver: استقبل الفيديو من موبايلك وشغّله على التلفزيون.",
+   "about": "Web Video Caster Receiver: استقبل الفيديو من موبايلك وشغّله على التلفزيون.",
+   "category": "التلفزيون • أدوات",
+   "version": "",
+   "versionName": "2.0.2",
+   "versionCode": 1100,
+   "package": "com.instantbits.cast.receiver",
+   "minSdk": 21,
+   "size": 10643685,
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/webcaster.png",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "web-video-caster-receiver.apk",
+     "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/webcasterreceiver.apk",
+     "size": 10643685,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
+   "repo": "tv-nebula-manager",
+   "kind": "android",
+   "tv": true,
+   "link": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/nebula.apk",
+   "name": "Nebula Manager",
+   "description": "Nebula Manager: مدير تطبيقات وملفات للتلفزيون والتي في بوكس.",
+   "about": "Nebula Manager: مدير تطبيقات وملفات للتلفزيون والتي في بوكس.",
+   "category": "التلفزيون • أدوات",
+   "version": "",
+   "versionName": "1.5.0",
+   "versionCode": 75,
+   "package": "com.zhixin.atvchannel",
+   "minSdk": 25,
+   "size": 23083595,
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/nebula.png",
+   "screenshots": [],
+   "releaseNotes": "",
+   "releasedAt": "2026-12-12T00:00:00Z",
+   "platforms": [
+    "android"
+   ],
+   "apks": [
+    {
+     "name": "nebula-manager.apk",
+     "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/nebula.apk",
+     "size": 23083595,
+     "abi": "universal"
+    }
+   ],
+   "self": false
+  },
+  {
    "repo": "tv-shabakaty-tv",
    "kind": "other",
    "tv": true,
@@ -3401,31 +3753,6 @@
    "self": false
   },
   {
-   "repo": "tv-cloudstream",
-   "kind": "other",
-   "tv": true,
-   "link": "https://github.com/recloudstream/cloudstream/releases/download/v4.6.0/4.6.0.apk",
-   "name": "CloudStream",
-   "description": "CloudStream: مشغل مفتوح المصدر للأفلام والمسلسلات والأنمي عبر الإضافات.",
-   "about": "CloudStream: مشغل مفتوح المصدر للأفلام والمسلسلات والأنمي عبر الإضافات.",
-   "category": "التلفزيون • أفلام ومسلسلات",
-   "version": "4.6.0",
-   "versionName": "4.6.0",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://static.wikitide.net/cloudstreamwiki/4/48/CloudStream_logo_-_favicon.png",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
    "repo": "tv-kodi-tv",
    "kind": "other",
    "tv": true,
@@ -3441,31 +3768,6 @@
    "minSdk": 1,
    "size": 0,
    "icon": "https://kodi.tv/images/kodi-logo-with-text.svg",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-simo-drama",
-   "kind": "other",
-   "tv": true,
-   "link": "https://cdapp.shop/appnew_v5_5/cd_app_v5_5_tv.apk",
-   "name": "سيمو دراما",
-   "description": "سيمو دراما: مسلسلات تركية وعربية وآسيوية مترجمة.",
-   "about": "سيمو دراما: مسلسلات تركية وعربية وآسيوية مترجمة.",
-   "category": "التلفزيون • أفلام ومسلسلات",
-   "version": "5.5",
-   "versionName": "5.5",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://simo-drama.org/wp-content/uploads/2025/04/simo-drama-2025.png",
    "screenshots": [],
    "releaseNotes": "",
    "releasedAt": "2026-12-12T00:00:00Z",
@@ -3526,31 +3828,6 @@
    "self": false
   },
   {
-   "repo": "tv-action-tv",
-   "kind": "other",
-   "tv": true,
-   "link": "https://download.action-tv-app.com/atv.apk",
-   "name": "اكشن TV",
-   "description": "أكشن TV: قنوات ومباريات وأفلام مباشرة.",
-   "about": "أكشن TV: قنوات ومباريات وأفلام مباشرة.",
-   "category": "التلفزيون • أفلام ومسلسلات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8i69B7QE1NT6REgHC82PWktV8IoILLknF-yfF1seihw&s=10",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
    "repo": "tv-onstream",
    "kind": "other",
    "tv": true,
@@ -3601,81 +3878,6 @@
    "self": false
   },
   {
-   "repo": "tv-nova-tv",
-   "kind": "other",
-   "tv": true,
-   "link": "https://www.novatvapk.com/nova.apk",
-   "name": "Nova TV",
-   "description": "Nova TV: أفلام ومسلسلات للتلفزيون والموبايل.",
-   "about": "Nova TV: أفلام ومسلسلات للتلفزيون والموبايل.",
-   "category": "التلفزيون • أفلام ومسلسلات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://hometeq.ca/wp-content/uploads/2020/07/com.nova_.tv.png",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-hdo-box-tv",
-   "kind": "other",
-   "tv": true,
-   "link": "https://hdo.app/tv",
-   "name": "HDO Box TV",
-   "description": "HDO Box: أفلام ومسلسلات بجودة HD، رابط للتلفزيون ورابط بديل.",
-   "about": "HDO Box: أفلام ومسلسلات بجودة HD، رابط للتلفزيون ورابط بديل.",
-   "category": "التلفزيون • أفلام ومسلسلات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://avatars.githubusercontent.com/u/194456872",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-hi-tv",
-   "kind": "other",
-   "tv": true,
-   "link": "https://static.hitvpro.com/assets/HiTV.apk",
-   "name": "HI TV",
-   "description": "HiTV: مسلسلات آسيوية وأفلام مترجمة.",
-   "about": "HiTV: مسلسلات آسيوية وأفلام مترجمة.",
-   "category": "التلفزيون • أفلام ومسلسلات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://i.pinimg.com/736x/17/08/59/170859008e812b90fd842ca227a39b99.jpg",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
    "repo": "tv-tea-tv",
    "kind": "other",
    "tv": true,
@@ -3701,31 +3903,6 @@
    "self": false
   },
   {
-   "repo": "tv-netfly",
-   "kind": "other",
-   "tv": true,
-   "link": "https://netflyapp.com/file/netfly_tv.apk",
-   "name": "NETFLY",
-   "description": "NETFLY: أفلام ومسلسلات بواجهة مخصصة للتلفزيون.",
-   "about": "NETFLY: أفلام ومسلسلات بواجهة مخصصة للتلفزيون.",
-   "category": "التلفزيون • أفلام ومسلسلات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://pbs.twimg.com/profile_images/1824266428956151811/J_H2oO6L_200x200.jpg",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
    "repo": "tv-apps-manager",
    "kind": "other",
    "tv": true,
@@ -3741,106 +3918,6 @@
    "minSdk": 1,
    "size": 0,
    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/appsmanager.png",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-open-browser-lite",
-   "kind": "other",
-   "tv": true,
-   "link": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowserlite.apk",
-   "name": "Open Browser Lite",
-   "description": "Open Browser Lite: متصفح خفيف يناسب الريموت والأجهزة الضعيفة.",
-   "about": "Open Browser Lite: متصفح خفيف يناسب الريموت والأجهزة الضعيفة.",
-   "category": "التلفزيون • متصفحات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/openbroserlite.png",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-open-browser",
-   "kind": "other",
-   "tv": true,
-   "link": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowser.apk",
-   "name": "Open Browser",
-   "description": "Open Browser: متصفح إنترنت كامل للتلفزيون بالتحكم بالريموت.",
-   "about": "Open Browser: متصفح إنترنت كامل للتلفزيون بالتحكم بالريموت.",
-   "category": "التلفزيون • متصفحات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/openbrowser.png",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-web-video-caster-receiver",
-   "kind": "other",
-   "tv": true,
-   "link": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/webcasterreceiver.apk",
-   "name": "Web Video Caster Receiver",
-   "description": "Web Video Caster Receiver: استقبل الفيديو من موبايلك وشغّله على التلفزيون.",
-   "about": "Web Video Caster Receiver: استقبل الفيديو من موبايلك وشغّله على التلفزيون.",
-   "category": "التلفزيون • أدوات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/webcaster.png",
-   "screenshots": [],
-   "releaseNotes": "",
-   "releasedAt": "2026-12-12T00:00:00Z",
-   "platforms": [
-    "android"
-   ],
-   "apks": [],
-   "self": false
-  },
-  {
-   "repo": "tv-nebula-manager",
-   "kind": "other",
-   "tv": true,
-   "link": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/nebula.apk",
-   "name": "Nebula Manager",
-   "description": "Nebula Manager: مدير تطبيقات وملفات للتلفزيون والتي في بوكس.",
-   "about": "Nebula Manager: مدير تطبيقات وملفات للتلفزيون والتي في بوكس.",
-   "category": "التلفزيون • أدوات",
-   "version": "",
-   "versionName": "",
-   "versionCode": 0,
-   "package": null,
-   "minSdk": 1,
-   "size": 0,
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/nebula.png",
    "screenshots": [],
    "releaseNotes": "",
    "releasedAt": "2026-12-12T00:00:00Z",
