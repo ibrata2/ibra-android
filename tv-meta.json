@@ -1,0 +1,215 @@
+{
+ "https://pixeldrain.com/u/7vP5YbL5": {
+  "ok": true,
+  "url": "https://pixeldrain.com/api/file/7vP5YbL5?download",
+  "size": 21980347,
+  "package": "mk.com.tv",
+  "versionCode": 6,
+  "versionName": "6.0",
+  "minSdk": 23,
+  "from": "https://pixeldrain.com/u/7vP5YbL5",
+  "checked": 1797103978.0606768
+ },
+ "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/CinemanaLeanback_4K_black_sub.apk": {
+  "ok": true,
+  "url": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/CinemanaLeanback_4K_black_sub.apk",
+  "size": 14363507,
+  "package": "com.shabakaty.cbox.cinemanb",
+  "versionCode": 40510,
+  "versionName": "4.5.10",
+  "minSdk": 23,
+  "from": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/CinemanaLeanback_4K_black_sub.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/Cinemana_Leanback_v4.5.9.apk": {
+  "ok": true,
+  "url": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/Cinemana_Leanback_v4.5.9.apk",
+  "size": 13404241,
+  "package": "com.shabakaty.cbox.cinemana",
+  "versionCode": 40509,
+  "versionName": "4.5.9",
+  "minSdk": 21,
+  "from": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/Cinemana_Leanback_v4.5.9.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/IRAQ%20BAN.apk": {
+  "ok": true,
+  "url": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/IRAQ%20BAN.apk",
+  "size": 5770013,
+  "package": "com.iraq.ban",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "minSdk": 21,
+  "from": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/IRAQ%20BAN.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/superiqtv_v1.apk": {
+  "ok": true,
+  "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/superiqtv_v1.apk",
+  "size": 12359105,
+  "package": "com.superiq.app",
+  "versionCode": 24,
+  "versionName": "1.0",
+  "minSdk": 21,
+  "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/superiqtv_v1.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/qitv_1_1.1.0v78.apk": {
+  "ok": true,
+  "url": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/qitv_1_1.1.0v78.apk",
+  "size": 9738390,
+  "package": "iq.qicard.tv.prod",
+  "versionCode": 87,
+  "versionName": "1.1.0:87",
+  "minSdk": 26,
+  "from": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/qitv_1_1.1.0v78.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/cee_leanback_last.apk": {
+  "ok": true,
+  "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/cee_leanback_last.apk",
+  "size": 12207794,
+  "package": "com.shabakaty.cbox.cinemanx",
+  "versionCode": 40504,
+  "versionName": "4.5.4",
+  "minSdk": 21,
+  "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/cee_leanback_last.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/veo_tv.apk": {
+  "ok": true,
+  "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/veo_tv.apk",
+  "size": 12107734,
+  "package": "com.shabakaty.cbox.tw",
+  "versionCode": 10605,
+  "versionName": "1.6.5",
+  "minSdk": 21,
+  "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/veo_tv.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/Cinema%20Box%20Android%20TV_4.2.20_apks.apk": {
+  "ok": true,
+  "url": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/Cinema%20Box%20Android%20TV_4.2.20_apks.apk",
+  "size": 17009274,
+  "package": "co.albox.cinematv",
+  "versionCode": 40,
+  "versionName": "4.2.20",
+  "minSdk": 23,
+  "from": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/Cinema%20Box%20Android%20TV_4.2.20_apks.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/smarttube_beta_610.apk": {
+  "ok": true,
+  "url": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/smarttube_beta_610.apk",
+  "size": 17552840,
+  "package": "com.liskovsoft.smarttubetv.beta",
+  "versionCode": 610,
+  "versionName": "14.20",
+  "minSdk": 17,
+  "from": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/smarttube_beta_610.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://iraqapps.github.io/tvapps/apps/Old-release-protected.3.0.1.apk": {
+  "ok": true,
+  "url": "https://iraqapps.github.io/tvapps/apps/Old-release-protected.3.0.1.apk",
+  "size": 12824979,
+  "package": "iq.almanasa.tvandroid.old",
+  "versionCode": 224,
+  "versionName": "3.0.1",
+  "minSdk": 24,
+  "from": "https://iraqapps.github.io/tvapps/apps/Old-release-protected.3.0.1.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/New-release-protected.3.0.1.apk": {
+  "ok": true,
+  "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/New-release-protected.3.0.1.apk",
+  "size": 19851814,
+  "package": "iq.almanasa.tvandroid",
+  "versionCode": 224,
+  "versionName": "3.0.1",
+  "minSdk": 24,
+  "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/New-release-protected.3.0.1.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://iraqapps.github.io/tvapps/apps/aflaametv.apk": {
+  "ok": true,
+  "url": "https://iraqapps.github.io/tvapps/apps/aflaametv.apk",
+  "size": 14610443,
+  "package": "com.files.codes",
+  "versionCode": 13,
+  "versionName": "2.3.4",
+  "minSdk": 23,
+  "from": "https://iraqapps.github.io/tvapps/apps/aflaametv.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://www.mediafire.com/file/g282m4iueqsfuwk/shabakaty_tv.apk/file": {
+  "ok": false,
+  "checked": 1797103978.0606768
+ },
+ "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/tv_leanback_1.6.5.apk": {
+  "ok": true,
+  "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/tv_leanback_1.6.5.apk",
+  "size": 8205136,
+  "package": "com.shabakaty.cbox.tv",
+  "versionCode": 10605,
+  "versionName": "1.6.5",
+  "minSdk": 21,
+  "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/tv_leanback_1.6.5.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/vodu_old_tv.apk": {
+  "ok": true,
+  "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/vodu_old_tv.apk",
+  "size": 10624865,
+  "package": "com.vodu.tvs",
+  "versionCode": 29,
+  "versionName": "1.0.34",
+  "minSdk": 18,
+  "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/vodu_old_tv.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/vodu_new_tv.apk": {
+  "ok": true,
+  "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/vodu_new_tv.apk",
+  "size": 5196517,
+  "package": "com.vodu.tv",
+  "versionCode": 1,
+  "versionName": "2.0.00",
+  "minSdk": 21,
+  "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/vodu_new_tv.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://genral-tv.com/wp-content/uploads/2026/02/GENRAL-TV-box.apk": {
+  "ok": true,
+  "url": "https://genral-tv.com/wp-content/uploads/2026/02/GENRAL-TV-box.apk",
+  "size": 55591970,
+  "package": "com.genraltvpro.app",
+  "versionCode": 200018,
+  "versionName": "2.7",
+  "minSdk": 23,
+  "from": "https://genral-tv.com/wp-content/uploads/2026/02/GENRAL-TV-box.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/1001.apk": {
+  "ok": true,
+  "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/1001.apk",
+  "size": 20704887,
+  "package": "tv.app1001.androidtv",
+  "versionCode": 21500,
+  "versionName": "2.15.0",
+  "minSdk": 26,
+  "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/1001.apk",
+  "checked": 1797103978.0606768
+ },
+ "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/cinemanaplustv.apk": {
+  "ok": true,
+  "url": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/cinemanaplustv.apk",
+  "size": 21351604,
+  "package": "com.shababcreative.cinemanaplustv",
+  "versionCode": 3,
+  "versionName": "0.0.3",
+  "minSdk": 16,
+  "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/cinemanaplustv.apk",
+  "checked": 1797103978.0606768
+ }
+}
