@@ -118,14 +118,16 @@ class AppDetailActivity : BaseActivity() {
 
         val sub = ArrayList<String>()
         if (app.category.isNotBlank()) sub += app.category
-        if (r.status == AppStatus.OTHER) sub += UiKit.platformNames(this, app.platforms)
+        if (r.status == AppStatus.OTHER && !app.isTv) sub += UiKit.platformNames(this, app.platforms)
+        else if (r.status == AppStatus.OTHER) { if (app.displayVersion.isNotBlank()) sub += "v" + app.displayVersion }
         else sub += "v" + app.displayVersion
         UiKit.size(this, app.size).takeIf { it.isNotBlank() }?.let { sub += it }
         if (r.installedVersion != null && r.status == AppStatus.UPDATE) sub += getString(R.string.meta_installed, r.installedVersion)
         findViewById<TextView>(R.id.sub).text = sub.joinToString("  •  ")
 
         val action = findViewById<MaterialButton>(R.id.action)
-        action.text = if (r.status == AppStatus.OTHER) getString(R.string.act_open_site)
+        action.text = if (r.status == AppStatus.OTHER && app.link != null) getString(R.string.act_open_link)
+        else if (r.status == AppStatus.OTHER) getString(R.string.act_open_site)
         else UiKit.actionLabel(this, r.status, task)
         action.isEnabled = r.status != AppStatus.INCOMPATIBLE && task?.phase != Phase.INSTALLING
         UiKit.styleAction(action, r.status == AppStatus.OPEN, r.status == AppStatus.INCOMPATIBLE)

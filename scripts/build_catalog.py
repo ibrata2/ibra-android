@@ -310,6 +310,154 @@ def resolve(u, raw):
 
 # ------------------------------------------------------------------ main ----
 
+# ------------------------------------------------------------- tv apps ----
+# Apps from other developers listed in tv-apps.json (قسم التلفزيون).
+# Each APK is downloaded once to read its real package / version, then
+# re-checked weekly so a new version reaches people as an update.
+
+TV_UA = "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"
+TV_RECHECK_OK = 7 * 86400
+TV_RECHECK_FAIL = 86400
+TV_MAX_DOWNLOADS = 20          # per run, the rest wait for the next hour
+TV_MAX_BYTES = 400 * 1024 * 1024
+TV_DATE = "2026-12-12T00:00:00Z"
+
+
+def tv_open(url, timeout=60):
+    req = urllib.request.Request(url, headers={"User-Agent": TV_UA, "Accept": "*/*"})
+    return urllib.request.urlopen(req, timeout=timeout)
+
+
+def tv_resolve(link):
+    """Turns a file-host page into a direct APK address."""
+    m = re.match(r"https?://pixeldrain\.com/u/([A-Za-z0-9]+)", link)
+    if m:
+        return f"https://pixeldrain.com/api/file/{m.group(1)}?download"
+    if re.match(r"https?://(t\.co|bit\.ly)/", link):
+        with tv_open(link, 30) as r:
+            link = r.geturl()
+    if re.match(r"https?://(www\.)?mediafire\.com/file/", link):
+        with tv_open(link, 30) as r:
+            page = r.read(800_000).decode("utf-8", "ignore")
+        m = re.search(r'https://download\d+\.mediafire\.com/[^"\'\s<>]+', page)
+        if not m:
+            raise ValueError("mediafire link not found")
+        return m.group(0)
+    return link
+
+
+def tv_probe(link):
+    """Downloads the APK and reads it. Returns a meta dict."""
+    url = tv_resolve(link)
+    with tempfile.NamedTemporaryFile(suffix=".apk", delete=False) as tmp:
+        path = tmp.name
+    try:
+        with tv_open(url, 120) as r, open(path, "wb") as f:
+            head = r.read(4)
+            if head[:2] != b"PK":
+                raise ValueError("not an APK (" + (r.headers.get("Content-Type") or "?") + ")")
+            f.write(head)
+            total = 4
+            while True:
+                chunk = r.read(1 << 20)
+                if not chunk:
+                    break
+                total += len(chunk)
+                if total > TV_MAX_BYTES:
+                    raise ValueError("too big")
+                f.write(chunk)
+        info, _icon = read_apk(path)
+        if not info.get("package"):
+            raise ValueError("no package")
+        direct = url
+        return {"ok": True, "url": direct, "size": total, **{k: info.get(k) for k in ("package", "versionCode", "versionName", "minSdk")}}
+    finally:
+        try:
+            os.unlink(path)
+        except OSError:
+            pass
+
+
+def tv_apps(out_dir, owner, self_repo, src_root):
+    src = os.path.join(src_root, "tv-apps.json")
+    if not os.path.exists(src):
+        return []
+    items = json.load(open(src, encoding="utf-8")).get("apps", [])
+    cache_path = os.path.join(out_dir, "tv-meta.json")
+    try:
+        cache = json.load(open(cache_path, encoding="utf-8"))
+    except Exception:
+        cache = {}
+    now = time.time()
+    budget = TV_MAX_DOWNLOADS
+    # check the ones never checked first
+    order = sorted(range(len(items)), key=lambda i: cache.get((items[i].get("downloads") or [""])[0], {}).get("checked", 0))
+    for i in order:
+        links = [l for l in items[i].get("downloads") or [] if l.startswith("http")]
+        if not links:
+            continue
+        c = cache.get(links[0], {})
+        due = now - c.get("checked", 0) > (TV_RECHECK_OK if c.get("ok") else TV_RECHECK_FAIL)
+        if not due or budget <= 0:
+            continue
+        budget -= 1
+        meta = None
+        for l in links:  # first link, then the backup ones
+            try:
+                log("tv:", items[i]["id"], l)
+                meta = tv_probe(l)
+                meta["from"] = l
+                break
+            except Exception as e:
+                log("  tv probe failed:", e)
+        # a failed re-check keeps the last good data so the app doesn't vanish
+        if meta is None and c.get("ok"):
+            c["checked"] = now
+            meta = c
+        cache[links[0]] = {**(meta or {"ok": False}), "checked": now}
+    json.dump(cache, open(cache_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    raw = f"https://raw.githubusercontent.com/{owner}/{self_repo}/main/"
+    out = []
+    for it in items:
+        links = [l for l in it.get("downloads") or [] if l.startswith("http")]
+        if not links:
+            continue
+        m = cache.get(links[0], {})
+        ok = bool(m.get("ok") and m.get("package"))
+        code = (it.get("code") or "").strip()
+        desc = it.get("description", "")
+        about = desc + (f"\n\n🔑 كود التفعيل: {code}" if code else "")
+        logo = it.get("logo") or ""
+        if logo and not logo.startswith("http"):
+            logo = raw + urllib.parse.quote(logo)
+        out.append({
+            "repo": "tv-" + it["id"],
+            "kind": "android" if ok else "other",
+            "tv": True,
+            "link": links[0],
+            "name": it.get("name") or it["id"],
+            "description": desc + (f" — كود التفعيل: {code}" if code else ""),
+            "about": about,
+            "category": "التلفزيون • " + (it.get("category") or ""),
+            "version": it.get("version") or "",
+            "versionName": (m.get("versionName") or it.get("version") or "") if ok else (it.get("version") or ""),
+            "versionCode": int(m.get("versionCode") or 0) if ok else 0,
+            "package": m.get("package") if ok else None,
+            "minSdk": int(m.get("minSdk") or 1) if ok else 1,
+            "size": int(m.get("size") or 0) if ok else 0,
+            "icon": logo or None,
+            "screenshots": [],
+            "releaseNotes": "",
+            "releasedAt": TV_DATE,
+            "platforms": ["android"],
+            "apks": [{"name": it["id"] + ".apk", "url": m["url"], "size": int(m.get("size") or 0), "abi": "universal"}] if ok else [],
+            "self": False,
+        })
+    log(f"tv: {sum(a['kind'] == 'android' for a in out)} installable, {sum(a['kind'] != 'android' for a in out)} open in browser")
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--owner", default="ibrata2")
@@ -454,7 +602,12 @@ def main():
         entry["icon"] = icon_url or meta.get("treeIcon")
         apps.append(entry)
 
-    apps.sort(key=lambda a: (not a.get("self"), a["kind"] != "android", -(dt.datetime.fromisoformat(
+    try:
+        apps.extend(tv_apps(out_dir, args.owner, args.self_repo,
+                            os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+    except Exception as e:
+        log("tv apps skipped:", e)
+    apps.sort(key=lambda a: (not a.get("self"), a.get("tv", False), a["kind"] != "android", -(dt.datetime.fromisoformat(
         (a.get("releasedAt") or "1970-01-01T00:00:00Z").replace("Z", "+00:00")).timestamp())))
     generated = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     if os.path.exists(prev_path):

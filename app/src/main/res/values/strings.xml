@@ -9,6 +9,8 @@
     <string name="tab_updates_n">التحديثات (%d)</string>
     <string name="tab_installed">المثبتة</string>
     <string name="tab_games">الألعاب</string>
+    <string name="tab_tv">📺 التلفزيون</string>
+    <string name="act_open_link">فتح رابط التحميل</string>
     <string name="tab_other">برامج الحاسبة والآيفون</string>
 
     <string name="act_install">تثبيت</string>

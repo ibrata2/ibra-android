@@ -30,6 +30,10 @@ data class CatalogApp(
     val platforms: List<String>,
     val apks: List<ApkFile>,
     val isSelf: Boolean,
+    /** From tv-apps.json (قسم التلفزيون): another developer's app. */
+    val isTv: Boolean = false,
+    /** Download page, opened when the APK can't be installed from here. */
+    val link: String? = null,
 ) {
     val displayVersion: String
         get() = versionName.ifBlank { version.removePrefix("v") }
@@ -104,6 +108,8 @@ object CatalogParser {
                     list
                 },
                 isSelf = o.optBoolean("self", false),
+                isTv = o.optBoolean("tv", false),
+                link = o.str("link").takeIf { it.startsWith("https://") || it.startsWith("http://") },
             )
         }
         return Catalog(root.str("generatedAt"), root.str("site"), apps)
@@ -157,8 +163,9 @@ object CatalogParser {
         val index = catalog.apps.withIndex().associate { it.value.repo to it.index }
         val shown = all.filter { a ->
             val c = control.apps[a.repo]
-            val on = c?.visible ?: control.autoPublish
-            on && (a.isAndroid || control.showOther)
+            // TV apps show unless he hides them in the control panel
+            val on = c?.visible ?: (a.isTv || control.autoPublish)
+            on && (a.isAndroid || a.isTv || control.showOther)
         }.sortedWith(
             compareByDescending<CatalogApp> { control.apps[it.repo]?.featured == true }
                 .thenBy { control.apps[it.repo]?.order ?: (5000 + (index[it.repo] ?: 0)) }

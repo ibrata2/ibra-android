@@ -79,7 +79,7 @@ class MainActivity : BaseActivity() {
         adapter = AppsAdapter(
             onOpen = { AppDetailActivity.start(this, it.app.repo) },
             onAction = { r ->
-                if (r.status == AppStatus.OTHER) AppDetailActivity.start(this, r.app.repo)
+                if (r.status == AppStatus.OTHER && r.app.link == null) AppDetailActivity.start(this, r.app.repo)
                 else handleAction(r.app, r.status)
             },
         )
@@ -103,6 +103,7 @@ class MainActivity : BaseActivity() {
                 R.id.chip_installed -> TAB_INSTALLED
                 R.id.chip_games -> TAB_GAMES
                 R.id.chip_other -> TAB_OTHER
+                R.id.chip_tv -> TAB_TV
                 else -> TAB_ALL
             }
             render()
@@ -193,7 +194,10 @@ class MainActivity : BaseActivity() {
             }
             selfRow = catalog.all.firstOrNull { it.isSelf }?.let { Installed.status(this@MainActivity, it) }
             val chipOther = findViewById<Chip>(R.id.chip_other)
-            chipOther.visibility = if (catalog.showOther && rows.any { it.status == AppStatus.OTHER }) View.VISIBLE else View.GONE
+            val chipTv = findViewById<Chip>(R.id.chip_tv)
+            chipTv.visibility = if (rows.any { it.app.isTv }) View.VISIBLE else View.GONE
+            if (chipTv.visibility != View.VISIBLE && tab == TAB_TV) chips.check(R.id.chip_all)
+            chipOther.visibility = if (catalog.showOther && rows.any { it.status == AppStatus.OTHER && !it.app.isTv }) View.VISIBLE else View.GONE
             if (chipOther.visibility != View.VISIBLE && tab == TAB_OTHER) chips.check(R.id.chip_all)
             render()
         }
@@ -222,9 +226,11 @@ class MainActivity : BaseActivity() {
             when (tab) {
                 TAB_UPDATES -> r.status == AppStatus.UPDATE
                 TAB_INSTALLED -> r.status == AppStatus.OPEN || r.status == AppStatus.UPDATE
-                TAB_GAMES -> r.status != AppStatus.OTHER && (r.app.category.contains("ألعاب") || r.app.category.contains("game", true))
-                TAB_OTHER -> r.status == AppStatus.OTHER
-                else -> r.status != AppStatus.OTHER
+                TAB_TV -> r.app.isTv
+                TAB_GAMES -> r.status != AppStatus.OTHER && !r.app.isTv && (r.app.category.contains("ألعاب") || r.app.category.contains("game", true))
+                TAB_OTHER -> r.status == AppStatus.OTHER && !r.app.isTv
+                // TV apps live in their own tab; a search finds them from "الكل" too
+                else -> (r.status != AppStatus.OTHER && !r.app.isTv) || (r.app.isTv && query.isNotEmpty())
             } && matches(r)
         }
         val tasks = InstallManager.tasks.value
@@ -386,5 +392,6 @@ class MainActivity : BaseActivity() {
         const val TAB_INSTALLED = "installed"
         const val TAB_GAMES = "games"
         const val TAB_OTHER = "other"
+        const val TAB_TV = "tv"
     }
 }

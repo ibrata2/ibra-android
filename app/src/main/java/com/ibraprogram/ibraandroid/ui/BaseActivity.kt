@@ -91,7 +91,7 @@ abstract class BaseActivity : AppCompatActivity() {
         when (status) {
             AppStatus.INSTALL, AppStatus.UPDATE -> startInstall(app)
             AppStatus.OPEN -> openApp(app)
-            AppStatus.OTHER -> openUrl(CatalogRepository.catalog.value?.site?.ifBlank { null } ?: SITE)
+            AppStatus.OTHER -> app.link?.let { openUrl(it) } ?: openUrl(CatalogRepository.catalog.value?.site?.ifBlank { null } ?: SITE)
             AppStatus.INCOMPATIBLE -> Unit
         }
     }

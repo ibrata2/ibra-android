@@ -42,7 +42,7 @@ object LiveCheck {
     private fun norm(v: String?) = v.orEmpty().trim().removePrefix("v").removePrefix("V").lowercase()
 
     suspend fun run(ctx: Context, apps: List<CatalogApp>): Result = withContext(Dispatchers.IO) {
-        val targets = apps.filter { it.isAndroid && it.packageName != null && Installed.info(ctx, it.packageName) != null }
+        val targets = apps.filter { !it.isTv && it.isAndroid && it.packageName != null && Installed.info(ctx, it.packageName) != null }
         val gate = Semaphore(4)
         var failed = false
         val results = coroutineScope {

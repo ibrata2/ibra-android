@@ -7,6 +7,8 @@
     <string name="tab_updates_n">Updates (%d)</string>
     <string name="tab_installed">Installed</string>
     <string name="tab_games">Games</string>
+    <string name="tab_tv">📺 TV</string>
+    <string name="act_open_link">Open download link</string>
     <string name="tab_other">PC &amp; iPhone programs</string>
     <string name="act_install">Install</string>
     <string name="act_update">Update</string>

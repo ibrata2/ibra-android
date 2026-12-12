@@ -51,7 +51,10 @@ class AppsAdapter(
         h.desc.visibility = if (h.desc.text.isNullOrBlank()) View.GONE else View.VISIBLE
 
         val meta = ArrayList<String>()
-        if (item.row.status == AppStatus.OTHER) {
+        if (item.row.status == AppStatus.OTHER && app.isTv) {
+            meta += app.category
+            if (app.displayVersion.isNotBlank()) meta += "v" + app.displayVersion
+        } else if (item.row.status == AppStatus.OTHER) {
             meta += ctx.getString(R.string.platforms_prefix, UiKit.platformNames(ctx, app.platforms))
         } else {
             meta += "v" + app.displayVersion
@@ -66,7 +69,8 @@ class AppsAdapter(
         h.meta.text = meta.joinToString("  •  ")
 
         val task = item.task
-        h.action.text = UiKit.actionLabel(ctx, item.row.status, task)
+        h.action.text = if (item.row.status == AppStatus.OTHER && app.link != null) ctx.getString(R.string.act_open_link)
+        else UiKit.actionLabel(ctx, item.row.status, task)
         h.action.isEnabled = item.row.status != AppStatus.INCOMPATIBLE && task?.phase != Phase.INSTALLING
         val tonal = item.row.status == AppStatus.OPEN || item.row.status == AppStatus.OTHER
         UiKit.styleAction(h.action, tonal, item.row.status == AppStatus.INCOMPATIBLE)

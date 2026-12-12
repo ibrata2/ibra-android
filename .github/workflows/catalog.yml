@@ -8,6 +8,9 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths: [ "tv-apps.json", "tv-logos/**", "scripts/**" ]
   workflow_run:
     workflows: ["Build IBRA ANDROID"]
     types: [completed]
@@ -22,7 +25,7 @@ concurrency:
 jobs:
   catalog:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:

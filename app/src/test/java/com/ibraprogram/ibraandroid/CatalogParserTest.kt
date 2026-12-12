@@ -69,4 +69,28 @@ class CatalogParserTest {
             """{"autoPublish":false,"updatedAt":"x","apps":{}}"""))
         assertTrue(waiting.apps.isEmpty()) // new apps wait for approval
     }
+
+    @Test fun tvAppsShowWithoutApprovalAndCanBeHidden() {
+        val c = CatalogParser.parse("""
+        {"apps":[
+         {"repo":"tv-veo-tv","kind":"android","tv":true,"link":"https://x/veo.apk","name":"VEO TV",
+          "versionCode":10605,"package":"com.shabakaty.cbox.tw","platforms":["android"],
+          "apks":[{"name":"veo-tv.apk","url":"https://x/veo.apk","size":5,"abi":"universal"}]},
+         {"repo":"tv-kodi-tv","kind":"other","tv":true,"link":"https://kodi.tv/download/android/","name":"Kodi"},
+         {"repo":"ibra-lens","kind":"other","name":"IBRA LENS"}
+        ]}
+        """.trimIndent())
+        assertTrue(c.apps[0].isTv)
+        assertEquals("https://kodi.tv/download/android/", c.apps[1].link)
+        assertFalse(c.apps[2].isTv)
+        assertNull(c.apps[2].link)
+
+        val waiting = CatalogParser.applyControl(c, CatalogParser.parseControl(
+            """{"autoPublish":false,"showOther":false,"updatedAt":"x","apps":{}}"""))
+        assertEquals(listOf("tv-veo-tv", "tv-kodi-tv"), waiting.apps.map { it.repo })
+
+        val hidden = CatalogParser.applyControl(c, CatalogParser.parseControl(
+            """{"updatedAt":"x","apps":{"tv-veo-tv":{"visible":false}}}"""))
+        assertEquals(listOf("tv-kodi-tv"), hidden.apps.map { it.repo })
+    }
 }

@@ -3,7 +3,7 @@ name: Build IBRA ANDROID
 on:
   push:
     branches: [ main ]
-    paths-ignore: [ "README.md", "scripts/**", ".github/workflows/catalog.yml" ]
+    paths-ignore: [ "README.md", "scripts/**", ".github/workflows/catalog.yml", "tv-apps.json", "tv-logos/**" ]
   workflow_dispatch:
 
 permissions:
