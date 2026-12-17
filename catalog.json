@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-17T17:16:08+00:00",
+ "generatedAt": "2026-12-17T21:22:55+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,7 +12,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل تطبيقاتي. أي تطبيق تنزل له نسخة أندرويد جديدة يظهر بالمتجر لحاله، والبرامج اللي نسخها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف التطبيق نفسه، ومعاها الشرح وصور التطبيق.\n• من تنزل نسخة جديدة، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-17T11:04:03Z",
+   "pushedAt": "2026-12-17T17:16:10Z",
    "version": "v1.0.6",
    "releaseName": "IBRA ANDROID v1.0.6",
    "releaseNotes": "IBRA ANDROID v1.0.6\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -1697,18 +1697,54 @@
    "_apkId": 870181612
   },
   {
+   "repo": "ibra-files",
+   "kind": "other",
+   "name": "IBRA FILES",
+   "description": "برنامج ويندوز مجاني لنسخ ونقل الملفات من قائمة كلك يمين.",
+   "about": "برنامج ويندوز مجاني لنسخ ونقل الملفات من قائمة كلك يمين.\n\nالملفات\n• src/ البرنامج (C#، ‏.NET Framework 4.8، ‏WPF بالكود). Engine.cs محرك النسخ، Agent.cs الاختصار، Shell.cs الربط بالويندوز\n• shell/ زر القائمة (IExplorerCommand) وحزمة MSIX غير موقّعة تتسجل بموافقة المسؤول\n• tests/ اختبارات المحرك، scripts/explorer-test.ps1 تجربة الزر بمستكشف ويندوز الحقيقي\n\nنشر إصدار جديد\nغيّر Version بملف IbraFiles.csproj، اكتب releases/notes/.md، وارفع على main. البناء والتجربة والنشر تلقائي.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-17T18:25:46Z",
+   "version": "v1.0.0",
+   "releaseName": "IBRA FILES 1.0.0",
+   "releaseNotes": "IBRA FILES 1.0.0 — أول إصدار\n\n• زر «لصق بواسطة IBRA FILES» بكلك يمين، وبويندوز 11 يطلع بالقائمة الأولى مباشرة\n• الزر يطلع فقط من تكون ناسخ ملفات\n• اختصار Ctrl+Shift+V داخل مستكشف الملفات وسطح المكتب\n• كوبي وقص: ينسخ أو ينقل حسب اللي سويته\n• نافذة بيها السرعة والوقت الباقي، مع إيقاف مؤقت وإكمال وإلغاء\n• إذا الملف موجود: استبدال، تخطي، الاحتفاظ بالاثنين، أو تسمية، وتكدر تطبقها على الكل\n• يعرضلك الملفين جنب بعض بالصورة والحجم والتاريخ\n• الملف القديم ما ينمسح إلا بعد ما تكتمل النسخة الجديدة\n• خيار التأكد من النسخة بعد النسخ\n• ينبهك قبل ما يبدي إذا المساحة ما تكفي\n• عربي وإنكليزي، داكن وفاتح\n\nالملف: IBRA-FILES-Setup-1.0.0.exe — 562 KB — ويندوز 10/11 (64-bit)\n\nSHA-256: 4d3b82a12a917552e0b87960f29946c77f3df7d766bae1d903c9f542665c90b2\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-12-17T18:25:47Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-files/main/build/icon.png",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-files/main/docs/store/01-menu.jpg",
+    "https://raw.githubusercontent.com/ibrata2/ibra-files/main/docs/store/03-conflict.jpg",
+    "https://raw.githubusercontent.com/ibrata2/ibra-files/main/build/icon.png"
+   ],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-files/main/build/icon.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-files/main/docs/store/01-menu.jpg",
+     "https://raw.githubusercontent.com/ibrata2/ibra-files/main/docs/store/03-conflict.jpg",
+     "https://raw.githubusercontent.com/ibrata2/ibra-files/main/build/icon.png"
+    ],
+    "about": "برنامج ويندوز مجاني لنسخ ونقل الملفات من قائمة كلك يمين.\n\nالملفات\n• src/ البرنامج (C#، ‏.NET Framework 4.8، ‏WPF بالكود). Engine.cs محرك النسخ، Agent.cs الاختصار، Shell.cs الربط بالويندوز\n• shell/ زر القائمة (IExplorerCommand) وحزمة MSIX غير موقّعة تتسجل بموافقة المسؤول\n• tests/ اختبارات المحرك، scripts/explorer-test.ps1 تجربة الزر بمستكشف ويندوز الحقيقي\n\nنشر إصدار جديد\nغيّر Version بملف IbraFiles.csproj، اكتب releases/notes/.md، وارفع على main. البناء والتجربة والنشر تلقائي.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-files/main/"
+   }
+  },
+  {
    "repo": "ibra-zip",
    "kind": "other",
    "name": "IBRA ZIP",
    "description": "برنامج ويندوز مجاني لفتح وضغط وتجزئة الملفات المضغوطة.",
-   "about": "برنامج ويندوز مجاني لفتح وضغط وتجزئة الملفات المضغوطة.\n\nالمميزات\n• فتح: ZIP وRAR (القديم وRAR5) و7z وTAR وGZ وBZ2 وXZ وZST وISO وCAB وMSI وWIM وأغلب ملفات التنصيب EXE.\n• ضغط: ZIP و7z وTAR وTAR.GZ وTAR.XZ وTAR.BZ2 وWIM. إنشاء RAR متوفر إذا WinRAR منصب بالجهاز، لأن الصيغة ملكه.\n• بارتات: تقسيم بأي حجم، فتح من أي بارت، تجزئة ودمج أي ملف.\n• حماية: AES-256 وإخفاء الأسماء بصيغة 7z. كلمات السر ما تنحفظ على القرص.\n• EXE: ملف يفك نفسه، وصانع ملف Setup يشغل برنامج بعد الفك.\n• تعديل داخل الأرشيف: إضافة، حذف، تسمية، معاينة نصوص وصور.\n• حزم البرامج: ملف Setup واحد من برنامج أو أكثر منصّب بجهازك، ويا الرجستري والخدمات والاختصارات (src/repack.js + قالب التنصيب stub/).\n• أدوات: تحويل الصيغ، فك مجموعة، بصمات، مولّد كلمات سر، فحص بحماية الويندوز.\n• ويندوز: القائمة الرئيسية للزر اليمين بويندوز 11 (shell/: إضافة IExplorerCommand بحزمة MSIX غير موقّعة، تتسجل بموافقة المسؤول)، ربط الامتدادات، سحب وإفلات، تحديث داخلي.\n\nالتطوير",
+   "about": "برنامج ويندوز مجاني لفتح وضغط وتجزئة الملفات المضغوطة.\n\nالمميزات\n• فتح: ZIP وRAR (القديم وRAR5) و7z وTAR وGZ وBZ2 وXZ وZST وISO وCAB وMSI وWIM وأغلب ملفات التنصيب EXE.\n• ضغط: ZIP و7z وTAR وTAR.GZ وTAR.XZ وTAR.BZ2 وWIM. إنشاء RAR متوفر إذا WinRAR منصب بالجهاز، لأن الصيغة ملكه.\n• بارتات: تقسيم بأي حجم، فتح من أي بارت، تجزئة ودمج أي ملف.\n• حماية: AES-256 وإخفاء الأسماء بصيغة 7z. كلمات السر ما تنحفظ على القرص.\n• EXE: ملف يفك نفسه، وصانع ملف Setup يشغل برنامج بعد الفك.\n• تعديل داخل الأرشيف: إضافة، حذف، تسمية، معاينة نصوص وصور.\n• أدوات: تحويل الصيغ، فك مجموعة، بصمات، مولّد كلمات سر، فحص بحماية الويندوز.\n• ويندوز: القائمة الرئيسية للزر اليمين بويندوز 11 (shell/: إضافة IExplorerCommand بحزمة MSIX غير موقّعة، تتسجل بموافقة المسؤول)، ربط الامتدادات، سحب وإفلات، تحديث داخلي.\n\nالتطوير",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-17T17:13:52Z",
-   "version": "v1.2.0",
-   "releaseName": "IBRA ZIP 1.2.0",
-   "releaseNotes": "IBRA ZIP 1.2.0 — القائمة الرئيسية للزر اليمين\n\n• جديد بويندوز 11: IBRA ZIP يطلع بالقائمة الرئيسية للزر اليمين مباشرة، بدون «Show more options»\n• ضغط سريع إلى ZIP أو 7z باسم الملف، وضغط مع خيارات، وخيارات الفك تطلع بس على الملفات المضغوطة\n• تحديد عدة ملفات يضغطهم بملف واحد\n• أول تشغيل يسألك إذا تريد تضيفه، والويندوز يطلب موافقتك مرة وحدة. تكدر تشغله أو تطفيه من الإعدادات\n\nالملف: IBRA-ZIP-Setup-1.2.0.exe — 106 MB — ويندوز 10/11 (64-bit)\n\nSHA-256: 3e8849d7fc61e7eaaede56037521f83509899469c92c740b07538d5ed3c3bf57\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
-   "releasedAt": "2026-12-17T12:48:31Z",
+   "pushedAt": "2026-12-17T17:23:15Z",
+   "version": "v1.2.1",
+   "releaseName": "IBRA ZIP 1.2.1",
+   "releaseNotes": "IBRA ZIP 1.2.1\n\n• انحذف قسم «حزم البرامج» لأنه ما كان مضمون على كل الأجهزة\n• باقي المميزات مثل ما هي: الفتح والضغط والبارتات والقائمة الرئيسية للزر اليمين\n\nالملف: IBRA-ZIP-Setup-1.2.1.exe — 105 MB — ويندوز 10/11 (64-bit)\n\nSHA-256: 062e27b7bc335085bef72ddb082099007548039f0a686a2874b2a7f144e3d755\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-12-17T17:23:16Z",
    "platforms": [
     "windows"
    ],
@@ -1727,7 +1763,7 @@
      "https://raw.githubusercontent.com/ibrata2/ibra-zip/main/docs/store/02-archive.jpg",
      "https://raw.githubusercontent.com/ibrata2/ibra-zip/main/build/icon.png"
     ],
-    "about": "برنامج ويندوز مجاني لفتح وضغط وتجزئة الملفات المضغوطة.\n\nالمميزات\n• فتح: ZIP وRAR (القديم وRAR5) و7z وTAR وGZ وBZ2 وXZ وZST وISO وCAB وMSI وWIM وأغلب ملفات التنصيب EXE.\n• ضغط: ZIP و7z وTAR وTAR.GZ وTAR.XZ وTAR.BZ2 وWIM. إنشاء RAR متوفر إذا WinRAR منصب بالجهاز، لأن الصيغة ملكه.\n• بارتات: تقسيم بأي حجم، فتح من أي بارت، تجزئة ودمج أي ملف.\n• حماية: AES-256 وإخفاء الأسماء بصيغة 7z. كلمات السر ما تنحفظ على القرص.\n• EXE: ملف يفك نفسه، وصانع ملف Setup يشغل برنامج بعد الفك.\n• تعديل داخل الأرشيف: إضافة، حذف، تسمية، معاينة نصوص وصور.\n• حزم البرامج: ملف Setup واحد من برنامج أو أكثر منصّب بجهازك، ويا الرجستري والخدمات والاختصارات (src/repack.js + قالب التنصيب stub/).\n• أدوات: تحويل الصيغ، فك مجموعة، بصمات، مولّد كلمات سر، فحص بحماية الويندوز.\n• ويندوز: القائمة الرئيسية للزر اليمين بويندوز 11 (shell/: إضافة IExplorerCommand بحزمة MSIX غير موقّعة، تتسجل بموافقة المسؤول)، ربط الامتدادات، سحب وإفلات، تحديث داخلي.\n\nالتطوير",
+    "about": "برنامج ويندوز مجاني لفتح وضغط وتجزئة الملفات المضغوطة.\n\nالمميزات\n• فتح: ZIP وRAR (القديم وRAR5) و7z وTAR وGZ وBZ2 وXZ وZST وISO وCAB وMSI وWIM وأغلب ملفات التنصيب EXE.\n• ضغط: ZIP و7z وTAR وTAR.GZ وTAR.XZ وTAR.BZ2 وWIM. إنشاء RAR متوفر إذا WinRAR منصب بالجهاز، لأن الصيغة ملكه.\n• بارتات: تقسيم بأي حجم، فتح من أي بارت، تجزئة ودمج أي ملف.\n• حماية: AES-256 وإخفاء الأسماء بصيغة 7z. كلمات السر ما تنحفظ على القرص.\n• EXE: ملف يفك نفسه، وصانع ملف Setup يشغل برنامج بعد الفك.\n• تعديل داخل الأرشيف: إضافة، حذف، تسمية، معاينة نصوص وصور.\n• أدوات: تحويل الصيغ، فك مجموعة، بصمات، مولّد كلمات سر، فحص بحماية الويندوز.\n• ويندوز: القائمة الرئيسية للزر اليمين بويندوز 11 (shell/: إضافة IExplorerCommand بحزمة MSIX غير موقّعة، تتسجل بموافقة المسؤول)، ربط الامتدادات، سحب وإفلات، تحديث داخلي.\n\nالتطوير",
     "override": {},
     "raw": "https://raw.githubusercontent.com/ibrata2/ibra-zip/main/"
    }
@@ -1828,7 +1864,7 @@
    "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-17T17:14:53Z",
+   "pushedAt": "2026-12-17T21:20:52Z",
    "version": "v1.0.8",
    "releaseName": "IBRA PROGRAM v1.0.8",
    "releaseNotes": "IBRA PROGRAM v1.0.8\nمتجر برامج IBRA PROGRAM للويندوز — كل البرامج بمكان واحد، تثبيت وتحديث تلقائي.\nحمّل IBRA-PROGRAM-Setup-1.0.8.exe وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -1884,7 +1920,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-17T16:32:04Z",
+   "pushedAt": "2026-12-17T21:12:13Z",
    "version": "v1.0.2",
    "releaseName": "IBRA IPHONE v1.0.2",
    "releaseNotes": "IBRA IPHONE v1.0.2\nمتجر تطبيقات IBRA PROGRAM للآيفون — كل التطبيقات بمكان واحد، تحميل وتوقيع بتطبيق التوقيع، وتنبيه بالتحديثات.\nوقّع الملف بتطبيق التوقيع مالتك وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
