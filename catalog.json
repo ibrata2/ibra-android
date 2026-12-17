@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-17T11:04:01+00:00",
+ "generatedAt": "2026-12-17T17:16:08+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,7 +12,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل تطبيقاتي. أي تطبيق تنزل له نسخة أندرويد جديدة يظهر بالمتجر لحاله، والبرامج اللي نسخها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف التطبيق نفسه، ومعاها الشرح وصور التطبيق.\n• من تنزل نسخة جديدة، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-17T03:19:49Z",
+   "pushedAt": "2026-12-17T11:04:03Z",
    "version": "v1.0.6",
    "releaseName": "IBRA ANDROID v1.0.6",
    "releaseNotes": "IBRA ANDROID v1.0.6\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -52,6 +52,75 @@
    "minSdk": 21,
    "_apkIcon": "icons/ibra-android.png",
    "_apkId": 871500164
+  },
+  {
+   "repo": "ibra-mc",
+   "kind": "android",
+   "name": "Ibra MC",
+   "description": "Ibra MC — Ibrahim Multimedia Converter: محوّل الفيديو والصوت والصور وPDF الشامل",
+   "about": "IB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIbra MC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← Ibra MC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-17T14:06:18Z",
+   "version": "v2.0.75",
+   "releaseName": "Ibra MC — Ibrahim Multimedia Converter 2.0.75",
+   "releaseNotes": "Ibra MC — Ibrahim Multimedia Converter — نسخة مطوّرة من أدوات (GPL v3).\nويندوز: Ibra-MC-2.0.75.zip (المفضّل للتنزيل والنشر) أو IBMC-Setup-x64.exe · أندرويد: IBMC-Android.apk · آيفون (بدون توقيع): IBMC-iOS-unsigned.ipa\nMicrosoft Store: Ibra-MC-2.0.75-MicrosoftStore-Assets.zip (مستلزمات النشر) وملف Ibra-MC-2.0.75-MicrosoftStore.msix عند توفر هوية Partner Center — نسخة المتجر تتحدّث من Microsoft Store فقط.",
+   "releasedAt": "2026-12-17T14:06:18Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/icon.png",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-annotate.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-bleep.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-compress.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-edit.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-frame.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-metadata.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-qr.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-welcome1.png"
+   ],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-annotate.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-bleep.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-compress.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-edit.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-frame.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-metadata.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-qr.png",
+     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-welcome1.png"
+    ],
+    "about": "IB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIbra MC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← Ibra MC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج",
+    "override": {
+     "name": "Ibra MC",
+     "description": "Ibra MC — Ibrahim Multimedia Converter: محوّل الفيديو والصوت والصور وPDF الشامل",
+     "icon": "icon.png"
+    },
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/"
+   },
+   "apks": [
+    {
+     "name": "IBMC-Android.apk",
+     "url": "https://github.com/ibrata2/ibra-mc/releases/download/v2.0.75/IBMC-Android.apk",
+     "size": 65249392,
+     "abi": "universal",
+     "id": 896116934
+    }
+   ],
+   "size": 65249392,
+   "package": "com.ibrata2.ibmc",
+   "versionCode": 75,
+   "versionName": "2.0.75",
+   "label": "Ibra MC",
+   "minSdk": 29,
+   "_apkIcon": "icons/ibra-mc.png",
+   "_apkId": 896116934
   },
   {
    "repo": "ibra-void",
@@ -671,75 +740,6 @@
    "_apkId": 855251857
   },
   {
-   "repo": "ibra-mc",
-   "kind": "android",
-   "name": "Ibra MC",
-   "description": "Ibra MC — Ibrahim Multimedia Converter: محوّل الفيديو والصوت والصور وPDF الشامل",
-   "about": "IB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIbra MC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← Ibra MC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج",
-   "category": "",
-   "homepage": "",
-   "pushedAt": "2026-12-08T19:47:22Z",
-   "version": "v2.0.63",
-   "releaseName": "Ibra MC — Ibrahim Multimedia Converter 2.0.63",
-   "releaseNotes": "Ibra MC — Ibrahim Multimedia Converter — نسخة مطوّرة من أدوات (GPL v3).\nويندوز: Ibra-MC-2.0.63.zip (المفضّل للتنزيل والنشر) أو IBMC-Setup-x64.exe · أندرويد: IBMC-Android.apk · آيفون (بدون توقيع): IBMC-iOS-unsigned.ipa",
-   "releasedAt": "2026-12-08T19:47:22Z",
-   "platforms": [
-    "android",
-    "ios",
-    "windows"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/icon.png",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-annotate.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-bleep.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-compress.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-edit.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-frame.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-metadata.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-qr.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-welcome1.png"
-   ],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "shots": [
-     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-annotate.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-bleep.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-compress.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-edit.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-frame.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-metadata.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-qr.png",
-     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-welcome1.png"
-    ],
-    "about": "IB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIbra MC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← Ibra MC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج",
-    "override": {
-     "name": "Ibra MC",
-     "description": "Ibra MC — Ibrahim Multimedia Converter: محوّل الفيديو والصوت والصور وPDF الشامل",
-     "icon": "icon.png"
-    },
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/"
-   },
-   "apks": [
-    {
-     "name": "IBMC-Android.apk",
-     "url": "https://github.com/ibrata2/ibra-mc/releases/download/v2.0.63/IBMC-Android.apk",
-     "size": 65249392,
-     "abi": "universal",
-     "id": 852025291
-    }
-   ],
-   "size": 65249392,
-   "package": "com.ibrata2.ibmc",
-   "versionCode": 63,
-   "versionName": "2.0.63",
-   "label": "Ibra MC",
-   "minSdk": 29,
-   "_apkIcon": "icons/ibra-mc.png",
-   "_apkId": 852025291
-  },
-  {
    "repo": "ibdm-pro",
    "kind": "android",
    "name": "IBRA DM",
@@ -1258,7 +1258,7 @@
    "about": "تطبيق ويندوز يفتح المواقع والتطبيقات المحجوبة (مثل تليكرام).\n\nالمميزات\n• ثلاث طرق اتصال\n• WARP مجاني: سيرفر Cloudflare المجاني، يتسجل تلقائياً بدون حساب\n• كسر الحجب بدون سيرفر: تقطيع TLS + DNS مشفّر ضد الحجب المعتمد على اسم الموقع\n• وضعين: بروكسي النظام (بدون صلاحيات) أو كل الجهاز (TUN، يحتاج مسؤول) — يشمل تليكرام وكل البرامج\n• توجيه ذكي: المواقع العراقية تروح مباشرة والباقي عبر السيرفر\n• حظر الإعلانات، DNS مشفّر (Cloudflare / Google / Quad9 / AdGuard)\n• فحص سرعة حقيقي لكل السيرفرات، ترتيب، اختيار الأسرع، حذف المعطلة\n• عرض IP والدولة بعد الاتصال، سرعة التنزيل والرفع، مؤقت\n• أيقونة بجانب الساعة، تشغيل مع الويندوز، اتصال تلقائي\n• عربي / English، ثيمات: ذهبي، أحمر، فاتح، حسب النظام\n• تحديث تلقائي من داخل التطبيق\n• روابط MTProto (tg://proxy) تنفتح مباشرة داخل تليكرام",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-17T05:56:19Z",
+   "pushedAt": "2026-12-17T13:11:24Z",
    "version": "v1.0.9",
    "releaseName": "IBRA VPN 1.0.9",
    "releaseNotes": "",
@@ -1701,14 +1701,14 @@
    "kind": "other",
    "name": "IBRA ZIP",
    "description": "برنامج ويندوز مجاني لفتح وضغط وتجزئة الملفات المضغوطة.",
-   "about": "برنامج ويندوز مجاني لفتح وضغط وتجزئة الملفات المضغوطة.\n\nالمميزات\n• فتح: ZIP وRAR (القديم وRAR5) و7z وTAR وGZ وBZ2 وXZ وZST وISO وCAB وMSI وWIM وأغلب ملفات التنصيب EXE.\n• ضغط: ZIP و7z وTAR وTAR.GZ وTAR.XZ وTAR.BZ2 وWIM. إنشاء RAR متوفر إذا WinRAR منصب بالجهاز، لأن الصيغة ملكه.\n• بارتات: تقسيم بأي حجم، فتح من أي بارت، تجزئة ودمج أي ملف.\n• حماية: AES-256 وإخفاء الأسماء بصيغة 7z. كلمات السر ما تنحفظ على القرص.\n• EXE: ملف يفك نفسه، وصانع ملف Setup يشغل برنامج بعد الفك.\n• تعديل داخل الأرشيف: إضافة، حذف، تسمية، معاينة نصوص وصور.\n• أدوات: تحويل الصيغ، فك مجموعة، بصمات، مولّد كلمات سر، فحص بحماية الويندوز.\n• ويندوز: قائمة الزر اليمين، ربط الامتدادات، سحب وإفلات، تحديث داخلي.\n\nالتطوير",
+   "about": "برنامج ويندوز مجاني لفتح وضغط وتجزئة الملفات المضغوطة.\n\nالمميزات\n• فتح: ZIP وRAR (القديم وRAR5) و7z وTAR وGZ وBZ2 وXZ وZST وISO وCAB وMSI وWIM وأغلب ملفات التنصيب EXE.\n• ضغط: ZIP و7z وTAR وTAR.GZ وTAR.XZ وTAR.BZ2 وWIM. إنشاء RAR متوفر إذا WinRAR منصب بالجهاز، لأن الصيغة ملكه.\n• بارتات: تقسيم بأي حجم، فتح من أي بارت، تجزئة ودمج أي ملف.\n• حماية: AES-256 وإخفاء الأسماء بصيغة 7z. كلمات السر ما تنحفظ على القرص.\n• EXE: ملف يفك نفسه، وصانع ملف Setup يشغل برنامج بعد الفك.\n• تعديل داخل الأرشيف: إضافة، حذف، تسمية، معاينة نصوص وصور.\n• حزم البرامج: ملف Setup واحد من برنامج أو أكثر منصّب بجهازك، ويا الرجستري والخدمات والاختصارات (src/repack.js + قالب التنصيب stub/).\n• أدوات: تحويل الصيغ، فك مجموعة، بصمات، مولّد كلمات سر، فحص بحماية الويندوز.\n• ويندوز: القائمة الرئيسية للزر اليمين بويندوز 11 (shell/: إضافة IExplorerCommand بحزمة MSIX غير موقّعة، تتسجل بموافقة المسؤول)، ربط الامتدادات، سحب وإفلات، تحديث داخلي.\n\nالتطوير",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-17T10:29:43Z",
-   "version": "v1.0.0",
-   "releaseName": "IBRA ZIP 1.0.0",
-   "releaseNotes": "IBRA ZIP 1.0.0 — أول إصدار\n\n• فتح ZIP وRAR و7z وTAR وGZ وXZ وISO وCAB وMSI وأغلب ملفات التنصيب EXE\n• ضغط ZIP و7z وTAR وTAR.GZ وTAR.XZ وTAR.BZ2 وWIM بست درجات قوة\n• تقسيم لبارتات بأي حجم، وفتحها من أي بارت، ودمجها\n• كلمة سر AES-256، مع إخفاء أسماء الملفات بصيغة 7z\n• ملف EXE يفك نفسه، وصانع ملف تنصيب Setup\n• تعديل داخل الملف المضغوط: إضافة وحذف وتسمية ومعاينة\n• تحويل الصيغ، فك مجموعة ملفات، بصمة الملف، مولّد كلمات سر، فحص فيروسات بحماية الويندوز\n• قائمة الزر اليمين بالويندوز، وسحب وإفلات\n• حل لمشكلة الأسماء العربية القديمة اللي تطلع رموز\n• سبع ستايلات، عربي وإنكليزي، وتحديث من داخل البرنامج\n\nإنشاء RAR يحتاج WinRAR منصب بالجهاز. فتح RAR ما يحتاج أي شي.\n\nالملف: IBRA-ZIP-Setup-1.0.0.exe — 105 MB — ويندوز 10/11 (64-bit)\n\nSHA-256: 5681ccce3a7b90655024a39915e85375bfb9768b636bee3c3c03673451b0a6c9\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
-   "releasedAt": "2026-12-17T10:29:44Z",
+   "pushedAt": "2026-12-17T17:13:52Z",
+   "version": "v1.2.0",
+   "releaseName": "IBRA ZIP 1.2.0",
+   "releaseNotes": "IBRA ZIP 1.2.0 — القائمة الرئيسية للزر اليمين\n\n• جديد بويندوز 11: IBRA ZIP يطلع بالقائمة الرئيسية للزر اليمين مباشرة، بدون «Show more options»\n• ضغط سريع إلى ZIP أو 7z باسم الملف، وضغط مع خيارات، وخيارات الفك تطلع بس على الملفات المضغوطة\n• تحديد عدة ملفات يضغطهم بملف واحد\n• أول تشغيل يسألك إذا تريد تضيفه، والويندوز يطلب موافقتك مرة وحدة. تكدر تشغله أو تطفيه من الإعدادات\n\nالملف: IBRA-ZIP-Setup-1.2.0.exe — 106 MB — ويندوز 10/11 (64-bit)\n\nSHA-256: 3e8849d7fc61e7eaaede56037521f83509899469c92c740b07538d5ed3c3bf57\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-12-17T12:48:31Z",
    "platforms": [
     "windows"
    ],
@@ -1727,7 +1727,7 @@
      "https://raw.githubusercontent.com/ibrata2/ibra-zip/main/docs/store/02-archive.jpg",
      "https://raw.githubusercontent.com/ibrata2/ibra-zip/main/build/icon.png"
     ],
-    "about": "برنامج ويندوز مجاني لفتح وضغط وتجزئة الملفات المضغوطة.\n\nالمميزات\n• فتح: ZIP وRAR (القديم وRAR5) و7z وTAR وGZ وBZ2 وXZ وZST وISO وCAB وMSI وWIM وأغلب ملفات التنصيب EXE.\n• ضغط: ZIP و7z وTAR وTAR.GZ وTAR.XZ وTAR.BZ2 وWIM. إنشاء RAR متوفر إذا WinRAR منصب بالجهاز، لأن الصيغة ملكه.\n• بارتات: تقسيم بأي حجم، فتح من أي بارت، تجزئة ودمج أي ملف.\n• حماية: AES-256 وإخفاء الأسماء بصيغة 7z. كلمات السر ما تنحفظ على القرص.\n• EXE: ملف يفك نفسه، وصانع ملف Setup يشغل برنامج بعد الفك.\n• تعديل داخل الأرشيف: إضافة، حذف، تسمية، معاينة نصوص وصور.\n• أدوات: تحويل الصيغ، فك مجموعة، بصمات، مولّد كلمات سر، فحص بحماية الويندوز.\n• ويندوز: قائمة الزر اليمين، ربط الامتدادات، سحب وإفلات، تحديث داخلي.\n\nالتطوير",
+    "about": "برنامج ويندوز مجاني لفتح وضغط وتجزئة الملفات المضغوطة.\n\nالمميزات\n• فتح: ZIP وRAR (القديم وRAR5) و7z وTAR وGZ وBZ2 وXZ وZST وISO وCAB وMSI وWIM وأغلب ملفات التنصيب EXE.\n• ضغط: ZIP و7z وTAR وTAR.GZ وTAR.XZ وTAR.BZ2 وWIM. إنشاء RAR متوفر إذا WinRAR منصب بالجهاز، لأن الصيغة ملكه.\n• بارتات: تقسيم بأي حجم، فتح من أي بارت، تجزئة ودمج أي ملف.\n• حماية: AES-256 وإخفاء الأسماء بصيغة 7z. كلمات السر ما تنحفظ على القرص.\n• EXE: ملف يفك نفسه، وصانع ملف Setup يشغل برنامج بعد الفك.\n• تعديل داخل الأرشيف: إضافة، حذف، تسمية، معاينة نصوص وصور.\n• حزم البرامج: ملف Setup واحد من برنامج أو أكثر منصّب بجهازك، ويا الرجستري والخدمات والاختصارات (src/repack.js + قالب التنصيب stub/).\n• أدوات: تحويل الصيغ، فك مجموعة، بصمات، مولّد كلمات سر، فحص بحماية الويندوز.\n• ويندوز: القائمة الرئيسية للزر اليمين بويندوز 11 (shell/: إضافة IExplorerCommand بحزمة MSIX غير موقّعة، تتسجل بموافقة المسؤول)، ربط الامتدادات، سحب وإفلات، تحديث داخلي.\n\nالتطوير",
     "override": {},
     "raw": "https://raw.githubusercontent.com/ibrata2/ibra-zip/main/"
    }
@@ -1828,7 +1828,7 @@
    "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-17T11:00:35Z",
+   "pushedAt": "2026-12-17T17:14:53Z",
    "version": "v1.0.8",
    "releaseName": "IBRA PROGRAM v1.0.8",
    "releaseNotes": "IBRA PROGRAM v1.0.8\nمتجر برامج IBRA PROGRAM للويندوز — كل البرامج بمكان واحد، تثبيت وتحديث تلقائي.\nحمّل IBRA-PROGRAM-Setup-1.0.8.exe وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -1884,7 +1884,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-17T09:46:14Z",
+   "pushedAt": "2026-12-17T16:32:04Z",
    "version": "v1.0.2",
    "releaseName": "IBRA IPHONE v1.0.2",
    "releaseNotes": "IBRA IPHONE v1.0.2\nمتجر تطبيقات IBRA PROGRAM للآيفون — كل التطبيقات بمكان واحد، تحميل وتوقيع بتطبيق التوقيع، وتنبيه بالتحديثات.\nوقّع الملف بتطبيق التوقيع مالتك وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
