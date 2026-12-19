@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-19T06:27:35+00:00",
+ "generatedAt": "2026-12-19T13:22:28+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,7 +12,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل تطبيقاتي. أي تطبيق تنزل له نسخة أندرويد جديدة يظهر بالمتجر لحاله، والبرامج اللي نسخها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف التطبيق نفسه، ومعاها الشرح وصور التطبيق.\n• من تنزل نسخة جديدة، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-19T00:39:54Z",
+   "pushedAt": "2026-12-19T06:27:36Z",
    "version": "v1.0.6",
    "releaseName": "IBRA ANDROID v1.0.6",
    "releaseNotes": "IBRA ANDROID v1.0.6\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -52,6 +52,112 @@
    "minSdk": 21,
    "_apkIcon": "icons/ibra-android.png",
    "_apkId": 871500164
+  },
+  {
+   "repo": "ibra-booking",
+   "kind": "android",
+   "name": "IBRA BOOKING",
+   "description": "مدير حجوزات ومواعيد شخصي لمن يعمل بشكل فردي في الفواتح ومجالس العزاء والمواليد والأفراح والمجالس الدينية.",
+   "about": "مدير حجوزات ومواعيد شخصي لمن يعمل بشكل فردي في الفواتح ومجالس العزاء والمواليد والأفراح والمجالس الدينية.\nيعمل بالكامل دون إنترنت، بواجهة زجاجية عصرية، عربي افتراضياً مع دعم كامل للإنكليزية.\n\nAndroid • iOS — Flutter / Dart — SQLite — Riverpod — Clean Architecture — Material 3\n\nثلاث نسخ من نفس المشروع\n\nنسخة المركز: موظفون بألوان وساعات دوام واستراحات وأيام عطل، خدمات بمدة وسعر ومن يقدمها، اختيار الخدمة يضبط المدة والسعر، عرض الأوقات الفارغة للموظف، تعارض لكل موظف وحده مع تحذير خارج الدوام، تقويم يومي بعمود لكل موظف مع السحب بين الموظفين، فلتر موظف في الرئيسية والتقويم، إيرادات كل موظف، تذكير افتراضي قبل 15 دقيقة، واختيار موظف لتنبيهات الجهاز. معرّفها com.ibraprogram.ibra_center وأيقونتها assets/icon/source_center.png (تستخدم أيقونة العامة إن لم توجد). تعمل على جهاز واحد للمركز (الاستقبال)؛ المزامنة بين أجهزة الموظفين تحتاج خادماً.\n\nواجهة المركز (مثل Setmore): التقويم هو الشاشة الرئيسية بعرض 3 أيام (أو يوم / أسبوع / عمود لكل موظف). نقرة على خانة تحدد ساعة، ومقبضان أعلى وأسفل التحديد لتعديل البداية والنهاية، وضغطة مطوّلة ثم سحب لتحديد عدة ساعات. بعدها تختار «خدمة» (الخدمة ← الزبون أو زبون جديد ← شاشة الموعد: الكلفة، المدة، التاريخ، التكرار، الملاحظات، الحالة، الموظف) أو «حدث» لحجز وقت بلا زبون. بعد الحجز تنفتح رسالة تأكيد جاهزة للزبون على واتساب أو SMS (اليوم والساعة، الحضور قبل 15 دقيقة، عنوان ورابط موقع المركز)، ومن تفاصيل الحجز زر «إرسال تذكير». النصوص والعنوان من «المزيد ← معلومات المركز والرسائل». للخدمات صور اختيارية.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-19T08:12:00Z",
+   "version": "v1.1.9",
+   "releaseName": "IBRA BOOKING v1.1.9 — حجوزات IBRA + الحجوزات IBRA",
+   "releaseNotes": "ثلاث نسخ من التطبيق\n\n🌙 حجوزات IBRA — IBRA-BOOKING-*\nللعاملين في الفواتح ومجالس العزاء والمواليد والأفراح والمجالس الدينية.\n\n💇 مواعيد المركز IBRA — IBRA-Center-*\nلمراكز التجميل والعيادات والصالونات (مثل Setmore): موظفون بساعات دوام، خدمات بمدد وأسعار، أوقات فارغة تلقائية، تقويم بعمود لكل موظف، وتذكير قبل 15 دقيقة.\n\n💼 الحجوزات IBRA — IBRA-Bookings-General-*\nنسخة عامة لأي شخص لديه عمل ومواعيد (عملاء، اجتماعات، زيارات، جلسات). تُثبَّت بجانب النسخ الأخرى.\n\nلكل نسخة:\n• أندرويد: android-universal.apk لكل الأجهزة، أو arm64 للأجهزة الحديثة بحجم أصغر.\n• Google Play: android.aab.\n• آيفون: ios-unsigned.ipa (يحتاج توقيع عبر Sideloadly / AltStore أو حساب مطور)، و ios-xcode-project.zip.\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-12-19T08:12:00Z",
+   "platforms": [
+    "android",
+    "ios"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-booking.png?v=905041095",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-booking/main/assets/images/logo.png"
+   ],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-booking/main/apps/rawsam/assets/images/logo.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-booking/main/assets/images/logo.png"
+    ],
+    "about": "مدير حجوزات ومواعيد شخصي لمن يعمل بشكل فردي في الفواتح ومجالس العزاء والمواليد والأفراح والمجالس الدينية.\nيعمل بالكامل دون إنترنت، بواجهة زجاجية عصرية، عربي افتراضياً مع دعم كامل للإنكليزية.\n\nAndroid • iOS — Flutter / Dart — SQLite — Riverpod — Clean Architecture — Material 3\n\nثلاث نسخ من نفس المشروع\n\nنسخة المركز: موظفون بألوان وساعات دوام واستراحات وأيام عطل، خدمات بمدة وسعر ومن يقدمها، اختيار الخدمة يضبط المدة والسعر، عرض الأوقات الفارغة للموظف، تعارض لكل موظف وحده مع تحذير خارج الدوام، تقويم يومي بعمود لكل موظف مع السحب بين الموظفين، فلتر موظف في الرئيسية والتقويم، إيرادات كل موظف، تذكير افتراضي قبل 15 دقيقة، واختيار موظف لتنبيهات الجهاز. معرّفها com.ibraprogram.ibra_center وأيقونتها assets/icon/source_center.png (تستخدم أيقونة العامة إن لم توجد). تعمل على جهاز واحد للمركز (الاستقبال)؛ المزامنة بين أجهزة الموظفين تحتاج خادماً.\n\nواجهة المركز (مثل Setmore): التقويم هو الشاشة الرئيسية بعرض 3 أيام (أو يوم / أسبوع / عمود لكل موظف). نقرة على خانة تحدد ساعة، ومقبضان أعلى وأسفل التحديد لتعديل البداية والنهاية، وضغطة مطوّلة ثم سحب لتحديد عدة ساعات. بعدها تختار «خدمة» (الخدمة ← الزبون أو زبون جديد ← شاشة الموعد: الكلفة، المدة، التاريخ، التكرار، الملاحظات، الحالة، الموظف) أو «حدث» لحجز وقت بلا زبون. بعد الحجز تنفتح رسالة تأكيد جاهزة للزبون على واتساب أو SMS (اليوم والساعة، الحضور قبل 15 دقيقة، عنوان ورابط موقع المركز)، ومن تفاصيل الحجز زر «إرسال تذكير». النصوص والعنوان من «المزيد ← معلومات المركز والرسائل». للخدمات صور اختيارية.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-booking/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-BOOKING-1.1.9-android-arm32.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.9/IBRA-BOOKING-1.1.9-android-arm32.apk",
+     "size": 29691464,
+     "abi": "universal",
+     "id": 905041095
+    },
+    {
+     "name": "IBRA-BOOKING-1.1.9-android-universal.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.9/IBRA-BOOKING-1.1.9-android-universal.apk",
+     "size": 83269687,
+     "abi": "universal",
+     "id": 905041105
+    },
+    {
+     "name": "IBRA-Bookings-General-1.1.9-android-arm32.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.9/IBRA-Bookings-General-1.1.9-android-arm32.apk",
+     "size": 29766724,
+     "abi": "universal",
+     "id": 905041089
+    },
+    {
+     "name": "IBRA-Bookings-General-1.1.9-android-universal.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.9/IBRA-Bookings-General-1.1.9-android-universal.apk",
+     "size": 83410483,
+     "abi": "universal",
+     "id": 905041084
+    },
+    {
+     "name": "IBRA-Center-1.1.9-android-arm32.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.9/IBRA-Center-1.1.9-android-arm32.apk",
+     "size": 31507484,
+     "abi": "universal",
+     "id": 905041086
+    },
+    {
+     "name": "IBRA-Center-1.1.9-android-universal.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.9/IBRA-Center-1.1.9-android-universal.apk",
+     "size": 88231435,
+     "abi": "universal",
+     "id": 905041077
+    },
+    {
+     "name": "IBRA-BOOKING-1.1.9-android-arm64.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.9/IBRA-BOOKING-1.1.9-android-arm64.apk",
+     "size": 33362902,
+     "abi": "arm64-v8a",
+     "id": 905041091
+    },
+    {
+     "name": "IBRA-Bookings-General-1.1.9-android-arm64.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.9/IBRA-Bookings-General-1.1.9-android-arm64.apk",
+     "size": 33438162,
+     "abi": "arm64-v8a",
+     "id": 905041099
+    },
+    {
+     "name": "IBRA-Center-1.1.9-android-arm64.apk",
+     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.9/IBRA-Center-1.1.9-android-arm64.apk",
+     "size": 34949550,
+     "abi": "arm64-v8a",
+     "id": 905041079
+    }
+   ],
+   "size": 29691464,
+   "package": "com.ibraprogram.ibra_booking",
+   "versionCode": 1011,
+   "versionName": "1.1.9",
+   "label": "IBRA BOOKING",
+   "minSdk": 24,
+   "_apkIcon": "icons/ibra-booking.png",
+   "_apkId": 905041095
   },
   {
    "repo": "ibra-mc",
@@ -1258,7 +1364,7 @@
    "about": "تطبيق ويندوز يفتح المواقع والتطبيقات المحجوبة (مثل تليكرام).\n\nالمميزات\n• ثلاث طرق اتصال\n• WARP مجاني: سيرفر Cloudflare المجاني، يتسجل تلقائياً بدون حساب\n• كسر الحجب بدون سيرفر: تقطيع TLS + DNS مشفّر ضد الحجب المعتمد على اسم الموقع\n• وضعين: بروكسي النظام (بدون صلاحيات) أو كل الجهاز (TUN، يحتاج مسؤول) — يشمل تليكرام وكل البرامج\n• توجيه ذكي: المواقع العراقية تروح مباشرة والباقي عبر السيرفر\n• حظر الإعلانات، DNS مشفّر (Cloudflare / Google / Quad9 / AdGuard)\n• فحص سرعة حقيقي لكل السيرفرات، ترتيب، اختيار الأسرع، حذف المعطلة\n• عرض IP والدولة بعد الاتصال، سرعة التنزيل والرفع، مؤقت\n• أيقونة بجانب الساعة، تشغيل مع الويندوز، اتصال تلقائي\n• عربي / English، ثيمات: ذهبي، أحمر، فاتح، حسب النظام\n• تحديث تلقائي من داخل التطبيق\n• روابط MTProto (tg://proxy) تنفتح مباشرة داخل تليكرام",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-19T05:17:37Z",
+   "pushedAt": "2026-12-19T12:15:57Z",
    "version": "v1.0.9",
    "releaseName": "IBRA VPN 1.0.9",
    "releaseNotes": "",
@@ -1370,112 +1476,6 @@
    "minSdk": 24,
    "_apkIcon": "icons/ibra-castle-ar.png",
    "_apkId": 782276272
-  },
-  {
-   "repo": "ibra-booking",
-   "kind": "android",
-   "name": "IBRA BOOKING",
-   "description": "مدير حجوزات ومواعيد شخصي لمن يعمل بشكل فردي في الفواتح ومجالس العزاء والمواليد والأفراح والمجالس الدينية.",
-   "about": "مدير حجوزات ومواعيد شخصي لمن يعمل بشكل فردي في الفواتح ومجالس العزاء والمواليد والأفراح والمجالس الدينية.\nيعمل بالكامل دون إنترنت، بواجهة زجاجية عصرية، عربي افتراضياً مع دعم كامل للإنكليزية.\n\nAndroid • iOS — Flutter / Dart — SQLite — Riverpod — Clean Architecture — Material 3\n\nثلاث نسخ من نفس المشروع\n\nنسخة المركز: موظفون بألوان وساعات دوام واستراحات وأيام عطل، خدمات بمدة وسعر ومن يقدمها، اختيار الخدمة يضبط المدة والسعر، عرض الأوقات الفارغة للموظف، تعارض لكل موظف وحده مع تحذير خارج الدوام، تقويم يومي بعمود لكل موظف مع السحب بين الموظفين، فلتر موظف في الرئيسية والتقويم، إيرادات كل موظف، تذكير افتراضي قبل 15 دقيقة، واختيار موظف لتنبيهات الجهاز. معرّفها com.ibraprogram.ibra_center وأيقونتها assets/icon/source_center.png (تستخدم أيقونة العامة إن لم توجد). تعمل على جهاز واحد للمركز (الاستقبال)؛ المزامنة بين أجهزة الموظفين تحتاج خادماً.\n\nواجهة المركز (مثل Setmore): التقويم هو الشاشة الرئيسية بعرض 3 أيام (أو يوم / أسبوع / عمود لكل موظف). نقرة على خانة تحدد ساعة، ومقبضان أعلى وأسفل التحديد لتعديل البداية والنهاية، وضغطة مطوّلة ثم سحب لتحديد عدة ساعات. بعدها تختار «خدمة» (الخدمة ← الزبون أو زبون جديد ← شاشة الموعد: الكلفة، المدة، التاريخ، التكرار، الملاحظات، الحالة، الموظف) أو «حدث» لحجز وقت بلا زبون. بعد الحجز تنفتح رسالة تأكيد جاهزة للزبون على واتساب أو SMS (اليوم والساعة، الحضور قبل 15 دقيقة، عنوان ورابط موقع المركز)، ومن تفاصيل الحجز زر «إرسال تذكير». النصوص والعنوان من «المزيد ← معلومات المركز والرسائل». للخدمات صور اختيارية.",
-   "category": "",
-   "homepage": "",
-   "pushedAt": "2026-12-17T05:20:00Z",
-   "version": "v1.1.8",
-   "releaseName": "IBRA BOOKING v1.1.8 — حجوزات IBRA + الحجوزات IBRA",
-   "releaseNotes": "ثلاث نسخ من التطبيق\n\n🌙 حجوزات IBRA — IBRA-BOOKING-*\nللعاملين في الفواتح ومجالس العزاء والمواليد والأفراح والمجالس الدينية.\n\n💇 مواعيد المركز IBRA — IBRA-Center-*\nلمراكز التجميل والعيادات والصالونات (مثل Setmore): موظفون بساعات دوام، خدمات بمدد وأسعار، أوقات فارغة تلقائية، تقويم بعمود لكل موظف، وتذكير قبل 15 دقيقة.\n\n💼 الحجوزات IBRA — IBRA-Bookings-General-*\nنسخة عامة لأي شخص لديه عمل ومواعيد (عملاء، اجتماعات، زيارات، جلسات). تُثبَّت بجانب النسخ الأخرى.\n\nلكل نسخة:\n• أندرويد: android-universal.apk لكل الأجهزة، أو arm64 للأجهزة الحديثة بحجم أصغر.\n• Google Play: android.aab.\n• آيفون: ios-unsigned.ipa (يحتاج توقيع عبر Sideloadly / AltStore أو حساب مطور)، و ios-xcode-project.zip.\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
-   "releasedAt": "2026-11-21T10:56:18Z",
-   "platforms": [
-    "android",
-    "ios"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-booking.png?v=894188623",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ibrata2/ibra-booking/main/assets/images/logo.png"
-   ],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-booking/main/apps/rawsam/assets/images/logo.png",
-    "shots": [
-     "https://raw.githubusercontent.com/ibrata2/ibra-booking/main/assets/images/logo.png"
-    ],
-    "about": "مدير حجوزات ومواعيد شخصي لمن يعمل بشكل فردي في الفواتح ومجالس العزاء والمواليد والأفراح والمجالس الدينية.\nيعمل بالكامل دون إنترنت، بواجهة زجاجية عصرية، عربي افتراضياً مع دعم كامل للإنكليزية.\n\nAndroid • iOS — Flutter / Dart — SQLite — Riverpod — Clean Architecture — Material 3\n\nثلاث نسخ من نفس المشروع\n\nنسخة المركز: موظفون بألوان وساعات دوام واستراحات وأيام عطل، خدمات بمدة وسعر ومن يقدمها، اختيار الخدمة يضبط المدة والسعر، عرض الأوقات الفارغة للموظف، تعارض لكل موظف وحده مع تحذير خارج الدوام، تقويم يومي بعمود لكل موظف مع السحب بين الموظفين، فلتر موظف في الرئيسية والتقويم، إيرادات كل موظف، تذكير افتراضي قبل 15 دقيقة، واختيار موظف لتنبيهات الجهاز. معرّفها com.ibraprogram.ibra_center وأيقونتها assets/icon/source_center.png (تستخدم أيقونة العامة إن لم توجد). تعمل على جهاز واحد للمركز (الاستقبال)؛ المزامنة بين أجهزة الموظفين تحتاج خادماً.\n\nواجهة المركز (مثل Setmore): التقويم هو الشاشة الرئيسية بعرض 3 أيام (أو يوم / أسبوع / عمود لكل موظف). نقرة على خانة تحدد ساعة، ومقبضان أعلى وأسفل التحديد لتعديل البداية والنهاية، وضغطة مطوّلة ثم سحب لتحديد عدة ساعات. بعدها تختار «خدمة» (الخدمة ← الزبون أو زبون جديد ← شاشة الموعد: الكلفة، المدة، التاريخ، التكرار، الملاحظات، الحالة، الموظف) أو «حدث» لحجز وقت بلا زبون. بعد الحجز تنفتح رسالة تأكيد جاهزة للزبون على واتساب أو SMS (اليوم والساعة، الحضور قبل 15 دقيقة، عنوان ورابط موقع المركز)، ومن تفاصيل الحجز زر «إرسال تذكير». النصوص والعنوان من «المزيد ← معلومات المركز والرسائل». للخدمات صور اختيارية.",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-booking/main/"
-   },
-   "apks": [
-    {
-     "name": "IBRA-BOOKING-1.1.8-android-arm32.apk",
-     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-BOOKING-1.1.8-android-arm32.apk",
-     "size": 29691820,
-     "abi": "universal",
-     "id": 894188623
-    },
-    {
-     "name": "IBRA-BOOKING-1.1.8-android-universal.apk",
-     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-BOOKING-1.1.8-android-universal.apk",
-     "size": 83270039,
-     "abi": "universal",
-     "id": 894188635
-    },
-    {
-     "name": "IBRA-Bookings-General-1.1.8-android-arm32.apk",
-     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-Bookings-General-1.1.8-android-arm32.apk",
-     "size": 29767080,
-     "abi": "universal",
-     "id": 894188628
-    },
-    {
-     "name": "IBRA-Bookings-General-1.1.8-android-universal.apk",
-     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-Bookings-General-1.1.8-android-universal.apk",
-     "size": 83345303,
-     "abi": "universal",
-     "id": 894188618
-    },
-    {
-     "name": "IBRA-Center-1.1.8-android-arm32.apk",
-     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-Center-1.1.8-android-arm32.apk",
-     "size": 31507840,
-     "abi": "universal",
-     "id": 894188627
-    },
-    {
-     "name": "IBRA-Center-1.1.8-android-universal.apk",
-     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-Center-1.1.8-android-universal.apk",
-     "size": 88231791,
-     "abi": "universal",
-     "id": 894188637
-    },
-    {
-     "name": "IBRA-BOOKING-1.1.8-android-arm64.apk",
-     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-BOOKING-1.1.8-android-arm64.apk",
-     "size": 33363258,
-     "abi": "arm64-v8a",
-     "id": 894188620
-    },
-    {
-     "name": "IBRA-Bookings-General-1.1.8-android-arm64.apk",
-     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-Bookings-General-1.1.8-android-arm64.apk",
-     "size": 33438518,
-     "abi": "arm64-v8a",
-     "id": 894188631
-    },
-    {
-     "name": "IBRA-Center-1.1.8-android-arm64.apk",
-     "url": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.8/IBRA-Center-1.1.8-android-arm64.apk",
-     "size": 34949906,
-     "abi": "arm64-v8a",
-     "id": 894188630
-    }
-   ],
-   "size": 29691820,
-   "package": "com.ibraprogram.ibra_booking",
-   "versionCode": 1010,
-   "versionName": "1.1.8",
-   "label": "IBRA BOOKING",
-   "minSdk": 24,
-   "_apkIcon": "icons/ibra-booking.png",
-   "_apkId": 894188623
   },
   {
    "repo": "ibra-player-kha",
@@ -1704,11 +1704,11 @@
    "about": "برنامج ويندوز مجاني لنسخ ونقل الملفات من قائمة كلك يمين.\n\nالملفات\n• src/ البرنامج (C#، ‏.NET Framework 4.8، ‏WPF بالكود). Engine.cs محرك النسخ، Agent.cs الاختصار، Shell.cs الربط بالويندوز\n• shell/ زر القائمة (IExplorerCommand) وحزمة MSIX غير موقّعة تتسجل بموافقة المسؤول\n• tests/ اختبارات المحرك، scripts/explorer-test.ps1 تجربة الزر بمستكشف ويندوز الحقيقي\n\nنشر إصدار جديد\nغيّر Version بملف IbraFiles.csproj، اكتب releases/notes/.md، وارفع على main. البناء والتجربة والنشر تلقائي.",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-17T18:25:46Z",
-   "version": "v1.0.0",
-   "releaseName": "IBRA FILES 1.0.0",
-   "releaseNotes": "IBRA FILES 1.0.0 — أول إصدار\n\n• زر «لصق بواسطة IBRA FILES» بكلك يمين، وبويندوز 11 يطلع بالقائمة الأولى مباشرة\n• الزر يطلع فقط من تكون ناسخ ملفات\n• اختصار Ctrl+Shift+V داخل مستكشف الملفات وسطح المكتب\n• كوبي وقص: ينسخ أو ينقل حسب اللي سويته\n• نافذة بيها السرعة والوقت الباقي، مع إيقاف مؤقت وإكمال وإلغاء\n• إذا الملف موجود: استبدال، تخطي، الاحتفاظ بالاثنين، أو تسمية، وتكدر تطبقها على الكل\n• يعرضلك الملفين جنب بعض بالصورة والحجم والتاريخ\n• الملف القديم ما ينمسح إلا بعد ما تكتمل النسخة الجديدة\n• خيار التأكد من النسخة بعد النسخ\n• ينبهك قبل ما يبدي إذا المساحة ما تكفي\n• عربي وإنكليزي، داكن وفاتح\n\nالملف: IBRA-FILES-Setup-1.0.0.exe — 562 KB — ويندوز 10/11 (64-bit)\n\nSHA-256: 4d3b82a12a917552e0b87960f29946c77f3df7d766bae1d903c9f542665c90b2\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
-   "releasedAt": "2026-12-17T18:25:47Z",
+   "pushedAt": "2026-12-19T10:47:57Z",
+   "version": "v1.0.2",
+   "releaseName": "IBRA FILES 1.0.2",
+   "releaseNotes": "IBRA FILES 1.0.2\n\n• إصلاح: زر «لصق بواسطة IBRA FILES» كان يطلع مرتين بقائمة «إظهار خيارات إضافية». هسه يطلع مرة وحدة\n\nالملف: IBRA-FILES-Setup-1.0.2.exe — 562 KB — ويندوز 10/11 (64-bit)\n\nSHA-256: 386b51bc132e6f11752e3cce495adc8781ffdb03d576f8a59e9d28c787a11d75\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
+   "releasedAt": "2026-12-19T10:47:58Z",
    "platforms": [
     "windows"
    ],
@@ -1864,7 +1864,7 @@
    "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-19T06:21:39Z",
+   "pushedAt": "2026-12-19T13:18:57Z",
    "version": "v1.0.8",
    "releaseName": "IBRA PROGRAM v1.0.8",
    "releaseNotes": "IBRA PROGRAM v1.0.8\nمتجر برامج IBRA PROGRAM للويندوز — كل البرامج بمكان واحد، تثبيت وتحديث تلقائي.\nحمّل IBRA-PROGRAM-Setup-1.0.8.exe وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -1920,7 +1920,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-19T02:07:56Z",
+   "pushedAt": "2026-12-19T07:52:55Z",
    "version": "v1.0.2",
    "releaseName": "IBRA IPHONE v1.0.2",
    "releaseNotes": "IBRA IPHONE v1.0.2\nمتجر تطبيقات IBRA PROGRAM للآيفون — كل التطبيقات بمكان واحد، تحميل وتوقيع بتطبيق التوقيع، وتنبيه بالتحديثات.\nوقّع الملف بتطبيق التوقيع مالتك وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
