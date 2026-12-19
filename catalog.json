@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-19T13:22:28+00:00",
+ "generatedAt": "2026-12-19T18:33:57+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,7 +12,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل تطبيقاتي. أي تطبيق تنزل له نسخة أندرويد جديدة يظهر بالمتجر لحاله، والبرامج اللي نسخها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف التطبيق نفسه، ومعاها الشرح وصور التطبيق.\n• من تنزل نسخة جديدة، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-19T06:27:36Z",
+   "pushedAt": "2026-12-19T13:22:29Z",
    "version": "v1.0.6",
    "releaseName": "IBRA ANDROID v1.0.6",
    "releaseNotes": "IBRA ANDROID v1.0.6\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -52,6 +52,75 @@
    "minSdk": 21,
    "_apkIcon": "icons/ibra-android.png",
    "_apkId": 871500164
+  },
+  {
+   "repo": "ibdm-pro",
+   "kind": "android",
+   "name": "IBRA DM",
+   "description": "مدير تحميل لـ Windows يحمّل كل أنواع الملفات: برامج، ملفات مضغوطة، مستندات، صور، صوت وفيديو — بسرعة على عدة اتصالات.",
+   "about": "مدير تحميل لـ Windows يحمّل كل أنواع الملفات: برامج، ملفات مضغوطة، مستندات، صور، صوت وفيديو — بسرعة على عدة اتصالات.\n\nبرمجة و تطوير ابراهيم الخزرجي\n\nالتحميل\nآخر إصدار: IBRA-Download-Manager-Setup.exe\n(إذا طلع تحذير Windows: More info ← Run anyway)\n\nالمميزات\n• يحمّل أي ملف: برامج (exe، msi، apk)، ملفات مضغوطة (zip، rar، 7z)، مستندات (pdf، docx…)، صور، صوت، فيديو، ISO — من أي رابط.\n• التقاط التحميلات من أي موقع: إضافة للمتصفح (Chrome / Edge) توقف تحميل المتصفح وترسل الملف للبرنامج.\n• نافذة «معلومات الملف» قبل التحميل: الاسم، الحجم، النوع، هل يدعم التحميل المجزأ، والمساحة المتوفرة — وتختار وين ينحفظ.\n• تحميل سريع بعدة اتصالات (حتى 32 اتصال لكل ملف) مع إيقاف واستئناف حتى بعد إطفاء الجهاز.\n• صوت فقط: MP3 أو M4A بالجودة الأصلية.\n• مجلد خاص للبرنامج التنزيلات\\IBRA Download Manager وبداخله مجلد لكل نوع: Video، Audio، Compressed، Programs، Documents، Images، Torrent، Other — وتقدر تغيّر الأنواع والمجلدات.\n• تتحكم بالملفات التي يلتقطها: قائمة الامتدادات، الحد الأدنى للحجم، ومواقع يتركها للمتصفح.\n• زر «تحميل هذا الفيديو» يظهر فوق أي فيديو بالصفحة، وقائمة زر يمين «تحميل بواسطة IBRA Download Manager».\n• حد أقصى للسرعة، عدد التحميلات بنفس الوقت، تشغيل مع Windows، إشعار عند الاكتمال.\n\nالبناء\nكل دفع (push) لـ main يشغّل اختبارات المحرك الحقيقية ثم يبني البرنامج والمثبّت وينشر إصدار جديد تلقائياً.\n• src/IbdmPro.Core — محرك التحميل (يُختبر على Linux بـ tests/run.sh)\n• src/IbdmPro.App — واجهة Windows (WPF، عربي من اليمين لليسار)\n• extension — إضافة المتصفح\n• installer — مثبّت Inno Setup بالعربي",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-19T17:45:56Z",
+   "version": "v1.0.120",
+   "releaseName": "IBRA Download Manager 1.0.120",
+   "releaseNotes": "IBRA Download Manager 1.0.120\nمدير تحميل — برمجة و تطوير ابراهيم الخزرجي\n\nالتثبيت: حمّل IBRA-Download-Manager-1.0.120.zip، فكّه وشغّل ملف التثبيت اللي بداخله (وبيه ملف تعليمات التثبيت). أو حمّل ملف التثبيت مباشرة IBRA-Download-Manager-Setup-1.0.120.exe. إذا طلع تحذير Windows: More info ← Run anyway.\n\nإضافة المتصفح: موجودة داخل البرنامج (زر «الإضافة» بالأعلى يشرح الخطوات)، أو حمّل IBRA-Download-Manager-Extension.zip وفكّه ثم من chrome://extensions فعّل Developer mode ← Load unpacked.\nبعد كل تحديث اضغط ⟳ على بطاقة الإضافة.\n\nأندرويد: حمّل IBRA-Download-Manager-Android-arm64.apk (أغلب الهواتف)، أو ‑armv7.apk للهواتف القديمة، وثبّته.\nشاشة السيارة (أندرويد): IBRA-Download-Manager-Android-Car-arm64.apk، أو ‑Car-armv7.apk للشاشات القديمة — واجهة عرضية تناسب شاشة السيارة، وتتنصب ويا تطبيق الموبايل.\nماك: IBRA-Download-Manager-1.0.120-mac-arm64.dmg لأجهزة Apple (M1، M2، M3، M4…)، أو ‑mac-x64.dmg لأجهزة Intel. افتحه واسحب البرنامج على Applications، وأول مرة: إعدادات النظام ← الخصوصية والأمان ← «فتح على أي حال». إضافة Safari تنزل ويا البرنامج.\nآيفون: IBRA-Download-Manager-iPhone-unsigned.ipa غير موقّع — وقّعه وثبّته بأداة مثل Sideloadly أو AltStore.",
+   "releasedAt": "2026-12-19T17:45:56Z",
+   "platforms": [
+    "android",
+    "ios",
+    "mac",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibdm-pro.png?v=907027964",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibdm-pro/main/mobile/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [],
+    "about": "مدير تحميل لـ Windows يحمّل كل أنواع الملفات: برامج، ملفات مضغوطة، مستندات، صور، صوت وفيديو — بسرعة على عدة اتصالات.\n\nبرمجة و تطوير ابراهيم الخزرجي\n\nالتحميل\nآخر إصدار: IBRA-Download-Manager-Setup.exe\n(إذا طلع تحذير Windows: More info ← Run anyway)\n\nالمميزات\n• يحمّل أي ملف: برامج (exe، msi، apk)، ملفات مضغوطة (zip، rar، 7z)، مستندات (pdf، docx…)، صور، صوت، فيديو، ISO — من أي رابط.\n• التقاط التحميلات من أي موقع: إضافة للمتصفح (Chrome / Edge) توقف تحميل المتصفح وترسل الملف للبرنامج.\n• نافذة «معلومات الملف» قبل التحميل: الاسم، الحجم، النوع، هل يدعم التحميل المجزأ، والمساحة المتوفرة — وتختار وين ينحفظ.\n• تحميل سريع بعدة اتصالات (حتى 32 اتصال لكل ملف) مع إيقاف واستئناف حتى بعد إطفاء الجهاز.\n• صوت فقط: MP3 أو M4A بالجودة الأصلية.\n• مجلد خاص للبرنامج التنزيلات\\IBRA Download Manager وبداخله مجلد لكل نوع: Video، Audio، Compressed، Programs، Documents، Images، Torrent، Other — وتقدر تغيّر الأنواع والمجلدات.\n• تتحكم بالملفات التي يلتقطها: قائمة الامتدادات، الحد الأدنى للحجم، ومواقع يتركها للمتصفح.\n• زر «تحميل هذا الفيديو» يظهر فوق أي فيديو بالصفحة، وقائمة زر يمين «تحميل بواسطة IBRA Download Manager».\n• حد أقصى للسرعة، عدد التحميلات بنفس الوقت، تشغيل مع Windows، إشعار عند الاكتمال.\n\nالبناء\nكل دفع (push) لـ main يشغّل اختبارات المحرك الحقيقية ثم يبني البرنامج والمثبّت وينشر إصدار جديد تلقائياً.\n• src/IbdmPro.Core — محرك التحميل (يُختبر على Linux بـ tests/run.sh)\n• src/IbdmPro.App — واجهة Windows (WPF، عربي من اليمين لليسار)\n• extension — إضافة المتصفح\n• installer — مثبّت Inno Setup بالعربي",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibdm-pro/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-Download-Manager-Android-arm64.apk",
+     "url": "https://github.com/ibrata2/ibdm-pro/releases/download/v1.0.120/IBRA-Download-Manager-Android-arm64.apk",
+     "size": 61861584,
+     "abi": "arm64-v8a",
+     "id": 907027964
+    },
+    {
+     "name": "IBRA-Download-Manager-Android-armv7.apk",
+     "url": "https://github.com/ibrata2/ibdm-pro/releases/download/v1.0.120/IBRA-Download-Manager-Android-armv7.apk",
+     "size": 55208768,
+     "abi": "armeabi-v7a",
+     "id": 907027962
+    },
+    {
+     "name": "IBRA-Download-Manager-Android-Car-arm64.apk",
+     "url": "https://github.com/ibrata2/ibdm-pro/releases/download/v1.0.120/IBRA-Download-Manager-Android-Car-arm64.apk",
+     "size": 61861596,
+     "abi": "arm64-v8a",
+     "id": 907027963
+    },
+    {
+     "name": "IBRA-Download-Manager-Android-Car-armv7.apk",
+     "url": "https://github.com/ibrata2/ibdm-pro/releases/download/v1.0.120/IBRA-Download-Manager-Android-Car-armv7.apk",
+     "size": 55208780,
+     "abi": "armeabi-v7a",
+     "id": 907027968
+    }
+   ],
+   "size": 61861584,
+   "package": "com.ibrata2.ibradm",
+   "versionCode": 120,
+   "versionName": "1.0.120",
+   "label": "IBRA DM",
+   "minSdk": 29,
+   "_apkIcon": "icons/ibdm-pro.png",
+   "_apkId": 907027964
   },
   {
    "repo": "ibra-booking",
@@ -846,75 +915,6 @@
    "_apkId": 855251857
   },
   {
-   "repo": "ibdm-pro",
-   "kind": "android",
-   "name": "IBRA DM",
-   "description": "مدير تحميل لـ Windows يحمّل كل أنواع الملفات: برامج، ملفات مضغوطة، مستندات، صور، صوت وفيديو — بسرعة على عدة اتصالات.",
-   "about": "مدير تحميل لـ Windows يحمّل كل أنواع الملفات: برامج، ملفات مضغوطة، مستندات، صور، صوت وفيديو — بسرعة على عدة اتصالات.\n\nبرمجة و تطوير ابراهيم الخزرجي\n\nالتحميل\nآخر إصدار: IBRA-Download-Manager-Setup.exe\n(إذا طلع تحذير Windows: More info ← Run anyway)\n\nالمميزات\n• يحمّل أي ملف: برامج (exe، msi، apk)، ملفات مضغوطة (zip، rar، 7z)، مستندات (pdf، docx…)، صور، صوت، فيديو، ISO — من أي رابط.\n• التقاط التحميلات من أي موقع: إضافة للمتصفح (Chrome / Edge) توقف تحميل المتصفح وترسل الملف للبرنامج.\n• نافذة «معلومات الملف» قبل التحميل: الاسم، الحجم، النوع، هل يدعم التحميل المجزأ، والمساحة المتوفرة — وتختار وين ينحفظ.\n• تحميل سريع بعدة اتصالات (حتى 32 اتصال لكل ملف) مع إيقاف واستئناف حتى بعد إطفاء الجهاز.\n• صوت فقط: MP3 أو M4A بالجودة الأصلية.\n• مجلد خاص للبرنامج التنزيلات\\IBRA Download Manager وبداخله مجلد لكل نوع: Video، Audio، Compressed، Programs، Documents، Images، Torrent، Other — وتقدر تغيّر الأنواع والمجلدات.\n• تتحكم بالملفات التي يلتقطها: قائمة الامتدادات، الحد الأدنى للحجم، ومواقع يتركها للمتصفح.\n• زر «تحميل هذا الفيديو» يظهر فوق أي فيديو بالصفحة، وقائمة زر يمين «تحميل بواسطة IBRA Download Manager».\n• حد أقصى للسرعة، عدد التحميلات بنفس الوقت، تشغيل مع Windows، إشعار عند الاكتمال.\n\nالبناء\nكل دفع (push) لـ main يشغّل اختبارات المحرك الحقيقية ثم يبني البرنامج والمثبّت وينشر إصدار جديد تلقائياً.\n• src/IbdmPro.Core — محرك التحميل (يُختبر على Linux بـ tests/run.sh)\n• src/IbdmPro.App — واجهة Windows (WPF، عربي من اليمين لليسار)\n• extension — إضافة المتصفح\n• installer — مثبّت Inno Setup بالعربي",
-   "category": "",
-   "homepage": "",
-   "pushedAt": "2026-12-08T11:54:10Z",
-   "version": "v1.0.117",
-   "releaseName": "IBRA Download Manager 1.0.117",
-   "releaseNotes": "IBRA Download Manager 1.0.117\nمدير تحميل — برمجة و تطوير ابراهيم الخزرجي\n\nالتثبيت: حمّل IBRA-Download-Manager-1.0.117.zip، فكّه وشغّل ملف التثبيت اللي بداخله (وبيه ملف تعليمات التثبيت). أو حمّل ملف التثبيت مباشرة IBRA-Download-Manager-Setup-1.0.117.exe. إذا طلع تحذير Windows: More info ← Run anyway.\n\nإضافة المتصفح: موجودة داخل البرنامج (زر «الإضافة» بالأعلى يشرح الخطوات)، أو حمّل IBRA-Download-Manager-Extension.zip وفكّه ثم من chrome://extensions فعّل Developer mode ← Load unpacked.\nبعد كل تحديث اضغط ⟳ على بطاقة الإضافة.\n\nأندرويد: حمّل IBRA-Download-Manager-Android-arm64.apk (أغلب الهواتف)، أو ‑armv7.apk للهواتف القديمة، وثبّته.\nشاشة السيارة (أندرويد): IBRA-Download-Manager-Android-Car-arm64.apk، أو ‑Car-armv7.apk للشاشات القديمة — واجهة عرضية تناسب شاشة السيارة، وتتنصب ويا تطبيق الموبايل.\nماك: IBRA-Download-Manager-1.0.117-mac-arm64.dmg لأجهزة Apple (M1، M2، M3، M4…)، أو ‑mac-x64.dmg لأجهزة Intel. افتحه واسحب البرنامج على Applications، وأول مرة: إعدادات النظام ← الخصوصية والأمان ← «فتح على أي حال». إضافة Safari تنزل ويا البرنامج.\nآيفون: IBRA-Download-Manager-iPhone-unsigned.ipa غير موقّع — وقّعه وثبّته بأداة مثل Sideloadly أو AltStore.",
-   "releasedAt": "2026-12-08T11:49:04Z",
-   "platforms": [
-    "android",
-    "ios",
-    "mac",
-    "windows"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibdm-pro.png?v=850248078",
-   "screenshots": [],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibdm-pro/main/mobile/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "shots": [],
-    "about": "مدير تحميل لـ Windows يحمّل كل أنواع الملفات: برامج، ملفات مضغوطة، مستندات، صور، صوت وفيديو — بسرعة على عدة اتصالات.\n\nبرمجة و تطوير ابراهيم الخزرجي\n\nالتحميل\nآخر إصدار: IBRA-Download-Manager-Setup.exe\n(إذا طلع تحذير Windows: More info ← Run anyway)\n\nالمميزات\n• يحمّل أي ملف: برامج (exe، msi، apk)، ملفات مضغوطة (zip، rar، 7z)، مستندات (pdf، docx…)، صور، صوت، فيديو، ISO — من أي رابط.\n• التقاط التحميلات من أي موقع: إضافة للمتصفح (Chrome / Edge) توقف تحميل المتصفح وترسل الملف للبرنامج.\n• نافذة «معلومات الملف» قبل التحميل: الاسم، الحجم، النوع، هل يدعم التحميل المجزأ، والمساحة المتوفرة — وتختار وين ينحفظ.\n• تحميل سريع بعدة اتصالات (حتى 32 اتصال لكل ملف) مع إيقاف واستئناف حتى بعد إطفاء الجهاز.\n• صوت فقط: MP3 أو M4A بالجودة الأصلية.\n• مجلد خاص للبرنامج التنزيلات\\IBRA Download Manager وبداخله مجلد لكل نوع: Video، Audio، Compressed، Programs، Documents، Images، Torrent، Other — وتقدر تغيّر الأنواع والمجلدات.\n• تتحكم بالملفات التي يلتقطها: قائمة الامتدادات، الحد الأدنى للحجم، ومواقع يتركها للمتصفح.\n• زر «تحميل هذا الفيديو» يظهر فوق أي فيديو بالصفحة، وقائمة زر يمين «تحميل بواسطة IBRA Download Manager».\n• حد أقصى للسرعة، عدد التحميلات بنفس الوقت، تشغيل مع Windows، إشعار عند الاكتمال.\n\nالبناء\nكل دفع (push) لـ main يشغّل اختبارات المحرك الحقيقية ثم يبني البرنامج والمثبّت وينشر إصدار جديد تلقائياً.\n• src/IbdmPro.Core — محرك التحميل (يُختبر على Linux بـ tests/run.sh)\n• src/IbdmPro.App — واجهة Windows (WPF، عربي من اليمين لليسار)\n• extension — إضافة المتصفح\n• installer — مثبّت Inno Setup بالعربي",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibdm-pro/main/"
-   },
-   "apks": [
-    {
-     "name": "IBRA-Download-Manager-Android-arm64.apk",
-     "url": "https://github.com/ibrata2/ibdm-pro/releases/download/v1.0.117/IBRA-Download-Manager-Android-arm64.apk",
-     "size": 61861584,
-     "abi": "arm64-v8a",
-     "id": 850248078
-    },
-    {
-     "name": "IBRA-Download-Manager-Android-armv7.apk",
-     "url": "https://github.com/ibrata2/ibdm-pro/releases/download/v1.0.117/IBRA-Download-Manager-Android-armv7.apk",
-     "size": 55208768,
-     "abi": "armeabi-v7a",
-     "id": 850248074
-    },
-    {
-     "name": "IBRA-Download-Manager-Android-Car-arm64.apk",
-     "url": "https://github.com/ibrata2/ibdm-pro/releases/download/v1.0.117/IBRA-Download-Manager-Android-Car-arm64.apk",
-     "size": 61861596,
-     "abi": "arm64-v8a",
-     "id": 850248086
-    },
-    {
-     "name": "IBRA-Download-Manager-Android-Car-armv7.apk",
-     "url": "https://github.com/ibrata2/ibdm-pro/releases/download/v1.0.117/IBRA-Download-Manager-Android-Car-armv7.apk",
-     "size": 55208780,
-     "abi": "armeabi-v7a",
-     "id": 850248091
-    }
-   ],
-   "size": 61861584,
-   "package": "com.ibrata2.ibradm",
-   "versionCode": 117,
-   "versionName": "1.0.117",
-   "label": "IBRA DM",
-   "minSdk": 29,
-   "_apkIcon": "icons/ibdm-pro.png",
-   "_apkId": 850248078
-  },
-  {
    "repo": "ibra-attendance",
    "kind": "android",
    "name": "بصمة IBRA",
@@ -1364,7 +1364,7 @@
    "about": "تطبيق ويندوز يفتح المواقع والتطبيقات المحجوبة (مثل تليكرام).\n\nالمميزات\n• ثلاث طرق اتصال\n• WARP مجاني: سيرفر Cloudflare المجاني، يتسجل تلقائياً بدون حساب\n• كسر الحجب بدون سيرفر: تقطيع TLS + DNS مشفّر ضد الحجب المعتمد على اسم الموقع\n• وضعين: بروكسي النظام (بدون صلاحيات) أو كل الجهاز (TUN، يحتاج مسؤول) — يشمل تليكرام وكل البرامج\n• توجيه ذكي: المواقع العراقية تروح مباشرة والباقي عبر السيرفر\n• حظر الإعلانات، DNS مشفّر (Cloudflare / Google / Quad9 / AdGuard)\n• فحص سرعة حقيقي لكل السيرفرات، ترتيب، اختيار الأسرع، حذف المعطلة\n• عرض IP والدولة بعد الاتصال، سرعة التنزيل والرفع، مؤقت\n• أيقونة بجانب الساعة، تشغيل مع الويندوز، اتصال تلقائي\n• عربي / English، ثيمات: ذهبي، أحمر، فاتح، حسب النظام\n• تحديث تلقائي من داخل التطبيق\n• روابط MTProto (tg://proxy) تنفتح مباشرة داخل تليكرام",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-19T12:15:57Z",
+   "pushedAt": "2026-12-19T17:12:01Z",
    "version": "v1.0.9",
    "releaseName": "IBRA VPN 1.0.9",
    "releaseNotes": "",
@@ -1864,7 +1864,7 @@
    "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-19T13:18:57Z",
+   "pushedAt": "2026-12-19T18:29:49Z",
    "version": "v1.0.8",
    "releaseName": "IBRA PROGRAM v1.0.8",
    "releaseNotes": "IBRA PROGRAM v1.0.8\nمتجر برامج IBRA PROGRAM للويندوز — كل البرامج بمكان واحد، تثبيت وتحديث تلقائي.\nحمّل IBRA-PROGRAM-Setup-1.0.8.exe وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -1920,7 +1920,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-19T07:52:55Z",
+   "pushedAt": "2026-12-19T18:24:27Z",
    "version": "v1.0.2",
    "releaseName": "IBRA IPHONE v1.0.2",
    "releaseNotes": "IBRA IPHONE v1.0.2\nمتجر تطبيقات IBRA PROGRAM للآيفون — كل التطبيقات بمكان واحد، تحميل وتوقيع بتطبيق التوقيع، وتنبيه بالتحديثات.\nوقّع الملف بتطبيق التوقيع مالتك وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
