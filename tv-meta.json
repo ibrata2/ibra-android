@@ -232,7 +232,7 @@
   "versionName": "13.0.3",
   "minSdk": 16,
   "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/dramalive.apk",
-  "checked": 1797104144.72127
+  "checked": 1797729177.8523738
  },
  "https://files.remotv.xyz/remo%20TV%20v4.62.apk": {
   "ok": false,
@@ -241,13 +241,13 @@
  "https://github.com/yuliskov/SmartTubeNext/releases/download/latest/smarttube_stable.apk": {
   "ok": true,
   "url": "https://github.com/yuliskov/SmartTubeNext/releases/download/latest/smarttube_stable.apk",
-  "size": 35445185,
+  "size": 35557414,
   "package": "org.smarttube.stable",
-  "versionCode": 2470,
-  "versionName": "32.80",
+  "versionCode": 2489,
+  "versionName": "32.99",
   "minSdk": 17,
   "from": "https://github.com/yuliskov/SmartTubeNext/releases/download/latest/smarttube_stable.apk",
-  "checked": 1797104144.72127
+  "checked": 1797729177.8523738
  },
  "https://d.apkpure.net/b/APK/com.anslayer?version=latest": {
   "ok": true,
@@ -258,7 +258,7 @@
   "versionName": "1.5.5",
   "minSdk": 17,
   "from": "https://d.apkpure.net/b/APK/com.anslayer?version=latest",
-  "checked": 1797104144.72127
+  "checked": 1797729177.8523738
  },
  "https://cdn.sptcdt.com/files/136999/136999-drslayerV2.2.0.apk": {
   "ok": true,
@@ -269,7 +269,7 @@
   "versionName": "2.2.0",
   "minSdk": 17,
   "from": "https://cdn.sptcdt.com/files/136999/136999-drslayerV2.2.0.apk",
-  "checked": 1797104144.72127
+  "checked": 1797729177.8523738
  },
  "https://www.ostora.tv/download/ostora_smart_4.9.apk": {
   "ok": true,
@@ -280,7 +280,7 @@
   "versionName": "7.0",
   "minSdk": 21,
   "from": "https://www.ostora.tv/download/ostora_smart_4.9.apk",
-  "checked": 1797104144.72127
+  "checked": 1797729177.8523738
  },
  "https://otto-tv.store/OTTOTV_1.11.6.apk": {
   "ok": false,
@@ -299,7 +299,7 @@
   "versionName": "1.6.2",
   "minSdk": 16,
   "from": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/com.aykutcevik.dnschanger_1.6.2_17.apk",
-  "checked": 1797104144.72127
+  "checked": 1797729177.8523738
  },
  "https://templat.xyz/magistv_version_5.0.2.apk": {
   "ok": false,
@@ -314,7 +314,7 @@
   "versionName": "1.6",
   "minSdk": 21,
   "from": "https://download.zerdaliveapp.xyz/ZERDA_LIVE_1_2025.apk",
-  "checked": 1797104144.72127
+  "checked": 1797729177.8523738
  },
  "https://elahmad-tv.com/download/ElahmadTV.apk": {
   "ok": false,
@@ -329,7 +329,7 @@
   "versionName": "3.29.0",
   "minSdk": 23,
   "from": "https://static.netpop.app/loklok/android/Loklok_latest.apk",
-  "checked": 1797104144.72127
+  "checked": 1797729177.8523738
  },
  "https://download1650.mediafire.com/n0wjxnhkkvdg_FRMh2u9MlF9v1LQkOI02FjiN-6aQVXRJAfXeIipIo8vHPIso4c7gLmxhQa4OPV5CcUGfMlllHQbp9S7TGR7SSaH9mBl6ZovUMi3bTPLJ8SrCy5PTDFyrPmBHM8rnOMsetdDKk0Fw6zJuPUDbyLJGcZjzxTGhSRGykg/cyl8cbq9t38w9ft/GoTV_1.3.apk": {
   "ok": false,
@@ -344,7 +344,7 @@
   "versionName": "2.9.4",
   "minSdk": 21,
   "from": "https://cdn.jsdelivr.net/gh/Mouscripts/dl/Elbatal-TV.v2.9.4.apk",
-  "checked": 1797104144.72127
+  "checked": 1797729177.8523738
  },
  "https://fushaar.app/app/FushaarV55.apk": {
   "ok": false,
@@ -359,7 +359,7 @@
   "versionName": "2.3.3",
   "minSdk": 22,
   "from": "https://github.com/abdlhay/Manga_slayer/releases/download/2.3.3/manga_slayer-universal_25.apk",
-  "checked": 1797104144.72127
+  "checked": 1797729177.8523738
  },
  "https://www.mediafire.com/file/ufjg3bah36l6chk/ASD_Player_4.3.6_%25282%2529.apk/file": {
   "ok": false,
@@ -378,7 +378,7 @@
   "versionName": "4.6.0",
   "minSdk": 21,
   "from": "https://github.com/recloudstream/cloudstream/releases/download/v4.6.0/4.6.0.apk",
-  "checked": 1797104203.753401
+  "checked": 1797729177.8523738
  },
  "https://kodi.tv/download/android/": {
   "ok": false,
@@ -393,7 +393,7 @@
   "versionName": "1.0",
   "minSdk": 23,
   "from": "https://cdapp.shop/appnew_v5_5/cd_app_v5_5_tv.apk",
-  "checked": 1797104203.753401
+  "checked": 1797729177.8523738
  },
  "https://t.co/ztyJxfGiwm": {
   "ok": false,
@@ -412,7 +412,7 @@
   "versionName": "3.8",
   "minSdk": 21,
   "from": "https://download.action-tv-app.com/atv.apk",
-  "checked": 1797104203.753401
+  "checked": 1797729177.8523738
  },
  "https://onstreamapks.app/app/onstream-mobile-1.1.7.apk": {
   "ok": false,
@@ -431,7 +431,7 @@
   "versionName": "2.5.0",
   "minSdk": 21,
   "from": "https://www.novatvapk.com/nova.apk",
-  "checked": 1797104203.753401
+  "checked": 1797729177.8523738
  },
  "https://hdo.app/tv": {
   "ok": true,
@@ -442,7 +442,7 @@
   "versionName": "1.0.5",
   "minSdk": 21,
   "from": "https://d.apkpure.net/b/APK/com.drama.simpleplayer?version=latest",
-  "checked": 1797104203.753401
+  "checked": 1797729177.8523738
  },
  "https://static.hitvpro.com/assets/HiTV.apk": {
   "ok": true,
@@ -453,7 +453,7 @@
   "versionName": "3.12.1",
   "minSdk": 23,
   "from": "https://static.hitvpro.com/assets/HiTV.apk",
-  "checked": 1797104203.753401
+  "checked": 1797729177.8523738
  },
  "https://www.teatv.vip/teatv(teatv.vip)_v11.0.8.apk": {
   "ok": false,
@@ -462,13 +462,13 @@
  "https://netflyapp.com/file/netfly_tv.apk": {
   "ok": true,
   "url": "https://netflyapp.com/file/netfly_tv.apk",
-  "size": 52024335,
+  "size": 62046305,
   "package": "org.drive_hunter",
-  "versionCode": 15,
-  "versionName": "3.0.6",
+  "versionCode": 16,
+  "versionName": "3.0.7",
   "minSdk": 24,
   "from": "https://netflyapp.com/file/netfly_tv.apk",
-  "checked": 1797104203.753401
+  "checked": 1797729177.8523738
  },
  "https://www.mediafire.com/file/hnzfljfmomhb50a/appsmanager.apk/file": {
   "ok": false,
@@ -483,7 +483,7 @@
   "versionName": "3.5.8.1060",
   "minSdk": 24,
   "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowserlite.apk",
-  "checked": 1797104203.753401
+  "checked": 1797729177.8523738
  },
  "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowser.apk": {
   "ok": true,
@@ -494,7 +494,7 @@
   "versionName": "2.2.1.1116",
   "minSdk": 24,
   "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowser.apk",
-  "checked": 1797104203.753401
+  "checked": 1797729177.8523738
  },
  "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/webcasterreceiver.apk": {
   "ok": true,
@@ -505,7 +505,7 @@
   "versionName": "2.0.2",
   "minSdk": 21,
   "from": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/webcasterreceiver.apk",
-  "checked": 1797104203.753401
+  "checked": 1797729177.8523738
  },
  "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/nebula.apk": {
   "ok": true,

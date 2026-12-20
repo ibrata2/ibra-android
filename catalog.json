@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-19T22:17:48+00:00",
+ "generatedAt": "2026-12-20T01:13:27+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,7 +12,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل تطبيقاتي. أي تطبيق تنزل له نسخة أندرويد جديدة يظهر بالمتجر لحاله، والبرامج اللي نسخها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف التطبيق نفسه، ومعاها الشرح وصور التطبيق.\n• من تنزل نسخة جديدة، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-19T18:33:59Z",
+   "pushedAt": "2026-12-19T22:17:49Z",
    "version": "v1.0.6",
    "releaseName": "IBRA ANDROID v1.0.6",
    "releaseNotes": "IBRA ANDROID v1.0.6\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -1864,7 +1864,7 @@
    "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-19T22:14:20Z",
+   "pushedAt": "2026-12-20T01:05:52Z",
    "version": "v1.0.8",
    "releaseName": "IBRA PROGRAM v1.0.8",
    "releaseNotes": "IBRA PROGRAM v1.0.8\nمتجر برامج IBRA PROGRAM للويندوز — كل البرامج بمكان واحد، تثبيت وتحديث تلقائي.\nحمّل IBRA-PROGRAM-Setup-1.0.8.exe وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -1920,7 +1920,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-19T22:06:30Z",
+   "pushedAt": "2026-12-20T00:55:59Z",
    "version": "v1.0.2",
    "releaseName": "IBRA IPHONE v1.0.2",
    "releaseNotes": "IBRA IPHONE v1.0.2\nمتجر تطبيقات IBRA PROGRAM للآيفون — كل التطبيقات بمكان واحد، تحميل وتوقيع بتطبيق التوقيع، وتنبيه بالتحديثات.\nوقّع الملف بتطبيق التوقيع مالتك وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -3066,11 +3066,11 @@
    "about": "SmartTube الرسمي: يوتيوب للتلفزيون بدون إعلانات، 4K وتخطي الإعلانات المدمجة.",
    "category": "التلفزيون • أدوات",
    "version": "",
-   "versionName": "32.80",
-   "versionCode": 2470,
+   "versionName": "32.99",
+   "versionCode": 2489,
    "package": "org.smarttube.stable",
    "minSdk": 17,
-   "size": 35445185,
+   "size": 35557414,
    "icon": "https://img.utdstc.com/icon/b9f/977/b9f977832d162f1a9e65e2df6fb6a1ae352121073563b43e1837f8fbcf79601b:200",
    "screenshots": [],
    "releaseNotes": "",
@@ -3082,7 +3082,7 @@
     {
      "name": "smarttube.apk",
      "url": "https://github.com/yuliskov/SmartTubeNext/releases/download/latest/smarttube_stable.apk",
-     "size": 35445185,
+     "size": 35557414,
      "abi": "universal"
     }
    ],
@@ -3546,11 +3546,11 @@
    "about": "NETFLY: أفلام ومسلسلات بواجهة مخصصة للتلفزيون.",
    "category": "التلفزيون • أفلام ومسلسلات",
    "version": "",
-   "versionName": "3.0.6",
-   "versionCode": 15,
+   "versionName": "3.0.7",
+   "versionCode": 16,
    "package": "org.drive_hunter",
    "minSdk": 24,
-   "size": 52024335,
+   "size": 62046305,
    "icon": "https://pbs.twimg.com/profile_images/1824266428956151811/J_H2oO6L_200x200.jpg",
    "screenshots": [],
    "releaseNotes": "",
@@ -3562,7 +3562,7 @@
     {
      "name": "netfly.apk",
      "url": "https://netflyapp.com/file/netfly_tv.apk",
-     "size": 52024335,
+     "size": 62046305,
      "abi": "universal"
     }
    ],
