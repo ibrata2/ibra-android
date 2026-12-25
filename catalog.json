@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-25T09:11:08+00:00",
+ "generatedAt": "2026-12-25T16:41:06+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,7 +12,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل تطبيقاتي. أي تطبيق تنزل له نسخة أندرويد جديدة يظهر بالمتجر لحاله، والبرامج اللي نسخها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف التطبيق نفسه، ومعاها الشرح وصور التطبيق.\n• من تنزل نسخة جديدة، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-25T01:27:02Z",
+   "pushedAt": "2026-12-25T09:11:10Z",
    "version": "v1.0.6",
    "releaseName": "IBRA ANDROID v1.0.6",
    "releaseNotes": "IBRA ANDROID v1.0.6\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -52,6 +52,55 @@
    "minSdk": 21,
    "_apkIcon": "icons/ibra-android.png",
    "_apkId": 871500164
+  },
+  {
+   "repo": "ibra-arcade",
+   "kind": "android",
+   "name": "IBRA ARCADE",
+   "description": "تطبيق للتلفزيون (Android TV / TV Box / تابلت) يخلّي الموبايل جويستك.",
+   "about": "تطبيق للتلفزيون (Android TV / TV Box / تابلت) يخلّي الموبايل جويستك.\nتفتح التطبيق على التلفزيون، تمسح الكود بكاميرا الموبايل، ويصير الموبايل عصا تحكم — بدون تنزيل أي تطبيق على الموبايل.\n\n• لحد 4 لاعبين على نفس الواي فاي، كل واحد بلونه واسمه\n• الجويستك والأزرار تتغير حسب اللعبة\n• وضع الماوس: الموبايل يصير لوحة لمس تحرك مؤشر على التلفزيون\n• ريموت التلفزيون يشتغل هم\n• فحص وتثبيت التحديث من داخل التطبيق\n\nالألعاب\n\nشلون يشتغل\n\n• app/src/main/java/.../PadServer.java — خادم ملفات + WebSocket بجافا خالصة (بدون مكتبات)\n• app/src/main/assets/web/tv/ — واجهة التلفزيون\n• app/src/main/assets/web/pad/ — صفحة الجويستك اللي تنفتح بالموبايل\n• app/src/main/assets/web/games.json — قائمة الألعاب وأزرار كل لعبة\n\nإضافة لعبة جديدة\n1. اللعبة تكون HTML وتنلعب بالكيبورد (الأسهم/Enter/حروف).\n2. تنحط بـ assets/web/games// (أو تنجاب بملف البناء مثل حبل النجاة).\n3. تنضاف بـ games.json ويه أزرارها:\n\n• nav اختياري: محدد CSS لشاشات قوائم اللعبة (مثل \".screen.show\") حتى الأسهم تتنقل بين أزرارها.\n• input: \"pad\": اللعبة ما تستلم كيبورد، بس رسائل ibraPad فيها رقم اللاعب (لألعاب أكثر من لاعب). وتستلم ibraPlayers بقائمة اللاعبين، وتكدر ترسل ibraVibrate حتى يهتز موبايل لاعب.\n• stick: \"wheel\" يخلي الجويستك سكان عرضي، وpedals: true يخلي الأزرار دواسات. الموبايل يرسل قيمة السكان الدقيقة للعبة برسالة ibraAxis {p,x,y}.\n• keymap اختياري: يحوّل أزرار لاعب 2/3/4 لأزرار ثانية حتى كل لاعب يتحكم بشخصيته.\n• واللعبة تكدر تستلم رقم اللاعب مباشرة:",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-25T16:36:34Z",
+   "version": "v1.4.1",
+   "releaseName": "IBRA ARCADE 1.4.1",
+   "releaseNotes": "IBRA ARCADE 1.4.1 — تصليح الجويستك بالموبايل 🎮\n\n• تصليح: الاتجاه بالجويستك كان يختفي وانت تلعب:\n• من تدوس زر بإصبع ثاني وانت ماسك الجويستك، المتصفح كان يحسبها زوم أو سحب ويلغي الجويستك. هسه كل إصبع بروحه، وتكدر تمشي وتضرب بنفس الوقت.\n• من يدخل أو يطلع أي لاعب، كل الموبايلات كانت تفلت الجويستك. هسه ما يتأثر.\n• تبطيل الزوم بالإصبعين والضغطة المزدوجة بصفحة الجويستك\n• الزومبي الجماعي: الاتجاه المدعوس ما يضيع من تبدي الجولة\n• التصليح يشمل كل الألعاب، ومنها دودة إبرا والسيارات\n\nالتثبيت: دوس \"تحديث\" من داخل التطبيق على التلفزيون. الموبايلات ما تحتاج شي، بس امسحوا الكود من جديد بعد التحديث.\n\nبرمجة وتطوير ابراهيم الخزرجي — ibraprogram.netlify.app · t.me/ibraprogram · TikTok: ibraprogram",
+   "releasedAt": "2026-12-25T16:36:35Z",
+   "platforms": [
+    "android"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-arcade.png?v=941610848",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-arcade/main/docs/icon.png"
+   ],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-arcade/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-arcade/main/docs/icon.png"
+    ],
+    "about": "تطبيق للتلفزيون (Android TV / TV Box / تابلت) يخلّي الموبايل جويستك.\nتفتح التطبيق على التلفزيون، تمسح الكود بكاميرا الموبايل، ويصير الموبايل عصا تحكم — بدون تنزيل أي تطبيق على الموبايل.\n\n• لحد 4 لاعبين على نفس الواي فاي، كل واحد بلونه واسمه\n• الجويستك والأزرار تتغير حسب اللعبة\n• وضع الماوس: الموبايل يصير لوحة لمس تحرك مؤشر على التلفزيون\n• ريموت التلفزيون يشتغل هم\n• فحص وتثبيت التحديث من داخل التطبيق\n\nالألعاب\n\nشلون يشتغل\n\n• app/src/main/java/.../PadServer.java — خادم ملفات + WebSocket بجافا خالصة (بدون مكتبات)\n• app/src/main/assets/web/tv/ — واجهة التلفزيون\n• app/src/main/assets/web/pad/ — صفحة الجويستك اللي تنفتح بالموبايل\n• app/src/main/assets/web/games.json — قائمة الألعاب وأزرار كل لعبة\n\nإضافة لعبة جديدة\n1. اللعبة تكون HTML وتنلعب بالكيبورد (الأسهم/Enter/حروف).\n2. تنحط بـ assets/web/games// (أو تنجاب بملف البناء مثل حبل النجاة).\n3. تنضاف بـ games.json ويه أزرارها:\n\n• nav اختياري: محدد CSS لشاشات قوائم اللعبة (مثل \".screen.show\") حتى الأسهم تتنقل بين أزرارها.\n• input: \"pad\": اللعبة ما تستلم كيبورد، بس رسائل ibraPad فيها رقم اللاعب (لألعاب أكثر من لاعب). وتستلم ibraPlayers بقائمة اللاعبين، وتكدر ترسل ibraVibrate حتى يهتز موبايل لاعب.\n• stick: \"wheel\" يخلي الجويستك سكان عرضي، وpedals: true يخلي الأزرار دواسات. الموبايل يرسل قيمة السكان الدقيقة للعبة برسالة ibraAxis {p,x,y}.\n• keymap اختياري: يحوّل أزرار لاعب 2/3/4 لأزرار ثانية حتى كل لاعب يتحكم بشخصيته.\n• واللعبة تكدر تستلم رقم اللاعب مباشرة:",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-arcade/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-ARCADE-1.4.1-android-tv.apk",
+     "url": "https://github.com/ibrata2/ibra-arcade/releases/download/v1.4.1/IBRA-ARCADE-1.4.1-android-tv.apk",
+     "size": 79832155,
+     "abi": "universal",
+     "id": 941610848
+    }
+   ],
+   "size": 79832155,
+   "package": "com.ibraprogram.arcade",
+   "versionCode": 10401,
+   "versionName": "1.4.1",
+   "label": "IBRA ARCADE",
+   "minSdk": 21,
+   "_apkIcon": "icons/ibra-arcade.png",
+   "_apkId": 941610848
   },
   {
    "repo": "ibra-mc",
@@ -614,7 +663,7 @@
    "about": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي ليزر من منتصف الكاميرا.",
    "category": "ألعاب",
    "homepage": "",
-   "pushedAt": "2026-12-11T18:41:52Z",
+   "pushedAt": "2026-12-25T16:39:28Z",
    "version": "v1.1",
    "releaseName": "IBRA LASER TAG AR v1.1",
    "releaseNotes": "ليزر IBRA — حرب الليزر بالواقع المعزز 🔫✨\n• IBRA-LASER-TAG-AR.apk — أندرويد (جهاز يدعم ARCore / خدمات Google Play للواقع المعزز)\n• IBRA-LASER-TAG-AR.ipa — آيفون iOS 15+ (غير موقّع — وقّعه بشهادتك)\n\nطريقة اللعب\n1. واحد يضغط إنشاء غرفة جديدة ← يطلع كود 4 أرقام، والبقية يكتبون الكود ← انضمام\n2. كل لاعب يثبت نفس المكان: يمسح العلامة المطبوعة (ملف print/IBRA_Marker_A4.pdf بحجم حقيقي 20 سم) أو تحديد يدوي لنفس النقطة على الأرض + السهم باتجاه الباب\n3. المضيف يضغط ابدأ الجولة — 3 دقائق، والفائز صاحب أكثر إقصاءات 🏆\n\nيحتاج إنترنت (واي فاي أو بيانات). برمجة وتطوير ابراهيم الخزرجي",
@@ -655,55 +704,6 @@
    "minSdk": 24,
    "_apkIcon": "icons/ibra-laser-tag-ar.png",
    "_apkId": 866724853
-  },
-  {
-   "repo": "ibra-arcade",
-   "kind": "android",
-   "name": "IBRA ARCADE",
-   "description": "تطبيق للتلفزيون (Android TV / TV Box / تابلت) يخلّي الموبايل جويستك.",
-   "about": "تطبيق للتلفزيون (Android TV / TV Box / تابلت) يخلّي الموبايل جويستك.\nتفتح التطبيق على التلفزيون، تمسح الكود بكاميرا الموبايل، ويصير الموبايل عصا تحكم — بدون تنزيل أي تطبيق على الموبايل.\n\n• لحد 4 لاعبين على نفس الواي فاي، كل واحد بلونه واسمه\n• الجويستك والأزرار تتغير حسب اللعبة\n• وضع الماوس: الموبايل يصير لوحة لمس تحرك مؤشر على التلفزيون\n• ريموت التلفزيون يشتغل هم\n• فحص وتثبيت التحديث من داخل التطبيق\n\nالألعاب\n\nشلون يشتغل\n\n• app/src/main/java/.../PadServer.java — خادم ملفات + WebSocket بجافا خالصة (بدون مكتبات)\n• app/src/main/assets/web/tv/ — واجهة التلفزيون\n• app/src/main/assets/web/pad/ — صفحة الجويستك اللي تنفتح بالموبايل\n• app/src/main/assets/web/games.json — قائمة الألعاب وأزرار كل لعبة\n\nإضافة لعبة جديدة\n1. اللعبة تكون HTML وتنلعب بالكيبورد (الأسهم/Enter/حروف).\n2. تنحط بـ assets/web/games// (أو تنجاب بملف البناء مثل حبل النجاة).\n3. تنضاف بـ games.json ويه أزرارها:\n\n• nav اختياري: محدد CSS لشاشات قوائم اللعبة (مثل \".screen.show\") حتى الأسهم تتنقل بين أزرارها.\n• input: \"pad\": اللعبة ما تستلم كيبورد، بس رسائل ibraPad فيها رقم اللاعب (لألعاب أكثر من لاعب). وتستلم ibraPlayers بقائمة اللاعبين، وتكدر ترسل ibraVibrate حتى يهتز موبايل لاعب.\n• stick: \"wheel\" يخلي الجويستك سكان عرضي، وpedals: true يخلي الأزرار دواسات. الموبايل يرسل قيمة السكان الدقيقة للعبة برسالة ibraAxis {p,x,y}.\n• keymap اختياري: يحوّل أزرار لاعب 2/3/4 لأزرار ثانية حتى كل لاعب يتحكم بشخصيته.\n• واللعبة تكدر تستلم رقم اللاعب مباشرة:",
-   "category": "",
-   "homepage": "",
-   "pushedAt": "2026-12-10T18:18:18Z",
-   "version": "v1.4.0",
-   "releaseName": "IBRA ARCADE 1.4.0",
-   "releaseNotes": "IBRA ARCADE 1.4.0 — دودة إبرا 🐛\n\n• لعبة جديدة: IBRA WORM — دودة إبرا، لحد 4 لاعبين على نفس التلفزيون\n• الشاشة تنقسم لكل لاعب، والدود المنافس (بوتات) يملّي الساحة\n• العصا بالموبايل للتوجيه، وA تسريع\n• قبل البدء: X / Y يغيّر شكل دودتك (أكثر من 50 شكل: نمر، تنين، أسد، علم العراق، بابل، تمر…)\n• مغناطيس 🧲 ودرع 🛡️ وعملات 🪙 وجواهر 💎 بالساحة\n• إذا انأكلت ترجع بعد 3 ثواني، والموبايل يهتز\n\nالتثبيت: دوس \"تحديث\" من داخل التطبيق، أو نزّل ملف IBRA-ARCADE-...-android-tv.apk وثبته على التلفزيون.\n\nبرمجة وتطوير ابراهيم الخزرجي — ibraprogram.netlify.app · t.me/ibraprogram · TikTok: ibraprogram",
-   "releasedAt": "2026-12-10T18:18:18Z",
-   "platforms": [
-    "android"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-arcade.png?v=861670176",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ibrata2/ibra-arcade/main/docs/icon.png"
-   ],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-arcade/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "shots": [
-     "https://raw.githubusercontent.com/ibrata2/ibra-arcade/main/docs/icon.png"
-    ],
-    "about": "تطبيق للتلفزيون (Android TV / TV Box / تابلت) يخلّي الموبايل جويستك.\nتفتح التطبيق على التلفزيون، تمسح الكود بكاميرا الموبايل، ويصير الموبايل عصا تحكم — بدون تنزيل أي تطبيق على الموبايل.\n\n• لحد 4 لاعبين على نفس الواي فاي، كل واحد بلونه واسمه\n• الجويستك والأزرار تتغير حسب اللعبة\n• وضع الماوس: الموبايل يصير لوحة لمس تحرك مؤشر على التلفزيون\n• ريموت التلفزيون يشتغل هم\n• فحص وتثبيت التحديث من داخل التطبيق\n\nالألعاب\n\nشلون يشتغل\n\n• app/src/main/java/.../PadServer.java — خادم ملفات + WebSocket بجافا خالصة (بدون مكتبات)\n• app/src/main/assets/web/tv/ — واجهة التلفزيون\n• app/src/main/assets/web/pad/ — صفحة الجويستك اللي تنفتح بالموبايل\n• app/src/main/assets/web/games.json — قائمة الألعاب وأزرار كل لعبة\n\nإضافة لعبة جديدة\n1. اللعبة تكون HTML وتنلعب بالكيبورد (الأسهم/Enter/حروف).\n2. تنحط بـ assets/web/games// (أو تنجاب بملف البناء مثل حبل النجاة).\n3. تنضاف بـ games.json ويه أزرارها:\n\n• nav اختياري: محدد CSS لشاشات قوائم اللعبة (مثل \".screen.show\") حتى الأسهم تتنقل بين أزرارها.\n• input: \"pad\": اللعبة ما تستلم كيبورد، بس رسائل ibraPad فيها رقم اللاعب (لألعاب أكثر من لاعب). وتستلم ibraPlayers بقائمة اللاعبين، وتكدر ترسل ibraVibrate حتى يهتز موبايل لاعب.\n• stick: \"wheel\" يخلي الجويستك سكان عرضي، وpedals: true يخلي الأزرار دواسات. الموبايل يرسل قيمة السكان الدقيقة للعبة برسالة ibraAxis {p,x,y}.\n• keymap اختياري: يحوّل أزرار لاعب 2/3/4 لأزرار ثانية حتى كل لاعب يتحكم بشخصيته.\n• واللعبة تكدر تستلم رقم اللاعب مباشرة:",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-arcade/main/"
-   },
-   "apks": [
-    {
-     "name": "IBRA-ARCADE-1.4.0-android-tv.apk",
-     "url": "https://github.com/ibrata2/ibra-arcade/releases/download/v1.4.0/IBRA-ARCADE-1.4.0-android-tv.apk",
-     "size": 79823708,
-     "abi": "universal",
-     "id": 861670176
-    }
-   ],
-   "size": 79823708,
-   "package": "com.ibraprogram.arcade",
-   "versionCode": 10400,
-   "versionName": "1.4.0",
-   "label": "IBRA ARCADE",
-   "minSdk": 21,
-   "_apkIcon": "icons/ibra-arcade.png",
-   "_apkId": 861670176
   },
   {
    "repo": "ibra-player",
@@ -1364,7 +1364,7 @@
    "about": "تطبيق ويندوز يفتح المواقع والتطبيقات المحجوبة (مثل تليكرام).\n\nالمميزات\n• ثلاث طرق اتصال\n• WARP مجاني: سيرفر Cloudflare المجاني، يتسجل تلقائياً بدون حساب\n• كسر الحجب بدون سيرفر: تقطيع TLS + DNS مشفّر ضد الحجب المعتمد على اسم الموقع\n• وضعين: بروكسي النظام (بدون صلاحيات) أو كل الجهاز (TUN، يحتاج مسؤول) — يشمل تليكرام وكل البرامج\n• توجيه ذكي: المواقع العراقية تروح مباشرة والباقي عبر السيرفر\n• حظر الإعلانات، DNS مشفّر (Cloudflare / Google / Quad9 / AdGuard)\n• فحص سرعة حقيقي لكل السيرفرات، ترتيب، اختيار الأسرع، حذف المعطلة\n• عرض IP والدولة بعد الاتصال، سرعة التنزيل والرفع، مؤقت\n• أيقونة بجانب الساعة، تشغيل مع الويندوز، اتصال تلقائي\n• عربي / English، ثيمات: ذهبي، أحمر، فاتح، حسب النظام\n• تحديث تلقائي من داخل التطبيق\n• روابط MTProto (tg://proxy) تنفتح مباشرة داخل تليكرام",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-25T06:07:31Z",
+   "pushedAt": "2026-12-25T13:53:14Z",
    "version": "v1.0.9",
    "releaseName": "IBRA VPN 1.0.9",
    "releaseNotes": "",
@@ -1697,6 +1697,66 @@
    "_apkId": 870181612
   },
   {
+   "repo": "ibra-launcher",
+   "kind": "other",
+   "name": "IBRA LAUNCHER",
+   "description": "تطبيق Windows x64 مستقل مشتق من المشروع المفتوح Americas Launcher. يجمع المشغلات في واجهة عربية RTL وإنجليزية، ويحافظ على وظائف المصدر…",
+   "about": "تطبيق Windows x64 مستقل مشتق من المشروع المفتوح Americas Launcher. يجمع المشغلات في واجهة عربية RTL وإنجليزية، ويحافظ على وظائف المصدر ومجلدات الحفظ والإعدادات. الهوية والأيقونة والخلفيات الأصلية خاصة بإبرا. نسخة Setup للاستخدام على Windows 10/11، ومجلد تثبيت تختاره وأيقونة على سطح المكتب.\n\nالمميزات\n• بطاقات المشغلات الأصلية في Americas: Darner، VODKA وRDNA، Larpcity، Original CNF، Larp-AMD، Gimzzy، Larp More Better، Project Kovak، MiniXS، FoxHound، ReVIctory، VIctory Bogdy/SandBar، وثلاثة مشغلات مخصصة، وفق توافر المصادر الأصلية. المصدر في هذه النسخة مؤرشف من commit 72274daff89dab5fd72643f11042f8d9c1f81e4d؛ Runners تُنزّل أو تُبنى من مستودعات مطوريها الشرعية المنشورة كما يحدد كتالوج المصدر. لا يتم نسخ ملفات الألعاب أو مفاتيحها أو ملفات SDK الخاصة بأجهزة الكونسول.\n• صفحات Settings وLaunch وMods وSaves وFolders وRuntime وغيرها من المصدر. احتفظنا بكتالوج المودات الأصلي وأضفنا IBRA NIGHTLIFE حصرياً بقسم Mods.\n• مود IBRA NIGHTLIFE 0.1.0-alpha مدمج بحزمة تحقق SHA-256، مع زر التنصيب في مجلد mods الذي تختاره وزر رابط التحميل الرسمي. يحتاج ViceHook 0.31.0+ وViceMenu؛ لا يتم تركيب الـhook تلقائيًا. يحفظ بيانات المود عند إعادة التنصيب، ويحتفظ بنسخة قديمة قبل الاستبدال. المود تجريبي، لم يخضع للاختبار في اللعبة الحقيقية على كل المشغلات.\n• ملفات لانشر إبرا وإعداداته منفصلة عن لانشر Americas الأصلي. اختر مسار اللعبة ومجلدات التخزين من Settings. لا تحذف الكاش لمجرد الانتقال بين المشغلات. المشغلات التي تستعمل مجلدات ثابتة قد تبقى على AppData، كما في المصدر.\n• التحديث الذاتي يتحقق من هذا المستودع فقط، لا يستبدل إبرا باميريكانس ولا يستعمل مرآة تحديث غير تابعة له.",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-25T11:05:09Z",
+   "version": "v1.0.3",
+   "releaseName": "IBRA Launcher 1.0.3 — Windows",
+   "releaseNotes": "Windows x64 application built and verified by installer smoke test. Includes standalone VODKA IBRA verified portable download in Settings. Arabic/English, upstream runner catalog, built-in mods, IBRA NIGHTLIFE alpha, Arabic UI/subtitles author download catalog and local F4 Arabic dictionary importer. Every mod now has Arabic and English installation and destination guidance. Third-party packs are not bundled. External runners and gameplay require separate live testing with your legally owned game; no game files are included.",
+   "releasedAt": "2026-12-25T11:05:10Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-launcher/main/branding/logo.png",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-launcher/main/branding/logo.png"
+   ],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-launcher/main/branding/logo.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-launcher/main/branding/logo.png"
+    ],
+    "about": "تطبيق Windows x64 مستقل مشتق من المشروع المفتوح Americas Launcher. يجمع المشغلات في واجهة عربية RTL وإنجليزية، ويحافظ على وظائف المصدر ومجلدات الحفظ والإعدادات. الهوية والأيقونة والخلفيات الأصلية خاصة بإبرا. نسخة Setup للاستخدام على Windows 10/11، ومجلد تثبيت تختاره وأيقونة على سطح المكتب.\n\nالمميزات\n• بطاقات المشغلات الأصلية في Americas: Darner، VODKA وRDNA، Larpcity، Original CNF، Larp-AMD، Gimzzy، Larp More Better، Project Kovak، MiniXS، FoxHound، ReVIctory، VIctory Bogdy/SandBar، وثلاثة مشغلات مخصصة، وفق توافر المصادر الأصلية. المصدر في هذه النسخة مؤرشف من commit 72274daff89dab5fd72643f11042f8d9c1f81e4d؛ Runners تُنزّل أو تُبنى من مستودعات مطوريها الشرعية المنشورة كما يحدد كتالوج المصدر. لا يتم نسخ ملفات الألعاب أو مفاتيحها أو ملفات SDK الخاصة بأجهزة الكونسول.\n• صفحات Settings وLaunch وMods وSaves وFolders وRuntime وغيرها من المصدر. احتفظنا بكتالوج المودات الأصلي وأضفنا IBRA NIGHTLIFE حصرياً بقسم Mods.\n• مود IBRA NIGHTLIFE 0.1.0-alpha مدمج بحزمة تحقق SHA-256، مع زر التنصيب في مجلد mods الذي تختاره وزر رابط التحميل الرسمي. يحتاج ViceHook 0.31.0+ وViceMenu؛ لا يتم تركيب الـhook تلقائيًا. يحفظ بيانات المود عند إعادة التنصيب، ويحتفظ بنسخة قديمة قبل الاستبدال. المود تجريبي، لم يخضع للاختبار في اللعبة الحقيقية على كل المشغلات.\n• ملفات لانشر إبرا وإعداداته منفصلة عن لانشر Americas الأصلي. اختر مسار اللعبة ومجلدات التخزين من Settings. لا تحذف الكاش لمجرد الانتقال بين المشغلات. المشغلات التي تستعمل مجلدات ثابتة قد تبقى على AppData، كما في المصدر.\n• التحديث الذاتي يتحقق من هذا المستودع فقط، لا يستبدل إبرا باميريكانس ولا يستعمل مرآة تحديث غير تابعة له.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-launcher/main/"
+   }
+  },
+  {
+   "repo": "vodka-ibra",
+   "kind": "other",
+   "name": "VODKA IBRA",
+   "description": "واجهة ويندوز أصلية ثنائية اللغة لإدارة وتشغيل التطبيقات والألعاب المثبتة بصورة مشروعة. مشروع مستقل تماماً، لا يتضمن كود أو ملفات أي لعبة…",
+   "about": "واجهة ويندوز أصلية ثنائية اللغة لإدارة وتشغيل التطبيقات والألعاب المثبتة بصورة مشروعة. مشروع مستقل تماماً، لا يتضمن كود أو ملفات أي لعبة أو محرك خارجي، ولا أدوات لتجاوز الحماية.\n\nDesign & development: Ibrahim Al-Khazraji — IBRA Program\n\nAn independently authored Windows application library. No affiliation with, or source code from, any third-party runner or game. The app only opens ordinary local Windows executable files explicitly selected by the user.",
+   "category": "ألعاب",
+   "homepage": "",
+   "pushedAt": "2026-12-25T10:59:51Z",
+   "version": "v1.0.0",
+   "releaseName": "VODKA IBRA 1.0.0",
+   "releaseNotes": "Independent bilingual Windows application library. No third-party game, runner, patches, or game files included.",
+   "releasedAt": "2026-12-25T10:59:52Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": null,
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": null,
+    "shots": [],
+    "about": "واجهة ويندوز أصلية ثنائية اللغة لإدارة وتشغيل التطبيقات والألعاب المثبتة بصورة مشروعة. مشروع مستقل تماماً، لا يتضمن كود أو ملفات أي لعبة أو محرك خارجي، ولا أدوات لتجاوز الحماية.\n\nDesign & development: Ibrahim Al-Khazraji — IBRA Program\n\nAn independently authored Windows application library. No affiliation with, or source code from, any third-party runner or game. The app only opens ordinary local Windows executable files explicitly selected by the user.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/vodka-ibra/main/"
+   }
+  },
+  {
    "repo": "Ibra-nightlife",
    "kind": "other",
    "name": "IBRA NIGHTLIFE",
@@ -1720,38 +1780,6 @@
     "about": "IBRA NIGHTLIFE — Leonida Business 🌴\nإبراهيم الخزرجي | IBRA PROGRAM\n\nمود مستقل للعب الفردي Story Mode. تمتلك وتدير مشاريع ترفيهية في الأماكن الموجودة فعلاً بخريطة Leonida: ملهى ليلي، بار، ديسكو، وشاطئ خاص. يجلب المشروع زبائن NPC افتراضيين ويدخلهم إلى موقع النشاط، يسددون أجور الدخول بعد وصولهم، وتسمع منهم مقاطع صوتية عراقية أصلية للمود بصوتين اصطناعيين موزعة مكانياً.\n\nالإصدار الحالي: 0.1.1-alpha (نسخة تجريبية)\n• أربعة أنواع مشاريع، موقع دخول ونشاط تحددهما من داخل اللعبة، ملكية وحجز رصيد تجاري مستقل، سعر دخول، ساعات عمل، إحصاء زيارات وإيراد وحفظ تلقائي منفصل.\n• خيارات ملابس مستقلة لكل مشروع: تلقائي، عادي، رسمي، سهر، سباحة، وطبيعي بالغين فقط (موديلات طبيعية أصلية اختيارية؛ لم يُختبر ظهورها داخل اللعبة). تغيير الزي يحذف الزبائن الذين أنشأهم المود فقط ويأتي بزبائن جدد.\n• حركة زبائن بالـNPC، رقص تجريبي بالملهى والديسكو، نقطة اختيارية للسباحة بالشاطئ، أصوات عراقية مؤلفة للمود (10 مقاطع صوتية، صوت رجل وامرأة). الصوت مكاني، ليس دبلجة كل شخصيات القصة أو تزامناً مع حركة الشفتين.\n• حد أقصى افتراضي 3 زبائن نشطين (1–5 من الإعدادات)، تنظيف الشخصيات التابعة للمود عند الابتعاد أو إغلاقه أو بدء مهمة. مناسب للتجربة الأولية على 4GB VRAM وليس وعداً بمعدل فريمات.\n• لا يغير إعدادات العرض والتحكم أو الشيدرات أو ملفات الحفظ الأصلية، ولا يحتوي ملفات اللعبة أو مشغلاً أو أي ملفات RockStar.\n\nحالة التحقق: اجتاز اختبار Lua 5.4 بمحاكاة واجهة ViceHook وإيرادات وشراء واحتفاظ بالحالة وحركة زبائن وسباحة وصوت. جميع 10 MP3 فُك ترميزها بنجاح. لم يُختبر في اللعبة الحقيقية بعد؛ يجب اختبار الوصول للمواقع والرقص والسباحة والأصوات مع كل مشغل. المشروع التجاري يستخدم حسابه المستقل، وليس رصيد القصة. لا يحوّل أي مكان إلى",
     "override": {},
     "raw": "https://raw.githubusercontent.com/ibrata2/Ibra-nightlife/main/"
-   }
-  },
-  {
-   "repo": "ibra-launcher",
-   "kind": "other",
-   "name": "IBRA LAUNCHER",
-   "description": "تطبيق Windows x64 مستقل مشتق من المشروع المفتوح Americas Launcher. يجمع المشغلات في واجهة عربية RTL وإنجليزية، ويحافظ على وظائف المصدر…",
-   "about": "تطبيق Windows x64 مستقل مشتق من المشروع المفتوح Americas Launcher. يجمع المشغلات في واجهة عربية RTL وإنجليزية، ويحافظ على وظائف المصدر ومجلدات الحفظ والإعدادات. الهوية والأيقونة والخلفيات الأصلية خاصة بإبرا. نسخة Setup للاستخدام على Windows 10/11، ومجلد تثبيت تختاره وأيقونة على سطح المكتب.\n\nالمميزات\n• بطاقات المشغلات الأصلية في Americas: Darner، VODKA وRDNA، Larpcity، Original CNF، Larp-AMD، Gimzzy، Larp More Better، Project Kovak، MiniXS، FoxHound، ReVIctory، VIctory Bogdy/SandBar، وثلاثة مشغلات مخصصة، وفق توافر المصادر الأصلية. المصدر في هذه النسخة مؤرشف من commit 72274daff89dab5fd72643f11042f8d9c1f81e4d؛ Runners تُنزّل أو تُبنى من مستودعات مطوريها الشرعية المنشورة كما يحدد كتالوج المصدر. لا يتم نسخ ملفات الألعاب أو مفاتيحها أو ملفات SDK الخاصة بأجهزة الكونسول.\n• صفحات Settings وLaunch وMods وSaves وFolders وRuntime وغيرها من المصدر. احتفظنا بكتالوج المودات الأصلي وأضفنا IBRA NIGHTLIFE حصرياً بقسم Mods.\n• مود IBRA NIGHTLIFE 0.1.0-alpha مدمج بحزمة تحقق SHA-256، مع زر التنصيب في مجلد mods الذي تختاره وزر رابط التحميل الرسمي. يحتاج ViceHook 0.31.0+ وViceMenu؛ لا يتم تركيب الـhook تلقائيًا. يحفظ بيانات المود عند إعادة التنصيب، ويحتفظ بنسخة قديمة قبل الاستبدال. المود تجريبي، لم يخضع للاختبار في اللعبة الحقيقية على كل المشغلات.\n• ملفات لانشر إبرا وإعداداته منفصلة عن لانشر Americas الأصلي. اختر مسار اللعبة ومجلدات التخزين من Settings. لا تحذف الكاش لمجرد الانتقال بين المشغلات. المشغلات التي تستعمل مجلدات ثابتة قد تبقى على AppData، كما في المصدر.\n• التحديث الذاتي يتحقق من هذا المستودع فقط، لا يستبدل إبرا باميريكانس ولا يستعمل مرآة تحديث غير تابعة له.",
-   "category": "",
-   "homepage": "",
-   "pushedAt": "2026-12-24T21:58:35Z",
-   "version": "v1.0.2",
-   "releaseName": "IBRA Launcher 1.0.2 — Windows",
-   "releaseNotes": "Windows x64 application built and verified by installer smoke test. Arabic/English, upstream runner catalog, built-in mods, IBRA NIGHTLIFE alpha, Arabic UI/subtitles author download catalog and local F4 Arabic dictionary importer. Every mod now has Arabic and English installation and destination guidance. Third-party packs are not bundled. External runners and gameplay require separate live testing with your legally owned game; no game files are included.",
-   "releasedAt": "2026-12-24T08:42:10Z",
-   "platforms": [
-    "windows"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-launcher/main/branding/logo.png",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ibrata2/ibra-launcher/main/branding/logo.png"
-   ],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-launcher/main/branding/logo.png",
-    "shots": [
-     "https://raw.githubusercontent.com/ibrata2/ibra-launcher/main/branding/logo.png"
-    ],
-    "about": "تطبيق Windows x64 مستقل مشتق من المشروع المفتوح Americas Launcher. يجمع المشغلات في واجهة عربية RTL وإنجليزية، ويحافظ على وظائف المصدر ومجلدات الحفظ والإعدادات. الهوية والأيقونة والخلفيات الأصلية خاصة بإبرا. نسخة Setup للاستخدام على Windows 10/11، ومجلد تثبيت تختاره وأيقونة على سطح المكتب.\n\nالمميزات\n• بطاقات المشغلات الأصلية في Americas: Darner، VODKA وRDNA، Larpcity، Original CNF، Larp-AMD، Gimzzy، Larp More Better، Project Kovak، MiniXS، FoxHound، ReVIctory، VIctory Bogdy/SandBar، وثلاثة مشغلات مخصصة، وفق توافر المصادر الأصلية. المصدر في هذه النسخة مؤرشف من commit 72274daff89dab5fd72643f11042f8d9c1f81e4d؛ Runners تُنزّل أو تُبنى من مستودعات مطوريها الشرعية المنشورة كما يحدد كتالوج المصدر. لا يتم نسخ ملفات الألعاب أو مفاتيحها أو ملفات SDK الخاصة بأجهزة الكونسول.\n• صفحات Settings وLaunch وMods وSaves وFolders وRuntime وغيرها من المصدر. احتفظنا بكتالوج المودات الأصلي وأضفنا IBRA NIGHTLIFE حصرياً بقسم Mods.\n• مود IBRA NIGHTLIFE 0.1.0-alpha مدمج بحزمة تحقق SHA-256، مع زر التنصيب في مجلد mods الذي تختاره وزر رابط التحميل الرسمي. يحتاج ViceHook 0.31.0+ وViceMenu؛ لا يتم تركيب الـhook تلقائيًا. يحفظ بيانات المود عند إعادة التنصيب، ويحتفظ بنسخة قديمة قبل الاستبدال. المود تجريبي، لم يخضع للاختبار في اللعبة الحقيقية على كل المشغلات.\n• ملفات لانشر إبرا وإعداداته منفصلة عن لانشر Americas الأصلي. اختر مسار اللعبة ومجلدات التخزين من Settings. لا تحذف الكاش لمجرد الانتقال بين المشغلات. المشغلات التي تستعمل مجلدات ثابتة قد تبقى على AppData، كما في المصدر.\n• التحديث الذاتي يتحقق من هذا المستودع فقط، لا يستبدل إبرا باميريكانس ولا يستعمل مرآة تحديث غير تابعة له.",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-launcher/main/"
    }
   },
   {
@@ -1922,7 +1950,7 @@
    "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-25T06:13:59Z",
+   "pushedAt": "2026-12-25T13:59:31Z",
    "version": "v1.0.8",
    "releaseName": "IBRA PROGRAM v1.0.8",
    "releaseNotes": "IBRA PROGRAM v1.0.8\nمتجر برامج IBRA PROGRAM للويندوز — كل البرامج بمكان واحد، تثبيت وتحديث تلقائي.\nحمّل IBRA-PROGRAM-Setup-1.0.8.exe وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -1978,7 +2006,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-25T03:04:15Z",
+   "pushedAt": "2026-12-25T10:27:35Z",
    "version": "v1.0.2",
    "releaseName": "IBRA IPHONE v1.0.2",
    "releaseNotes": "IBRA IPHONE v1.0.2\nمتجر تطبيقات IBRA PROGRAM للآيفون — كل التطبيقات بمكان واحد، تحميل وتوقيع بتطبيق التوقيع، وتنبيه بالتحديثات.\nوقّع الملف بتطبيق التوقيع مالتك وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
