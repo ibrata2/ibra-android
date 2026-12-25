@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-25T16:41:06+00:00",
+ "generatedAt": "2026-12-25T21:59:21+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,7 +12,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل تطبيقاتي. أي تطبيق تنزل له نسخة أندرويد جديدة يظهر بالمتجر لحاله، والبرامج اللي نسخها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف التطبيق نفسه، ومعاها الشرح وصور التطبيق.\n• من تنزل نسخة جديدة، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-25T09:11:10Z",
+   "pushedAt": "2026-12-25T16:41:07Z",
    "version": "v1.0.6",
    "releaseName": "IBRA ANDROID v1.0.6",
    "releaseNotes": "IBRA ANDROID v1.0.6\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -54,6 +54,61 @@
    "_apkId": 871500164
   },
   {
+   "repo": "ibra-worm",
+   "kind": "android",
+   "name": "حية ابرا",
+   "description": "لعبة حية ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون",
+   "about": "لعبة حية ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون\n\n🎮 فكرة اللعبة\n• دودتك تمشي ورا الماوس/إصبعك، تاكل النقاط الملوّنة وتكبر.\n• التسريع ⚡ يخليك أسرع بس تخسر شوية من طولك (تنزل نقاط وراك).\n• إذا راسك ضرب بجسم دودة ثانية — تموت وتتحول أكل. وإذا راسهم ضرب بجسمك — يصيرون أكل إلك.\n• لفّ حول المنافسين وحاصرهم، أو اقطع طريقهم بالتسريع.\n• حافة الساحة الحمرة = موت.\n• النقاط: كل جولة تربح (أكبر طول ÷ 10) + 20 لكل قتل. النقاط تفتح أشكال جديدة.\n\n🎨 الأشكال (54)\n• 38 شكل مرسوم (راس + جسم + ذيل) بـ app/skins/ — صورها الأصلية وطريقة قصها بـ art/\n• 16 نقش مرسوم بالكود بـ app/js/skins.js\n• الدرجات: عادي · نادر · ملحمي · أسطوري (الأسطوري يحتاج جواهر هم). التطوير بالجواهر لحد ★★★\n\n🧲 الأغراض\n\n🌐 الأوضاع\n• فردي ضد الدود المنافس\n• طور القصة: مراحل مستمرة بين متاهات وبوابات لافا وفضاء وبونص. كُل العدد المطلوب واهزم الوحوش حتى تفتح البوابة. سكنات الوحوش اللي تهزمها تنفتح عند عبور البوابة. تقدمك ينحفظ بعد كل مرحلة.\n• أونلاين: اضغط «لعب أونلاين» ثم «سوّي غرفة». اضغط رمز الغرفة أعلى اللعبة حتى تنسخه وترسله. صديقك يفتح «لعب أونلاين» ويكتب الرمز ويضغط «دخول». الاتصال يمر عبر خادم MQTT عام. إذا مت، اضغط «ارجع لنفس الغرفة» حتى ترجع بدودة جديدة والجولة مستمرة.\n• التلفزيون: داخل IBRA ARCADE (index.html?arcade=1)، الموبايلات جويستكات\n\n⌨️ التحكم\n\n📱 المنصات",
+   "category": "ألعاب",
+   "homepage": "",
+   "pushedAt": "2026-12-25T21:58:17Z",
+   "version": "v1.2.3",
+   "releaseName": "حية ابرا v1.2.3",
+   "releaseNotes": "حية ابرا — الإصدار 1.2.3\n\n• اللعبة صار اسمها حية ابرا بدل «دودة إبرا»: بالشاشة الرئيسية، وصفحة «حول اللعبة»، وأيقونة الموبايل، واختصار سطح المكتب بالويندوز.\n• تقدّمك وسكناتك ونقاطك محفوظة مثل ما هي، والتحديث ينزل فوگ النسخة القديمة بدون ما تمسحها.\n\nالتحميل\n\n• ويندوز: IBRA-WORM-1.2.3.zip أو IBRA-WORM-1.2.3-Setup.exe أو IBRA-WORM-1.2.3-portable.exe\n• أندرويد: IBRA-WORM-1.2.3-android.apk\n• آيفون: IBRA-WORM-1.2.3-ios-unsigned.ipa يحتاج توقيع قبل التثبيت.\n\nبرمجة وتطوير ابراهيم الخزرجي — ibraprogram.netlify.app · t.me/ibraprogram · TikTok: ibraprogram",
+   "releasedAt": "2026-12-25T21:49:53Z",
+   "platforms": [
+    "android",
+    "ios",
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-worm.png?v=942947749",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/build/icon.png"
+   ],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/app/icon.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/build/icon.png"
+    ],
+    "about": "لعبة حية ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون\n\n🎮 فكرة اللعبة\n• دودتك تمشي ورا الماوس/إصبعك، تاكل النقاط الملوّنة وتكبر.\n• التسريع ⚡ يخليك أسرع بس تخسر شوية من طولك (تنزل نقاط وراك).\n• إذا راسك ضرب بجسم دودة ثانية — تموت وتتحول أكل. وإذا راسهم ضرب بجسمك — يصيرون أكل إلك.\n• لفّ حول المنافسين وحاصرهم، أو اقطع طريقهم بالتسريع.\n• حافة الساحة الحمرة = موت.\n• النقاط: كل جولة تربح (أكبر طول ÷ 10) + 20 لكل قتل. النقاط تفتح أشكال جديدة.\n\n🎨 الأشكال (54)\n• 38 شكل مرسوم (راس + جسم + ذيل) بـ app/skins/ — صورها الأصلية وطريقة قصها بـ art/\n• 16 نقش مرسوم بالكود بـ app/js/skins.js\n• الدرجات: عادي · نادر · ملحمي · أسطوري (الأسطوري يحتاج جواهر هم). التطوير بالجواهر لحد ★★★\n\n🧲 الأغراض\n\n🌐 الأوضاع\n• فردي ضد الدود المنافس\n• طور القصة: مراحل مستمرة بين متاهات وبوابات لافا وفضاء وبونص. كُل العدد المطلوب واهزم الوحوش حتى تفتح البوابة. سكنات الوحوش اللي تهزمها تنفتح عند عبور البوابة. تقدمك ينحفظ بعد كل مرحلة.\n• أونلاين: اضغط «لعب أونلاين» ثم «سوّي غرفة». اضغط رمز الغرفة أعلى اللعبة حتى تنسخه وترسله. صديقك يفتح «لعب أونلاين» ويكتب الرمز ويضغط «دخول». الاتصال يمر عبر خادم MQTT عام. إذا مت، اضغط «ارجع لنفس الغرفة» حتى ترجع بدودة جديدة والجولة مستمرة.\n• التلفزيون: داخل IBRA ARCADE (index.html?arcade=1)، الموبايلات جويستكات\n\n⌨️ التحكم\n\n📱 المنصات",
+    "override": {
+     "name": "حية ابرا",
+     "description": "لعبة حية ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون",
+     "category": "ألعاب"
+    },
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-WORM-1.2.3-android.apk",
+     "url": "https://github.com/ibrata2/ibra-worm/releases/download/v1.2.3/IBRA-WORM-1.2.3-android.apk",
+     "size": 10045432,
+     "abi": "universal",
+     "id": 942947749
+    }
+   ],
+   "size": 10045432,
+   "package": "com.ibraprogram.ibraworm",
+   "versionCode": 10203,
+   "versionName": "1.2.3",
+   "label": "حية ابرا",
+   "minSdk": 22,
+   "_apkIcon": "icons/ibra-worm.png",
+   "_apkId": 942947749
+  },
+  {
    "repo": "ibra-arcade",
    "kind": "android",
    "name": "IBRA ARCADE",
@@ -61,15 +116,15 @@
    "about": "تطبيق للتلفزيون (Android TV / TV Box / تابلت) يخلّي الموبايل جويستك.\nتفتح التطبيق على التلفزيون، تمسح الكود بكاميرا الموبايل، ويصير الموبايل عصا تحكم — بدون تنزيل أي تطبيق على الموبايل.\n\n• لحد 4 لاعبين على نفس الواي فاي، كل واحد بلونه واسمه\n• الجويستك والأزرار تتغير حسب اللعبة\n• وضع الماوس: الموبايل يصير لوحة لمس تحرك مؤشر على التلفزيون\n• ريموت التلفزيون يشتغل هم\n• فحص وتثبيت التحديث من داخل التطبيق\n\nالألعاب\n\nشلون يشتغل\n\n• app/src/main/java/.../PadServer.java — خادم ملفات + WebSocket بجافا خالصة (بدون مكتبات)\n• app/src/main/assets/web/tv/ — واجهة التلفزيون\n• app/src/main/assets/web/pad/ — صفحة الجويستك اللي تنفتح بالموبايل\n• app/src/main/assets/web/games.json — قائمة الألعاب وأزرار كل لعبة\n\nإضافة لعبة جديدة\n1. اللعبة تكون HTML وتنلعب بالكيبورد (الأسهم/Enter/حروف).\n2. تنحط بـ assets/web/games// (أو تنجاب بملف البناء مثل حبل النجاة).\n3. تنضاف بـ games.json ويه أزرارها:\n\n• nav اختياري: محدد CSS لشاشات قوائم اللعبة (مثل \".screen.show\") حتى الأسهم تتنقل بين أزرارها.\n• input: \"pad\": اللعبة ما تستلم كيبورد، بس رسائل ibraPad فيها رقم اللاعب (لألعاب أكثر من لاعب). وتستلم ibraPlayers بقائمة اللاعبين، وتكدر ترسل ibraVibrate حتى يهتز موبايل لاعب.\n• stick: \"wheel\" يخلي الجويستك سكان عرضي، وpedals: true يخلي الأزرار دواسات. الموبايل يرسل قيمة السكان الدقيقة للعبة برسالة ibraAxis {p,x,y}.\n• keymap اختياري: يحوّل أزرار لاعب 2/3/4 لأزرار ثانية حتى كل لاعب يتحكم بشخصيته.\n• واللعبة تكدر تستلم رقم اللاعب مباشرة:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-25T16:36:34Z",
-   "version": "v1.4.1",
-   "releaseName": "IBRA ARCADE 1.4.1",
-   "releaseNotes": "IBRA ARCADE 1.4.1 — تصليح الجويستك بالموبايل 🎮\n\n• تصليح: الاتجاه بالجويستك كان يختفي وانت تلعب:\n• من تدوس زر بإصبع ثاني وانت ماسك الجويستك، المتصفح كان يحسبها زوم أو سحب ويلغي الجويستك. هسه كل إصبع بروحه، وتكدر تمشي وتضرب بنفس الوقت.\n• من يدخل أو يطلع أي لاعب، كل الموبايلات كانت تفلت الجويستك. هسه ما يتأثر.\n• تبطيل الزوم بالإصبعين والضغطة المزدوجة بصفحة الجويستك\n• الزومبي الجماعي: الاتجاه المدعوس ما يضيع من تبدي الجولة\n• التصليح يشمل كل الألعاب، ومنها دودة إبرا والسيارات\n\nالتثبيت: دوس \"تحديث\" من داخل التطبيق على التلفزيون. الموبايلات ما تحتاج شي، بس امسحوا الكود من جديد بعد التحديث.\n\nبرمجة وتطوير ابراهيم الخزرجي — ibraprogram.netlify.app · t.me/ibraprogram · TikTok: ibraprogram",
-   "releasedAt": "2026-12-25T16:36:35Z",
+   "pushedAt": "2026-12-25T21:36:12Z",
+   "version": "v1.4.2",
+   "releaseName": "IBRA ARCADE 1.4.2",
+   "releaseNotes": "IBRA ARCADE 1.4.2 — اسم جديد للعبة الحية 🐍\n\n• لعبة «دودة إبرا» صار اسمها حية ابرا بقائمة الألعاب وداخل اللعبة على التلفزيون.\n\nالتثبيت: دوس \"تحديث\" من داخل التطبيق على التلفزيون. الموبايلات ما تحتاج شي.\n\nبرمجة وتطوير ابراهيم الخزرجي — ibraprogram.netlify.app · t.me/ibraprogram · TikTok: ibraprogram",
+   "releasedAt": "2026-12-25T21:36:13Z",
    "platforms": [
     "android"
    ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-arcade.png?v=941610848",
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-arcade.png?v=942885053",
    "screenshots": [
     "https://raw.githubusercontent.com/ibrata2/ibra-arcade/main/docs/icon.png"
    ],
@@ -86,21 +141,71 @@
    },
    "apks": [
     {
-     "name": "IBRA-ARCADE-1.4.1-android-tv.apk",
-     "url": "https://github.com/ibrata2/ibra-arcade/releases/download/v1.4.1/IBRA-ARCADE-1.4.1-android-tv.apk",
-     "size": 79832155,
+     "name": "IBRA-ARCADE-1.4.2-android-tv.apk",
+     "url": "https://github.com/ibrata2/ibra-arcade/releases/download/v1.4.2/IBRA-ARCADE-1.4.2-android-tv.apk",
+     "size": 79832134,
      "abi": "universal",
-     "id": 941610848
+     "id": 942885053
     }
    ],
-   "size": 79832155,
+   "size": 79832134,
    "package": "com.ibraprogram.arcade",
-   "versionCode": 10401,
-   "versionName": "1.4.1",
+   "versionCode": 10402,
+   "versionName": "1.4.2",
    "label": "IBRA ARCADE",
    "minSdk": 21,
    "_apkIcon": "icons/ibra-arcade.png",
-   "_apkId": 941610848
+   "_apkId": 942885053
+  },
+  {
+   "repo": "ibra-laser-tag-ar",
+   "kind": "android",
+   "name": "ليزر IBRA",
+   "description": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي…",
+   "about": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي ليزر من منتصف الكاميرا.",
+   "category": "ألعاب",
+   "homepage": "",
+   "pushedAt": "2026-12-25T17:09:22Z",
+   "version": "v2.0",
+   "releaseName": "IBRA LASER TAG AR v2.0",
+   "releaseNotes": "ليزر IBRA 2.0 — حرب الليزر بالواقع المعزز 🔫✨\n\nالجديد: لعب فردي ضد روبوتات، أونلاين لحد 16 لاعب، مود فريقين، 9 أسلحة من كل حقبة (نفس الضرر)، السلاح يبين بيدك، أسلحة وذخيرة على الأرض، ومتجر بالحايط.\n\n• IBRA-LASER-TAG-AR.apk — أندرويد (جهاز يدعم ARCore / خدمات Google Play للواقع المعزز)\n• IBRA-LASER-TAG-AR.ipa — آيفون iOS 15+ (غير موقّع — وقّعه بشهادتك)\n\nطريقة اللعب\n1. لعب فردي ضد الروبوتات — أو واحد يضغط إنشاء غرفة أونلاين ← يطلع كود 4 أرقام، والبقية يكتبون الكود ← انضمام\n2. كل لاعب يثبت نفس المكان: يمسح العلامة المطبوعة (ملف print/IBRA_Marker_A4.pdf بحجم حقيقي 20 سم) أو تحديد يدوي لنفس النقطة على الأرض + السهم باتجاه الباب\n3. المضيف يضغط ابدأ الجولة — 3 دقائق، والفائز صاحب أكثر إقصاءات 🏆\n\nيحتاج إنترنت (واي فاي أو بيانات). برمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-12-25T17:09:23Z",
+   "platforms": [
+    "android",
+    "ios"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-laser-tag-ar.png?v=941759107",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/art/screenshot.png"
+   ],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "shots": [
+     "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/art/screenshot.png"
+    ],
+    "about": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي ليزر من منتصف الكاميرا.",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/"
+   },
+   "apks": [
+    {
+     "name": "IBRA-LASER-TAG-AR.apk",
+     "url": "https://github.com/ibrata2/ibra-laser-tag-ar/releases/download/v2.0/IBRA-LASER-TAG-AR.apk",
+     "size": 3165213,
+     "abi": "universal",
+     "id": 941759107
+    }
+   ],
+   "size": 3165213,
+   "package": "com.ibraprogram.lasertag",
+   "versionCode": 3,
+   "versionName": "2.0",
+   "label": "ليزر IBRA",
+   "minSdk": 24,
+   "_apkIcon": "icons/ibra-laser-tag-ar.png",
+   "_apkId": 941759107
   },
   {
    "repo": "ibra-mc",
@@ -441,57 +546,6 @@
    "_apkId": 880109822
   },
   {
-   "repo": "ibra-worm",
-   "kind": "android",
-   "name": "IBRA WORM",
-   "description": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون",
-   "about": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون\n\n🎮 فكرة اللعبة\n• دودتك تمشي ورا الماوس/إصبعك، تاكل النقاط الملوّنة وتكبر.\n• التسريع ⚡ يخليك أسرع بس تخسر شوية من طولك (تنزل نقاط وراك).\n• إذا راسك ضرب بجسم دودة ثانية — تموت وتتحول أكل. وإذا راسهم ضرب بجسمك — يصيرون أكل إلك.\n• لفّ حول المنافسين وحاصرهم، أو اقطع طريقهم بالتسريع.\n• حافة الساحة الحمرة = موت.\n• النقاط: كل جولة تربح (أكبر طول ÷ 10) + 20 لكل قتل. النقاط تفتح أشكال جديدة.\n\n🎨 الأشكال (54)\n• 38 شكل مرسوم (راس + جسم + ذيل) بـ app/skins/ — صورها الأصلية وطريقة قصها بـ art/\n• 16 نقش مرسوم بالكود بـ app/js/skins.js\n• الدرجات: عادي · نادر · ملحمي · أسطوري (الأسطوري يحتاج جواهر هم). التطوير بالجواهر لحد ★★★\n\n🧲 الأغراض\n\n🌐 الأوضاع\n• فردي ضد الدود المنافس\n• طور القصة: مراحل مستمرة بين متاهات وبوابات لافا وفضاء وبونص. كُل العدد المطلوب واهزم الوحوش حتى تفتح البوابة. سكنات الوحوش اللي تهزمها تنفتح عند عبور البوابة. تقدمك ينحفظ بعد كل مرحلة.\n• أونلاين: اضغط «لعب أونلاين» ثم «سوّي غرفة». اضغط رمز الغرفة أعلى اللعبة حتى تنسخه وترسله. صديقك يفتح «لعب أونلاين» ويكتب الرمز ويضغط «دخول». الاتصال يمر عبر خادم MQTT عام. إذا مت، اضغط «ارجع لنفس الغرفة» حتى ترجع بدودة جديدة والجولة مستمرة.\n• التلفزيون: داخل IBRA ARCADE (index.html?arcade=1)، الموبايلات جويستكات\n\n⌨️ التحكم\n\n📱 المنصات",
-   "category": "ألعاب",
-   "homepage": "",
-   "pushedAt": "2026-12-14T09:39:50Z",
-   "version": "v1.2.2",
-   "releaseName": "IBRA WORM v1.2.2 — دودة إبرا",
-   "releaseNotes": "IBRA WORM — الإصدار 1.2.2\n\n• 12 خريطة بقصص ومسارات مختلفة، مع تدوير الخرائط بالرحلات اللاحقة.\n• حراس القصة يبتعدون عن الجدران ويرجعون لمساحة مفتوحة إذا اصطدموا بالحافة.\n• استدارة أسرع بطور القصة. الدودة تخفف سرعتها تلقائيًا باللفات الحادّة حتى تگدر ترجع بالممرات الضيّقة.\n• تحكم أسرع للضيف في اللعب أونلاين. أنشئ غرفة وشارك رمزها، أو انضم برمز صديقك.\n• المضيف والضيف يگدرون يرجعون لنفس الغرفة بعد الموت والجولة مستمرة.\n• طور قصة بمراحل مستمرة ومتاهات ووحوش وبوابات للّافا والفضاء، ومراحل بونص. ينحفظ التقدّم بعد كل مرحلة.\n• اهزم الوحوش واعبر البوابة حتى تفتح سكناتها. أضفنا 21 سكن مرسوم من الأعلى وأقسام متنوّعة بالمتجر.\n• وضع التلفزيون متاح داخل IBRA ARCADE.\n\nالتحميل\n\n• ويندوز: IBRA-WORM-1.2.2.zip أو IBRA-WORM-1.2.2-Setup.exe أو IBRA-WORM-1.2.2-portable.exe\n• أندرويد: IBRA-WORM-1.2.2-android.apk\n• آيفون: IBRA-WORM-1.2.2-ios-unsigned.ipa يحتاج توقيع قبل التثبيت.",
-   "releasedAt": "2026-12-14T09:39:50Z",
-   "platforms": [
-    "android",
-    "ios",
-    "windows"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-worm.png?v=878896866",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/build/icon.png"
-   ],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/app/icon.png",
-    "shots": [
-     "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/build/icon.png"
-    ],
-    "about": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون\n\n🎮 فكرة اللعبة\n• دودتك تمشي ورا الماوس/إصبعك، تاكل النقاط الملوّنة وتكبر.\n• التسريع ⚡ يخليك أسرع بس تخسر شوية من طولك (تنزل نقاط وراك).\n• إذا راسك ضرب بجسم دودة ثانية — تموت وتتحول أكل. وإذا راسهم ضرب بجسمك — يصيرون أكل إلك.\n• لفّ حول المنافسين وحاصرهم، أو اقطع طريقهم بالتسريع.\n• حافة الساحة الحمرة = موت.\n• النقاط: كل جولة تربح (أكبر طول ÷ 10) + 20 لكل قتل. النقاط تفتح أشكال جديدة.\n\n🎨 الأشكال (54)\n• 38 شكل مرسوم (راس + جسم + ذيل) بـ app/skins/ — صورها الأصلية وطريقة قصها بـ art/\n• 16 نقش مرسوم بالكود بـ app/js/skins.js\n• الدرجات: عادي · نادر · ملحمي · أسطوري (الأسطوري يحتاج جواهر هم). التطوير بالجواهر لحد ★★★\n\n🧲 الأغراض\n\n🌐 الأوضاع\n• فردي ضد الدود المنافس\n• طور القصة: مراحل مستمرة بين متاهات وبوابات لافا وفضاء وبونص. كُل العدد المطلوب واهزم الوحوش حتى تفتح البوابة. سكنات الوحوش اللي تهزمها تنفتح عند عبور البوابة. تقدمك ينحفظ بعد كل مرحلة.\n• أونلاين: اضغط «لعب أونلاين» ثم «سوّي غرفة». اضغط رمز الغرفة أعلى اللعبة حتى تنسخه وترسله. صديقك يفتح «لعب أونلاين» ويكتب الرمز ويضغط «دخول». الاتصال يمر عبر خادم MQTT عام. إذا مت، اضغط «ارجع لنفس الغرفة» حتى ترجع بدودة جديدة والجولة مستمرة.\n• التلفزيون: داخل IBRA ARCADE (index.html?arcade=1)، الموبايلات جويستكات\n\n⌨️ التحكم\n\n📱 المنصات",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/"
-   },
-   "apks": [
-    {
-     "name": "IBRA-WORM-1.2.2-android.apk",
-     "url": "https://github.com/ibrata2/ibra-worm/releases/download/v1.2.2/IBRA-WORM-1.2.2-android.apk",
-     "size": 10045434,
-     "abi": "universal",
-     "id": 878896866
-    }
-   ],
-   "size": 10045434,
-   "package": "com.ibraprogram.ibraworm",
-   "versionCode": 10202,
-   "versionName": "1.2.2",
-   "label": "IBRA WORM",
-   "minSdk": 22,
-   "_apkIcon": "icons/ibra-worm.png",
-   "_apkId": 878896866
-  },
-  {
    "repo": "Ibratv",
    "kind": "android",
    "name": "IBRATV للسيارة",
@@ -654,56 +708,6 @@
    "minSdk": 29,
    "_apkIcon": "icons/IBRA-STUDIO.png",
    "_apkId": 869228186
-  },
-  {
-   "repo": "ibra-laser-tag-ar",
-   "kind": "android",
-   "name": "ليزر IBRA",
-   "description": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي…",
-   "about": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي ليزر من منتصف الكاميرا.",
-   "category": "ألعاب",
-   "homepage": "",
-   "pushedAt": "2026-12-25T16:39:28Z",
-   "version": "v1.1",
-   "releaseName": "IBRA LASER TAG AR v1.1",
-   "releaseNotes": "ليزر IBRA — حرب الليزر بالواقع المعزز 🔫✨\n• IBRA-LASER-TAG-AR.apk — أندرويد (جهاز يدعم ARCore / خدمات Google Play للواقع المعزز)\n• IBRA-LASER-TAG-AR.ipa — آيفون iOS 15+ (غير موقّع — وقّعه بشهادتك)\n\nطريقة اللعب\n1. واحد يضغط إنشاء غرفة جديدة ← يطلع كود 4 أرقام، والبقية يكتبون الكود ← انضمام\n2. كل لاعب يثبت نفس المكان: يمسح العلامة المطبوعة (ملف print/IBRA_Marker_A4.pdf بحجم حقيقي 20 سم) أو تحديد يدوي لنفس النقطة على الأرض + السهم باتجاه الباب\n3. المضيف يضغط ابدأ الجولة — 3 دقائق، والفائز صاحب أكثر إقصاءات 🏆\n\nيحتاج إنترنت (واي فاي أو بيانات). برمجة وتطوير ابراهيم الخزرجي",
-   "releasedAt": "2026-12-11T18:41:53Z",
-   "platforms": [
-    "android",
-    "ios"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-laser-tag-ar.png?v=866724853",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/art/screenshot.png"
-   ],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "shots": [
-     "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/art/screenshot.png"
-    ],
-    "about": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي ليزر من منتصف الكاميرا.",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/"
-   },
-   "apks": [
-    {
-     "name": "IBRA-LASER-TAG-AR.apk",
-     "url": "https://github.com/ibrata2/ibra-laser-tag-ar/releases/download/v1.1/IBRA-LASER-TAG-AR.apk",
-     "size": 3132441,
-     "abi": "universal",
-     "id": 866724853
-    }
-   ],
-   "size": 3132441,
-   "package": "com.ibraprogram.lasertag",
-   "versionCode": 2,
-   "versionName": "1.1",
-   "label": "ليزر IBRA",
-   "minSdk": 24,
-   "_apkIcon": "icons/ibra-laser-tag-ar.png",
-   "_apkId": 866724853
   },
   {
    "repo": "ibra-player",
@@ -1764,7 +1768,7 @@
    "about": "IBRA NIGHTLIFE — Leonida Business 🌴\nإبراهيم الخزرجي | IBRA PROGRAM\n\nمود مستقل للعب الفردي Story Mode. تمتلك وتدير مشاريع ترفيهية في الأماكن الموجودة فعلاً بخريطة Leonida: ملهى ليلي، بار، ديسكو، وشاطئ خاص. يجلب المشروع زبائن NPC افتراضيين ويدخلهم إلى موقع النشاط، يسددون أجور الدخول بعد وصولهم، وتسمع منهم مقاطع صوتية عراقية أصلية للمود بصوتين اصطناعيين موزعة مكانياً.\n\nالإصدار الحالي: 0.1.1-alpha (نسخة تجريبية)\n• أربعة أنواع مشاريع، موقع دخول ونشاط تحددهما من داخل اللعبة، ملكية وحجز رصيد تجاري مستقل، سعر دخول، ساعات عمل، إحصاء زيارات وإيراد وحفظ تلقائي منفصل.\n• خيارات ملابس مستقلة لكل مشروع: تلقائي، عادي، رسمي، سهر، سباحة، وطبيعي بالغين فقط (موديلات طبيعية أصلية اختيارية؛ لم يُختبر ظهورها داخل اللعبة). تغيير الزي يحذف الزبائن الذين أنشأهم المود فقط ويأتي بزبائن جدد.\n• حركة زبائن بالـNPC، رقص تجريبي بالملهى والديسكو، نقطة اختيارية للسباحة بالشاطئ، أصوات عراقية مؤلفة للمود (10 مقاطع صوتية، صوت رجل وامرأة). الصوت مكاني، ليس دبلجة كل شخصيات القصة أو تزامناً مع حركة الشفتين.\n• حد أقصى افتراضي 3 زبائن نشطين (1–5 من الإعدادات)، تنظيف الشخصيات التابعة للمود عند الابتعاد أو إغلاقه أو بدء مهمة. مناسب للتجربة الأولية على 4GB VRAM وليس وعداً بمعدل فريمات.\n• لا يغير إعدادات العرض والتحكم أو الشيدرات أو ملفات الحفظ الأصلية، ولا يحتوي ملفات اللعبة أو مشغلاً أو أي ملفات RockStar.\n\nحالة التحقق: اجتاز اختبار Lua 5.4 بمحاكاة واجهة ViceHook وإيرادات وشراء واحتفاظ بالحالة وحركة زبائن وسباحة وصوت. جميع 10 MP3 فُك ترميزها بنجاح. لم يُختبر في اللعبة الحقيقية بعد؛ يجب اختبار الوصول للمواقع والرقص والسباحة والأصوات مع كل مشغل. المشروع التجاري يستخدم حسابه المستقل، وليس رصيد القصة. لا يحوّل أي مكان إلى",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-24T13:59:09Z",
+   "pushedAt": "2026-12-25T16:51:11Z",
    "version": "v0.1.1-alpha",
    "releaseName": "IBRA NIGHTLIFE 0.1.1-alpha",
    "releaseNotes": "Experimental ViceHook Lua package. Offline fake-game tests passed, including labelled map markers, retries and arrival notifications. Real game map rendering and cross-runner compatibility still require verification. Use only in single-player on a backup save.",
@@ -1950,7 +1954,7 @@
    "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-25T13:59:31Z",
+   "pushedAt": "2026-12-25T19:54:47Z",
    "version": "v1.0.8",
    "releaseName": "IBRA PROGRAM v1.0.8",
    "releaseNotes": "IBRA PROGRAM v1.0.8\nمتجر برامج IBRA PROGRAM للويندوز — كل البرامج بمكان واحد، تثبيت وتحديث تلقائي.\nحمّل IBRA-PROGRAM-Setup-1.0.8.exe وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -2006,7 +2010,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-25T10:27:35Z",
+   "pushedAt": "2026-12-25T17:44:28Z",
    "version": "v1.0.2",
    "releaseName": "IBRA IPHONE v1.0.2",
    "releaseNotes": "IBRA IPHONE v1.0.2\nمتجر تطبيقات IBRA PROGRAM للآيفون — كل التطبيقات بمكان واحد، تحميل وتوقيع بتطبيق التوقيع، وتنبيه بالتحديثات.\nوقّع الملف بتطبيق التوقيع مالتك وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
