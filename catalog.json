@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-31T06:46:49+00:00",
+ "generatedAt": "2026-12-31T09:38:10+00:00",
  "apps": [
   {
    "repo": "ibra-android",
@@ -12,11 +12,11 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل تطبيقاتي. أي تطبيق تنزل له نسخة أندرويد جديدة يظهر بالمتجر لحاله، والبرامج اللي نسخها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف التطبيق نفسه، ومعاها الشرح وصور التطبيق.\n• من تنزل نسخة جديدة، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-30T23:45:24Z",
-   "version": "v1.0.6",
-   "releaseName": "IBRA ANDROID v1.0.6",
-   "releaseNotes": "IBRA ANDROID v1.0.6\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
-   "releasedAt": "2026-12-12T19:34:59Z",
+   "pushedAt": "2026-12-31T09:37:03Z",
+   "version": "v1.0.7",
+   "releaseName": "IBRA ANDROID v1.0.7",
+   "releaseNotes": "IBRA ANDROID v1.0.7\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-12-31T09:37:04Z",
    "platforms": [
     "android"
    ],
@@ -37,21 +37,21 @@
    },
    "apks": [
     {
-     "name": "IBRA-ANDROID-v1.0.6-universal.apk",
-     "url": "https://github.com/ibrata2/ibra-android/releases/download/v1.0.6/IBRA-ANDROID-v1.0.6-universal.apk",
-     "size": 2919370,
+     "name": "IBRA-ANDROID-v1.0.7-universal.apk",
+     "url": "https://github.com/ibrata2/ibra-android/releases/download/v1.0.7/IBRA-ANDROID-v1.0.7-universal.apk",
+     "size": 2918702,
      "abi": "universal",
-     "id": 871500164
+     "id": 977167900
     }
    ],
-   "size": 2919370,
+   "size": 2918702,
    "package": "com.ibraprogram.ibraandroid",
-   "versionCode": 6,
-   "versionName": "1.0.6",
+   "versionCode": 7,
+   "versionName": "1.0.7",
    "label": "IBRA ANDROID",
    "minSdk": 21,
    "_apkIcon": "icons/ibra-android.png",
-   "_apkId": 871500164
+   "_apkId": 977167900
   },
   {
    "repo": "ibra-drive",
@@ -1748,6 +1748,34 @@
    "_apkId": 870181612
   },
   {
+   "repo": "ibra-program",
+   "kind": "other",
+   "name": "IBRA PROGRAM",
+   "description": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل…",
+   "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-31T09:36:35Z",
+   "version": "v1.0.9",
+   "releaseName": "IBRA PROGRAM v1.0.9",
+   "releaseNotes": "IBRA PROGRAM v1.0.9\nمتجر برامج IBRA PROGRAM للويندوز — كل البرامج بمكان واحد، تثبيت وتحديث تلقائي.\nحمّل IBRA-PROGRAM-Setup-1.0.9.exe وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-12-31T09:37:44Z",
+   "platforms": [
+    "windows"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-program/main/icon.png",
+   "screenshots": [],
+   "self": false,
+   "_meta": {
+    "v": 2,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-program/main/icon.png",
+    "shots": [],
+    "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-program/main/"
+   }
+  },
+  {
    "repo": "IBRA_WARAQ",
    "kind": "other",
    "name": "IBRA WARAQ",
@@ -2019,34 +2047,6 @@
     "about": "محلل المساحة ومنظف الملفات المؤقتة والكاش لويندوز — يكشف شنو ماكل مساحة القرص C وخصوصاً مجلد C:\\Users، يشرح كل مجلد شنو هو وهل حذفه آمن، ويخليك تحذف بالتحديد بعد ما تشوف الملفات.\n\nالمميزات\n• محلل المساحة: فحص سريع لأي مجلد أو قرص (افتراضياً C:\\Users) مع خريطة مرئية للأحجام، تنقل بين المجلدات، ملفات كل مجلد، وتفاصيل كاملة (الحجم، عدد الملفات، آخر تعديل).\n• شرح لكل مجلد: قاعدة معرفة تقول شنو هذا المجلد (AppData، كاش كروم، مشاريع كاب كات، نسخ الآيفون...) وتصنيفه: آمن / راجعه / لا تحذفه / نظام.\n• المؤقتة والكاش: Temp، كاش المتصفحات، كرت الشاشة، تقارير الأعطال، تحديثات ويندوز، سلة المحذوفات، تيليكرام، ديسكورد، npm/pip/Gradle...\n• تحميلات تلقائية بدون علمك: نموذج الذكاء حق كروم (Gemini Nano) مع زر منع التحميل التلقائي، نماذج Edge، نسخ الآيفون الاحتياطية (iTunes / Apple Devices)، تحديثات IPSW، ملفات 3uTools، كاش أوفيس.\n• المونتاج والتصميم: كاش ومسودات CapCut (كل مشروع لوحده بحجمه وتاريخه)، كاش Adobe (بريمير، أفتر، فوتوشوب، Camera Raw) والحفظ التلقائي والمعاينات.\n• الملفات الكبيرة: أكبر 1500 ملف مع فلترة حسب النوع والحجم والعمر والبحث.\n• اقتراحات ذكية: node_modules والبيئات البرمجية القديمة، ملفات ISO والمثبتات الضخمة، أكبر مجلدات AppData.\n• حذف آمن: تأكيد يعرض كل العناصر، اختيار سلة المحذوفات أو حذف نهائي، حماية مجلدات النظام، تخطي الاختصارات والـ Junction، وسجل لكل عملية حذف.\n• مخلفات التثبيت (Windows Installer Cleaner): يفحص C:\\Windows\\Installer بمحرك مستقل — Windows Installer API (ProductsEx / PatchesEx عبر كائن COM الرسمي، بكل السياقات والحسابات، 32 و64 بت) + تحقق ثاني من سجل الويندوز. لا يستخدم Win32_Product. التصنيف: مستخدمة / يتيمة محتملة / مستثناة / غير معروفة. أي فحص ناقص",
     "override": {},
     "raw": "https://raw.githubusercontent.com/ibrata2/ibra-clean-up/main/"
-   }
-  },
-  {
-   "repo": "ibra-program",
-   "kind": "other",
-   "name": "IBRA PROGRAM",
-   "description": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل…",
-   "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
-   "category": "",
-   "homepage": "",
-   "pushedAt": "2026-12-31T06:34:57Z",
-   "version": "v1.0.8",
-   "releaseName": "IBRA PROGRAM v1.0.8",
-   "releaseNotes": "IBRA PROGRAM v1.0.8\nمتجر برامج IBRA PROGRAM للويندوز — كل البرامج بمكان واحد، تثبيت وتحديث تلقائي.\nحمّل IBRA-PROGRAM-Setup-1.0.8.exe وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
-   "releasedAt": "2026-12-10T08:30:26Z",
-   "platforms": [
-    "windows"
-   ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-program/main/icon.png",
-   "screenshots": [],
-   "self": false,
-   "_meta": {
-    "v": 2,
-    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-program/main/icon.png",
-    "shots": [],
-    "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
-    "override": {},
-    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-program/main/"
    }
   },
   {
