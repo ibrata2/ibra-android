@@ -48,6 +48,7 @@ object InstallManager {
             try {
                 val file = download(appCtx, app) { p -> set(app.repo, TaskState(Phase.DOWNLOADING, p)) }
                 set(app.repo, TaskState(Phase.INSTALLING))
+                Integrity.checkBeforeInstall(appCtx, file, app.packageName)
                 Installer.install(appCtx, file, app, silent)
             } catch (e: kotlinx.coroutines.CancellationException) {
                 set(app.repo, null)

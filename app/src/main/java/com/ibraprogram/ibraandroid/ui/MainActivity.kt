@@ -67,6 +67,19 @@ class MainActivity : BaseActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
         applyInsets(findViewById(R.id.root))
+        if (!com.ibraprogram.ibraandroid.install.Integrity.selfGenuine(this)) {
+            android.app.AlertDialog.Builder(this)
+                .setTitle("نسخة غير أصلية")
+                .setMessage("هذه النسخة من IBRA ANDROID معدّلة وغير أصلية وقد تكون خطرة.\nاحذفها ونزّل النسخة الأصلية من موقع:\nhttps://ibraprogram.netlify.app/")
+                .setCancelable(false)
+                .setPositiveButton("فتح الموقع") { _, _ ->
+                    startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(BuildConfig.SITE_URL)))
+                    finish()
+                }
+                .setNegativeButton("خروج") { _, _ -> finish() }
+                .show()
+            return
+        }
 
         swipe = findViewById(R.id.swipe)
         empty = findViewById(R.id.empty)
@@ -168,7 +181,7 @@ class MainActivity : BaseActivity() {
     }
 
     private fun handleTabExtra(i: Intent?) {
-        if (i?.getStringExtra(EXTRA_TAB) == TAB_UPDATES) chips.check(R.id.chip_updates)
+        if (::chips.isInitialized && i?.getStringExtra(EXTRA_TAB) == TAB_UPDATES) chips.check(R.id.chip_updates)
     }
 
     private fun refresh() {

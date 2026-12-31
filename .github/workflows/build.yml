@@ -37,12 +37,35 @@ jobs:
           IBRA_BUILD_NUMBER: ${{ github.run_number }}
         run: gradle assembleRelease --no-daemon --stacktrace
 
+      # Key rotation: Android 9+ moves to the new private key (password only in
+      # the repository secret IBRA_KEY_PASS); older Android keeps the old key.
+      - name: Sign with the new key (rotation)
+        env:
+          IBRA_KEY_PASS: ${{ secrets.IBRA_KEY_PASS }}
+          OLD_PASS: ibraprogram2026
+        run: |
+          set -e
+          if [ -z "$IBRA_KEY_PASS" ]; then echo "IBRA_KEY_PASS secret missing"; exit 1; fi
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          echo "build-tools: $BT"
+          "$BT/apksigner" rotate --out lineage.bin \
+            --old-signer --ks signing/ibra-android.jks --ks-key-alias ibraprogram --ks-pass env:OLD_PASS --key-pass env:OLD_PASS \
+            --new-signer --ks signing/ibra-android-2026.jks --ks-key-alias ibraandroid --ks-pass env:IBRA_KEY_PASS --key-pass env:IBRA_KEY_PASS
+          "$BT/apksigner" sign --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true \
+            --rotation-min-sdk-version 28 \
+            --ks signing/ibra-android.jks --ks-key-alias ibraprogram --ks-pass env:OLD_PASS --key-pass env:OLD_PASS \
+            --next-signer --ks signing/ibra-android-2026.jks --ks-key-alias ibraandroid --ks-pass env:IBRA_KEY_PASS --key-pass env:IBRA_KEY_PASS \
+            --lineage lineage.bin \
+            --out signed.apk app/build/outputs/apk/release/app-release.apk
+          "$BT/apksigner" verify --verbose --print-certs signed.apk | tee verify.txt
+          grep -qi "252f870fdfb1b5ecdba29fd22671adb613f09f872d8d4d2c34d371859889c6a9" verify.txt || { echo "new key not in APK"; exit 1; }
+
       - name: Collect APK
         run: |
           VER="1.0.${{ github.run_number }}"
           echo "VER=$VER" >> "$GITHUB_ENV"
           mkdir -p out
-          cp app/build/outputs/apk/release/app-release.apk "out/IBRA-ANDROID-v${VER}-universal.apk"
+          cp signed.apk "out/IBRA-ANDROID-v${VER}-universal.apk"
           (cd out && sha256sum * | tee SHA256SUMS.txt)
           echo "### IBRA ANDROID v${VER}" >> "$GITHUB_STEP_SUMMARY"
 
